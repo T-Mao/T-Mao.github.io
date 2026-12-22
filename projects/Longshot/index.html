@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+  
+  
+    
+      Longshot · On-Device Screenshot Stitching | Tongze Mao
+    
+  
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="A web app and iPhone Shortcut that stitch up to 40 overlapping screenshots into a long PNG without uploading them.">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+  
+  
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Longshot · On-Device Screenshot Stitching">
+  <meta property="og:url" content="https://t-mao.github.io/projects/Longshot/">
+  <meta property="og:description" content="A web app and iPhone Shortcut that stitch up to 40 overlapping screenshots into a long PNG without uploading them.">
+  
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/Longshot/share.png">
+    <meta property="og:image:alt" content="Longshot by Tongze Mao, with the editor stitching three screenshots of a price comparison">
+    
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+    
+    
+      <meta property="og:image:type" content="image/png">
+    
+  
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Longshot · On-Device Screenshot Stitching">
+  <meta name="twitter:description" content="A web app and iPhone Shortcut that stitch up to 40 overlapping screenshots into a long PNG without uploading them.">
+  
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/Longshot/share.png">
+    <meta name="twitter:image:alt" content="Longshot by Tongze Mao, with the editor stitching three screenshots of a price comparison">
+  
+  
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/Longshot/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+      
+        <a class="navbar-brand title font-weight-lighter" href="/">
+          
+            
+              <span class="font-weight-bold">Tongze</span>
+            
+            
+            Mao
+          
+        </a>
+      
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+          
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+              
+            </a>
+          </li>
+
+          <!-- Other pages -->
+          
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+            
+              
+                
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+                    
+                      <span class="sr-only">(current)</span>
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+              
+                
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+                    
+                  </a>
+                </li>
+              
+            
+          
+            
+          
+            
+          
+            
+          
+            
+          
+          
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+          
+          
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+  
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+      
+        
+
+<div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 654;">
+  <header class="post-header">
+    <h1 class="post-title">Longshot · On-Device Screenshot Stitching</h1>
+    <p class="post-description">A web app and iPhone Shortcut that stitch up to 40 overlapping screenshots into a long PNG without uploading them.</p>
+  </header>
+
+  <article class="post-content">
+    
+      <p><a href="https://tongze-longshot.vercel.app/" rel="external nofollow noopener" target="_blank">Try Longshot</a> · <a href="https://tongze-longshot.vercel.app/?install=home" rel="external nofollow noopener" target="_blank">Add to Home Screen</a> · <a href="https://tongze-longshot.vercel.app/?install=shortcut" rel="external nofollow noopener" target="_blank">Get the iPhone Shortcut</a></p>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    
+      <source class="responsive-img-srcset" srcset="/assets/img/Longshot/editor-480.webp?v=fbd71b022015 480w,/assets/img/Longshot/editor-800.webp?v=fbd71b022015 800w,/assets/img/Longshot/editor-1400.webp?v=fbd71b022015 1400w," type="image/webp" sizes="(max-width: 767px) 95vw, 740px"></source>
+    
+    <img src="/assets/img/Longshot/editor.png" class="project-cover-image rounded" width="1680" height="1485" decoding="async" fetchpriority="high" alt="Longshot showing three imported screenshots and a preview of a table comparing egg prices" data-zoomable="" loading="eager" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+  
+    <figcaption class="caption">I made this sample price sheet to show the editor without sharing my original conversation.</figcaption>
+  
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="the-line-that-explained-the-price">The line that explained the price</h2>
+
+<p>I wanted to save a conversation about which eggs to buy. My first attempt gave me an image 8,604 pixels tall, with three copies of the message box and a price table that started over halfway down.</p>
+
+<p>One carton cost $0.99 for six eggs. The table also showed $1.98 per dozen. If the stitch removed the line explaining the conversion, someone reading the screenshot could easily mistake $1.98 for the price on the shelf.</p>
+
+<p>That gave me a rule for building Longshot. <strong>A repeated line is annoying. A missing line can change the meaning of a screenshot.</strong></p>
+
+<p>I built the editor in React and TypeScript. You can drop in screenshots from any app, put them in reading order, and inspect each join before saving. If Longshot finds two equally plausible ways to line up a pair, it keeps both images intact and lets you make the cut.</p>
+
+<hr class="article-section-divider">
+<h2 id="how-far-did-the-page-move">How far did the page move?</h2>
+
+<p>I recreated the conversation with synthetic text, a table, and a floating share banner that changed between captures. Each screen was 2,868 pixels tall. I scrolled 1,208 pixels, then another 912. The page spanned <strong>4,988 pixels</strong>.</p>
+
+<p>The matcher compares neighboring screenshots as grayscale strips 128 columns wide. For equal-width captures it keeps every row, so it can measure a one-pixel vertical shift. A toolbar can match perfectly even when the page beneath it has changed. I look for groups of detailed rows that moved the same distance.</p>
+
+<p>Once I know the scroll distance, I still have to pick a place to switch images. A blank line is poor evidence that two screenshots overlap, but an excellent place to cut between two lines of text.</p>
+
+<style>
+  .longshot-demo {
+    --first: 2162;
+    --second: 3281;
+    --row: calc(100% / 4988);
+    --stroke: var(--global-divider-color);
+    --gutter: clamp(4px, 2vw, 20px);
+    margin: 1.6rem auto;
+    border: 1px solid var(--stroke);
+    border-radius: 12px;
+    padding: clamp(10px, 3vw, 25px);
+    font-variant-numeric: tabular-nums;
+    font-weight: 400;
+  }
+  .longshot-demo .captures {
+    display: grid;
+    grid-template-columns: 3.2em repeat(3, minmax(0, 1fr)) minmax(0, 1.3fr);
+    column-gap: var(--gutter);
+    text-align: center;
+    font-size: clamp(12px, 3.6vw, 17px);
+    line-height: 1.2;
+  }
+  .longshot-demo .bars {
+    position: relative;
+    height: clamp(230px, 56vw, 355px);
+    margin: 1rem 0 1.5rem;
+  }
+  .longshot-demo .scale div {
+    position: absolute;
+    top: calc(var(--pos) * var(--row));
+    left: 0;
+    width: 100%;
+    text-align: right;
+    transform: translateY(-50%);
+    color: var(--global-text-color-light);
+    display: flex;
+    align-items: center;
+  }
+  .longshot-demo .scale span { width: 3.2em; }
+  .longshot-demo .scale div::after {
+    content: "";
+    border-top: 1px solid var(--stroke);
+    margin-left: var(--gutter);
+    flex: 1;
+  }
+  .longshot-demo .capture { position: relative; }
+  .longshot-demo .overlap, .longshot-demo .band {
+    position: absolute;
+    top: calc(var(--start) * var(--row));
+    height: calc(var(--rows) * var(--row));
+    width: 100%;
+  }
+  .longshot-demo .overlap {
+    --rows: 2868;
+    background: repeating-linear-gradient(135deg, transparent 0 5px, var(--stroke) 5px 7px);
+    border: 1px solid var(--stroke);
+  }
+  .longshot-demo .band { display: grid; place-items: center; color: #fff; font-weight: 600; }
+  .longshot-demo .part-a { --start: 0; --rows: var(--first); background: #106952; }
+  .longshot-demo .part-b { --start: var(--first); --rows: calc(var(--second) - var(--first)); background: #92501e; }
+  .longshot-demo .part-c { --start: var(--second); --rows: calc(4988 - var(--second)); background: #335d95; }
+  .longshot-demo .cut {
+    position: absolute;
+    inset-inline: calc(3.2em + var(--gutter)) 0;
+    top: calc(var(--position) * var(--row));
+    border-top: 2px dashed var(--global-text-color);
+    pointer-events: none;
+  }
+  .longshot-demo .total { font-size: clamp(14px, 4.5vw, 20px); font-weight: 600; text-align: center; }
+  .longshot-demo figcaption { font-size: .92rem; color: var(--global-text-color-light); margin-top: .6rem; text-align: center; }
+  .longshot-demo .controls { margin-top: 1rem; border-top: 1px solid var(--stroke); padding-top: .55rem; }
+  .longshot-demo .control-title { display: flex; align-items: center; justify-content: space-between; }
+  .longshot-demo label { font-weight: 600; margin: 0; color: inherit; }
+  .longshot-demo button { color: var(--global-theme-color); background: transparent; border: 0; min-height: 44px; padding-inline: .45rem; }
+  .longshot-demo input { display: block; width: 100%; height: 44px; margin: 0; accent-color: var(--global-theme-color); cursor: pointer; }
+  .longshot-demo input:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
+  .longshot-demo output { display: block; font-size: .95rem; }
+  @media print { .longshot-demo .controls { display: none; } }
+</style>
+
+<figure class="longshot-demo" id="longshot-demo">
+  <div class="captures" aria-hidden="true">
+    <span>Rows</span><strong>A</strong><strong>B</strong><strong>C</strong><strong>PNG</strong>
+  </div>
+  <div class="captures bars" aria-hidden="true">
+    <div class="scale">
+      <div style="--pos:0"><span>0</span></div>
+      <div style="--pos:1208"><span>1,208</span></div>
+      <div style="--pos:2120"><span>2,120</span></div>
+      <div style="--pos:2868"><span>2,868</span></div>
+      <div style="--pos:4076"><span>4,076</span></div>
+      <div style="--pos:4988"><span>4,988</span></div>
+    </div>
+    <div class="capture">
+      <div class="overlap" style="--start:0"></div>
+      <div class="band part-a" id="rows-a">2,162</div>
+    </div>
+    <div class="capture">
+      <div class="overlap" style="--start:1208"></div>
+      <div class="band part-b" id="rows-b">1,119</div>
+    </div>
+    <div class="capture">
+      <div class="overlap" style="--start:2120"></div>
+      <div class="band part-c">1,707</div>
+    </div>
+    <div class="capture">
+      <div class="band part-a">A</div>
+      <div class="band part-b">B</div>
+      <div class="band part-c">C</div>
+    </div>
+    <div class="cut" style="--position:var(--first)"></div>
+    <div class="cut" style="--position:var(--second)"></div>
+  </div>
+  <div class="total" id="row-total">2,162 + 1,119 + 1,707 = 4,988 px</div>
+  <div class="controls" hidden="">
+    <div class="control-title">
+      <label for="first-seam">Move the first seam</label>
+      <button type="button" id="reset-seam">Reset</button>
+    </div>
+    <input type="range" id="first-seam" min="1850" max="2300" step="1" value="2162" aria-describedby="seam-hint">
+    <output for="first-seam" id="cut-positions"></output>
+  </div>
+  <figcaption id="seam-hint">The solid blocks show which rows each screenshot contributes to the PNG. The hatched areas overlap content already covered by another screenshot.</figcaption>
+</figure>
+<script defer src="/assets/js/longshot-seams.js?0a4cb41c0fbfef90a94e3b0f50541cca"></script>
+
+<p>At the original seam, Longshot kept the first 2,162 rows of A and skipped the first 954 rows of B. The difference is exactly the distance I scrolled. Moving both cuts by the same amount preserves that alignment. Moving just one can repeat a line or lose it.</p>
+
+<hr class="article-section-divider">
+<h2 id="editing-a-seam-on-a-phone">Editing a seam on a phone</h2>
+
+<p>My first editor let me slide the lower image under the upper one. Then I needed to recover the last line of the upper image. I could see exactly what was missing and had no way to bring it back.</p>
+
+<p>I changed the interaction so the seam stays still while either image moves. A drag counts as one undo step. Tapping <strong>Done</strong> groups all the adjustments into one change in the main history. I store the cut and crop coordinates, so keeping 100 steps of history takes no additional copies of the screenshots.</p>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    
+      <source class="responsive-img-srcset" srcset="/assets/img/Longshot/adjust-480.webp?v=4cf68a8d41c2 480w,/assets/img/Longshot/adjust-800.webp?v=4cf68a8d41c2 800w,/assets/img/Longshot/adjust-1400.webp?v=4cf68a8d41c2 1400w," type="image/webp" sizes="(max-width: 767px) 95vw, 740px"></source>
+    
+    <img src="/assets/img/Longshot/adjust.png" class="img-fluid rounded" width="1680" height="1485" decoding="async" alt="The seam editor with an orange line crossing the Free range row of the chart and controls for dragging or browsing" data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+  
+    <figcaption class="caption">The orange line marks the join. It stays in the editor and never appears in the exported PNG.</figcaption>
+  
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="exporting-a-tall-image-offline">Exporting a tall image offline</h2>
+
+<p>A full canvas for a 1,320 × 65,535 image would take about 330 MiB just for its raw pixels. On browsers that support streaming compression, I draw up to <strong>384 rows at a time</strong> from the original images. At that width, the working strip takes about 1.9 MiB. The source images and compressed output still need memory.</p>
+
+<p>I built Longshot as a <strong>progressive web app (PWA)</strong> with installation guides in English and Chinese. On iPhone, I adjusted the layout so the editing toolbar stays below the status bar when you open Longshot from the Home Screen.</p>
+
+<p>The service worker caches only the files needed to run the app. Once it loads, you can stitch, edit, and export screenshots offline. Your screenshots and edits stay in the open tab, so save the PNG before closing it.</p>
+
+<p>For a quick stitch from Photos, I built an iPhone Shortcut that runs the same matching code through Scriptable and saves one PNG. I use the web editor when I want to adjust a seam or split a very tall export into parts.</p>
+
+<hr class="article-section-divider">
+<h2 id="how-i-test-for-a-missing-line">How I test for a missing line</h2>
+
+<p>I changed a small patch representing a price in the simulated conversation. In another test, I added a line beside the banner. In both cases the test passes only if Longshot keeps both screenshots. A cleaner-looking join would have hidden the change.</p>
+
+<p>Height alone can miss an error. One duplicated row and one missing row cancel each other out. For a separate export test, I split the sample price sheet above into three overlapping PNGs, took Chromium offline, and stitched them through the web interface. <strong>All 6,584,160 pixels matched the reference</strong>, including the alpha channel.</p>
+
+<p>The version 8 release passed 211 automated tests. I also tested seam editing and offline export in Chromium and WebKit. The automated Shortcut checks simulate the Photos actions, so they leave real device permissions and memory limits for testing on an iPhone.</p>
+
+<p><a href="https://tongze-longshot.vercel.app/" rel="external nofollow noopener" target="_blank">Open Longshot</a></p>
+
+    
+  </article>
+
+  
+
+  
+</div>
+
+      
+    </main>
+
+    <!-- Footer -->
+    
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+    
+
+    <div class="container">
+      © 2026
+      Tongze
+      
+      Mao. All rights reserved. 
+      
+      
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>
