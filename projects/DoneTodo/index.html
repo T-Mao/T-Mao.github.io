@@ -388,6 +388,57 @@
 .donetodo-links figure { margin: 0; }
 .donetodo-links img { display: block; width: 100%; height: auto; }
 .donetodo-links a:focus-visible { outline: 3px solid var(--global-theme-color); outline-offset: 4px; }
+#donetodo-availability { text-wrap: balance; }
+.donetodo-price { display: block; margin-top: .35rem; }
+.donetodo-price a { display: inline-block; line-height: 1.8; text-decoration: underline; text-underline-offset: .15em; }
+html[data-theme="light"] .donetodo-price a { color: #075da9; }
+#app-store-recognition { scroll-margin-top: 5rem; }
+.donetodo-chart {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  margin-top: 1.25rem;
+  border-radius: 1rem;
+  background: #f4f7fb;
+}
+html[data-theme="dark"] .donetodo-chart { background: #252d38; }
+.donetodo-chart p {
+  margin: 0;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--global-divider-color);
+  text-wrap: pretty;
+}
+.donetodo-chart p strong { white-space: nowrap; }
+.donetodo-rank {
+  display: inline-flex;
+  flex: none;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .25rem 1rem;
+  max-width: 45%;
+  color: #343b46;
+  white-space: nowrap;
+  line-height: 1.4;
+  transition: color .15s ease;
+}
+html[data-theme="dark"] .donetodo-rank { color: #e4ebf5; }
+.donetodo-chart .donetodo-rank:is(:hover, :focus-visible) { color: var(--global-theme-color); text-decoration: none; }
+.donetodo-rank span, .donetodo-rank strong { color: inherit; }
+.donetodo-rank strong { font-size: 1rem; letter-spacing: -.02em; }
+.donetodo-rank small { display: block; font-size: .8125rem; font-weight: 400; opacity: .8; }
+.donetodo-mark { display: inline-flex; flex: none; align-items: center; gap: .1875rem; }
+.donetodo-mark b { font-size: 2.0625rem; letter-spacing: -.04em; }
+.donetodo-mark svg { width: 1.5rem; height: auto; }
+.donetodo-mark svg:last-child { transform: scaleX(-1); }
+@media (max-width: 639px) {
+  .donetodo-chart { flex-direction: column; gap: .875rem; padding: 1.25rem 1rem; text-align: center; }
+  .donetodo-chart p { padding: 0; border: none; text-wrap: balance; }
+  .donetodo-rank { max-width: 100%; column-gap: .75rem; text-align: left; }
+  .donetodo-mark b { font-size: 1.875rem; }
+  .donetodo-mark svg { width: 1.375rem; }
+}
 @media (max-width: 319px) {
   .donetodo-links { grid-template-columns: 1fr; max-width: 180px; }
 }
@@ -494,7 +545,12 @@
   </a>
 </div>
 <div class="caption" id="donetodo-availability">
-  You can use DoneTodo on the web. The iOS app is no longer available on the App Store.
+  DoneTodo is free on the web. The iOS app is no longer available on the App Store.
+  <span class="donetodo-price">
+    <a href="https://donetodo-task.appstor.io/" target="_blank" rel="noopener noreferrer">AppStorio</a>
+    and <a href="https://appshunter.io/ios/app/donetodo-task/id6743181289" target="_blank" rel="noopener noreferrer">AppsHunter</a>
+    list its former price as <strong>$4.99</strong>.
+  </span>
 </div>
 
 <hr class="article-section-divider">
@@ -509,7 +565,13 @@
 <hr class="article-section-divider">
 <h2 id="app-store-recognition">App Store recognition</h2>
 
-<p>DoneTodo reached <strong>No. 18</strong> in the App Store Productivity category and appeared in the category’s Top 20 during March, April, and May 2025.</p>
+<div class="donetodo-chart">
+  <a class="donetodo-rank" href="/projects/TZAppify/#app-store-recognition" aria-label="DoneTodo reached No. 18 in Productivity in 2025. View my App Store rankings." title="View my App Store rankings">
+    <span class="donetodo-mark"><svg viewbox="0 0 26 48" width="24" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.4 13Q5 4 14.7 1Q15 10 6.4 13M4.5 23Q-1 19 2 10Q8 14 4.5 23M7.3 22Q7.8 13 16 12Q15.6 20 7.3 22M7.7 32Q0 30 0 22Q7.5 24 7.7 32M10.2 30Q7.7 22 15.5 20Q17 27 10.2 30M14.6 40Q5.6 41 3.4 32Q11 32 14.6 40M16 37Q10 31 16.5 27Q21 32 16 37M25 44Q18 50 11 43Q18 39 25 44M23 42Q16 39 20 32Q26 35 23 42"></path></svg><b>#18</b><svg viewbox="0 0 26 48" width="24" height="44" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.4 13Q5 4 14.7 1Q15 10 6.4 13M4.5 23Q-1 19 2 10Q8 14 4.5 23M7.3 22Q7.8 13 16 12Q15.6 20 7.3 22M7.7 32Q0 30 0 22Q7.5 24 7.7 32M10.2 30Q7.7 22 15.5 20Q17 27 10.2 30M14.6 40Q5.6 41 3.4 32Q11 32 14.6 40M16 37Q10 31 16.5 27Q21 32 16 37M25 44Q18 50 11 43Q18 39 25 44M23 42Q16 39 20 32Q26 35 23 42"></path></svg></span>
+    <span><strong>Productivity</strong><small>App Store · 2025</small></span>
+  </a>
+  <p>DoneTodo made the <strong>Top 20</strong> on the App Store’s Productivity chart in March, April, and May 2025.</p>
+</div>
 
 <hr class="article-section-divider">
 <h2 id="the-app-in-use">The app in use</h2>
