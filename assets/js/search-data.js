@@ -11,6 +11,8 @@
     { id: "nav-/blog/index.html", title: "Blog", section: 'Navigation', handler: () => { window.location.href = "/blog/index.html"; } },
     
     
+    { id: "post-/blog/2026/Tarot-Layout-Tests/", title: "All Ten Buttons Were There", description: "A collapsed card diagram and a line of Chinese text changed what I measure in Playwright.", section: 'Writing', handler: () => { window.location.href = "/blog/2026/Tarot-Layout-Tests/"; } },
+
     { id: "post-/blog/2025/IaC/", title: "Infrastructure as Code: Make the Change Inspectable", description: "Notes from Eugene Meidinger’s introductory course, with reflections on drift, state, tool choice, and recovery.", section: 'Writing', handler: () => { window.location.href = "/blog/2025/IaC/"; } },
     
     { id: "post-/blog/2025/Game-Development-Bootcamp/", title: "What a Game Development Course Taught Me About App Design", description: "Reflections on a 24-hour course covering game concepts, interfaces, production, testing, and publishing.", section: 'Writing', handler: () => { window.location.href = "/blog/2025/Game-Development-Bootcamp/"; } },
