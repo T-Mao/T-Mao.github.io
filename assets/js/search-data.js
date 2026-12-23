@@ -110,6 +110,8 @@
     
     { id: "project-/projects/TZAppify/", title: "TZAppify", description: "My independent app practice: product decisions, native iOS development, and release ownership.", section: 'Work', handler: () => { window.location.href = "/projects/TZAppify/"; } },
     
+    { id: "project-/projects/Tarot/", title: "Tarot · Offline Card Journal", description: "Draw from 78 illustrated cards, explore 11 spreads, and save readings in English or Simplified Chinese.", section: 'Work', handler: () => { window.location.href = "/projects/Tarot/"; } },
+
     { id: "project-/projects/Taskuadro/", title: "Taskuadro: A Task Board for Focus and Time Awareness", description: "A native SwiftUI task board that connects four working states with duration estimates, completion history, and iCloud synchronization.", section: 'Work', handler: () => { window.location.href = "/projects/Taskuadro/"; } },
     
     { id: "project-/projects/ThreeTodo/", title: "ThreeTodo App", description: "An iOS task manager organized around Plan, Today, and Thoughts.", section: 'Work', handler: () => { window.location.href = "/projects/ThreeTodo/"; } },

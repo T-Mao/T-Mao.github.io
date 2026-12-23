@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Tarot · Offline Card Journal",
+      "summary": "Designed and built a bilingual progressive web app (PWA) with Preact and TypeScript, featuring 78 illustrated cards and 11 spreads.",
+      "highlights": [
+        "Separated card positions from the original draw so users can flick cards offscreen without changing journal entries or PNG exports.",
+        "Stored readings in IndexedDB and staged service worker updates so failed downloads leave the previous version usable offline.",
+        "Added layout tests that measure text wrapping and tap targets. The release passed 26 unit tests and 321 Playwright cases across Chromium, WebKit, and Firefox."
+      ],
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "url": "/projects/Tarot/"
+    },
+    {
       "name": "Longshot · On-Device Screenshot Stitching",
       "summary": "Built a bilingual progressive web app (PWA) in React and TypeScript that stitches up to 40 screenshots offline. Reused the matching algorithm in a companion iPhone Shortcut.",
       "highlights": [
