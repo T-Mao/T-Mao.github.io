@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Suanpan · Interactive Chinese Abacus",
+      "summary": "Built a bilingual progressive web app (PWA) with TypeScript and Preact. All eight abacus lessons and four quiz types work offline.",
+      "highlights": [
+        "Modeled all 18 bead arrangements per rod so lessons can verify carries and quizzes can accept equivalent answers.",
+        "Separated up to 91 moving beads from the frame in two Canvas 2D layers and limited redraws to the areas the beads cross.",
+        "Tested animation and state restoration in Playwright by tracking a bead mid-move and after the demo. All 18 unit tests and 84 browser tests passed."
+      ],
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-23",
+      "url": "/projects/Suanpan/"
+    },
+    {
       "name": "Tarot · Offline Card Journal",
       "summary": "Designed and built a bilingual progressive web app (PWA) with Preact and TypeScript, featuring 78 illustrated cards and 11 spreads.",
       "highlights": [

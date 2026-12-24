@@ -108,6 +108,8 @@
     
     { id: "project-/projects/Sudoku/", title: "Sudoku: Constraint Solving and Offline Play", description: "A bilingual Sudoku PWA with local puzzle generation, persistent progress, and offline play.", section: 'Work', handler: () => { window.location.href = "/projects/Sudoku/"; } },
     
+    { id: "project-/projects/Suanpan/", title: "Suanpan · Interactive Chinese Abacus", description: "Move the beads by hand, work through eight guided lessons, and practice arithmetic offline in English or Simplified Chinese.", section: 'Work', handler: () => { window.location.href = "/projects/Suanpan/"; } },
+
     { id: "project-/projects/SupTech/", title: "SupTech Apps", description: "Two Flutter apps connecting customers, technicians, and the service workflow.", section: 'Work', handler: () => { window.location.href = "/projects/SupTech/"; } },
     
     { id: "project-/projects/TZAppify/", title: "TZAppify", description: "My independent app practice: product decisions, native iOS development, and release ownership.", section: 'Work', handler: () => { window.location.href = "/projects/TZAppify/"; } },
