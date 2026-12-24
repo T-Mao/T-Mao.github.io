@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+
+
+
+      Video to Ringtone | Tongze Mao
+
+
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Video to Ringtone">
+  <meta property="og:url" content="https://t-mao.github.io/projects/VideoToRingtone/">
+  <meta property="og:description" content="Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.">
+
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png">
+    <meta property="og:image:alt" content="The Video to Ringtone editor shows the Weekdays clip, from 0.6 to 14.9 seconds, beside the sharing controls.">
+
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+
+
+      <meta property="og:image:type" content="image/png">
+
+
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Video to Ringtone">
+  <meta name="twitter:description" content="Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.">
+
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png">
+    <meta name="twitter:image:alt" content="The Video to Ringtone editor shows the Weekdays clip, from 0.6 to 14.9 seconds, beside the sharing controls.">
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/VideoToRingtone/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+
+        <a class="navbar-brand title font-weight-lighter" href="/">
+
+
+              <span class="font-weight-bold">Tongze</span>
+
+
+            Mao
+
+        </a>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+
+
+  <!-- Page/Post style -->
+  <style type="text/css">
+    .project-article .post-title, .project-article .post-content h2 { text-wrap: balance; }
+.project-article .post-content p a, .ringtone-exports caption a { text-decoration: underline; text-underline-offset: .18em; }
+.ringtone-launch { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem; margin-bottom: 1rem; }
+.ringtone-launch a { font-weight: 500; text-decoration: underline; padding-block: .5rem; }
+.ringtone-launch small { font-size: .875rem; color: var(--global-text-color-light); }
+.ringtone-shot, .project-article .app-demo-video { display: block; width: 100%; height: auto; border-radius: .5rem; }
+.project-article .post-content figure { margin: 1.5rem auto; }
+.project-article .post-content .caption { margin: .65rem auto 0; line-height: 1.5; text-wrap: pretty; }
+.ringtone-retry { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 38%); gap: 1.75rem; align-items: start; }
+.project-article .ringtone-retry .app-demo { margin: .35rem auto 0; width: min(100%, 288px); }
+.ringtone-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 600px);
+  margin: 1.5rem auto;
+  gap: 1.25rem;
+}
+.ringtone-pair input, .ringtone-pair label { display: none; }
+.project-article .ringtone-pair figure { margin: 0; min-width: 0; }
+.ringtone-exports { width: 100%; font-variant-numeric: tabular-nums; margin: 1.25rem auto; line-height: 1.35; }
+.ringtone-exports th, .ringtone-exports td {
+  padding: .65rem .5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  text-align: right;
+  white-space: nowrap;
+}
+.ringtone-exports th:first-child { text-align: left; padding-left: 0; white-space: normal; }
+.ringtone-exports tr > :last-child { padding-right: 0; }
+.ringtone-exports tbody th { font-weight: 400; }
+.ringtone-exports caption { caption-side: bottom; color: inherit; padding: .6rem 0 0; font-size: .875rem; text-align: left; }
+@media screen and (max-width: 699px) {
+  .ringtone-retry { display: block; }
+  .project-article .ringtone-retry .app-demo { margin: 1.25rem auto; }
+}
+@media screen and (max-width: 579px) {
+  .ringtone-pair { position: relative; gap: .875rem 0; width: min(100%, 320px); }
+  .ringtone-pair input { display: block; position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+  .ringtone-pair label {
+    display: grid;
+    grid-row: 1;
+    min-height: 44px;
+    place-items: center;
+    margin: 0;
+    font-size: .95rem;
+    border-bottom: 2px solid var(--global-divider-color);
+    cursor: pointer;
+  }
+  .ringtone-pair input:checked + label { font-weight: 600; border-color: currentColor; }
+  .ringtone-pair input:focus-visible + label { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
+  .ringtone-pair figure { grid-column: 1 / -1; }
+  .ringtone-pair input:not(:checked) + label + figure { display: none; }
+  .ringtone-exports { font-size: clamp(.875rem, 3.75vw, 1rem); }
+  .ringtone-exports th, .ringtone-exports td { padding-inline: .25rem; }
+}
+
+  </style>
+
+
+<div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 342;">
+  <header class="post-header">
+    <h1 class="post-title">Video to Ringtone</h1>
+    <p class="post-description">Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.</p>
+  </header>
+
+  <article class="post-content">
+
+      <div class="ringtone-launch">
+  <a href="https://tongze-ringtone.vercel.app/" target="_blank" rel="noopener noreferrer">Open the editor</a>
+  <small>English · <span lang="zh-Hans">简体中文</span></small>
+</div>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/01-editor.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/01-editor.webp" class="project-cover-image ringtone-shot" width="1792" height="828" decoding="async" fetchpriority="high" alt="Video to Ringtone in landscape with 14.3 seconds of audio selected in orange, both fades on, and Share ringtone ready." data-zoomable="" loading="eager" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="the-waveform-was-there-play-was-gray">The waveform was there. Play was gray.</h2>
+
+<p>I wanted my iPhone alarm to play a few seconds from a video in Photos. Apple’s <a href="https://support.apple.com/en-us/120692" rel="external nofollow noopener" target="_blank">GarageBand instructions</a> made sense once I had an audio file. I still needed a way to listen to different cuts and pick one.</p>
+
+<p>I built Video to Ringtone, added it to my Home Screen, and tried it with a screen recording. I picked <strong>14.3 seconds</strong> at random and turned on both fades. I could see the waveform. I couldn’t play the clip, save it, or share it.</p>
+
+<div class="ringtone-retry">
+  <div>
+    <p>My own error message told me to try a newer browser. The same recording exported just fine in a local test. I’d written one error message for several different failures.</p>
+
+    <p>In a test, I interrupted the transfer of preview samples from a Web Worker to the page. All three buttons went gray. The worker sent the preview first, so a failed transfer prevented the export from even starting. I still don’t know what triggered the original failure on my phone.</p>
+
+    <p>I separated the two jobs. Now the export can finish even if the preview transfer fails. The editor can then rebuild the preview from the finished file.</p>
+
+    <p>I also tested the reverse. If encoding fails, I can still listen to the cut. For compatible AAC recordings, I can choose <strong>Retry without fades</strong> to copy the audio frames directly. The editor keeps my selection and waits for me to make that choice.</p>
+
+  </div>
+
+
+  <figure class="app-demo">
+    <video class="app-demo-video" width="828" height="1472" controls="" playsinline="" preload="none" poster="/assets/img/VideoToRingtone/first-frame.webp?0a84656c6caaf761895b3f08500616da" aria-label="Video to Ringtone app demonstration">
+      <source src="/assets/video/video-to-ringtone.mp4?c9f1fe96bb5ba1d349af23c9baa6a0c8" type="video/mp4"></source>
+      <a href="/assets/video/video-to-ringtone.mp4">Watch the Video to Ringtone demonstration</a>.
+    </video>
+    <figcaption class="caption">Offline test, 12 seconds, silent. I trim the clip, trigger an export failure, then save the same selection without fades.</figcaption>
+  </figure>
+
+
+</div>
+
+<hr class="article-section-divider">
+<h2 id="finding-the-first-syllable">Finding the first syllable</h2>
+
+<p>I find the start of a word by getting it slightly wrong. If I hear the tail of the previous word, I move the left handle forward. If I lose the first syllable, I back up a tenth of a second.</p>
+
+<div class="ringtone-pair" role="group" aria-label="Two ways to adjust the cut">
+  <input type="radio" name="ringtone-edit" id="ringtone-drag" checked>
+  <label for="ringtone-drag">Drag</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/03-trim.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/03-trim.webp" class="ringtone-shot" width="828" height="1704" decoding="async" alt="The orange handles select audio from 0.6 to 14.9 seconds. Both fade controls are on." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">Drag the middle to move both ends together.</figcaption>
+
+</figure>
+
+  <input type="radio" name="ringtone-edit" id="ringtone-time">
+  <label for="ringtone-time">Fine adjustment</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/04-precision.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/04-precision.webp" class="ringtone-shot" width="828" height="1704" decoding="async" alt="The Start dialog shows 0:00.6 between minus and plus buttons, above Done." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">Tap either time to adjust it in tenths of a second.</figcaption>
+
+</figure>
+
+</div>
+
+<p>With a long video, fitting the whole recording onto a phone screen makes it easy to skip a sentence with one small drag. So I gave the editor two timelines. The thin slider covers the whole recording. The waveform shows <strong>up to 60 seconds</strong> around the cut.</p>
+
+<style>
+  #ringtone-window {
+    --rt-accent: #c44508;
+    --rt-thumb: #e55313;
+    --rt-muted: #65707e;
+    --rt-fill: #e6e9ee;
+    --rt-panel: #f7f8fa;
+    --rt-plot: #fff;
+    --rt-line: #808b99;
+    margin: 1.5rem 0;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  html[data-theme='dark'] #ringtone-window {
+    --rt-accent: #ff955d;
+    --rt-thumb: #ff803e;
+    --rt-muted: #b5bac5;
+    --rt-fill: #383d46;
+    --rt-panel: #22252b;
+    --rt-plot: #181a1e;
+    --rt-line: #828997;
+  }
+  #ringtone-window .rt-shell {
+    border: 1px solid var(--global-divider-color);
+    background: var(--rt-panel);
+    border-radius: 0.75rem;
+    padding: 0.5rem clamp(0.9rem, 4vw, 1.5rem) 1rem;
+  }
+  #ringtone-window .rt-heading,
+  #ringtone-window .rt-scale,
+  #ringtone-window .rt-readout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  #ringtone-window .rt-heading label {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  #ringtone-window button {
+    background: none;
+    border: 0;
+    min-width: 44px;
+    min-height: 44px;
+    color: var(--rt-accent);
+    font-size: 0.9rem;
+    padding: 0;
+    cursor: pointer;
+  }
+  #ringtone-window button:hover {
+    text-decoration: underline;
+  }
+  #ringtone-window .rt-track {
+    position: relative;
+    height: 10px;
+    margin-top: 14px;
+    background: var(--rt-fill);
+    border-radius: 5px;
+  }
+  #ringtone-window .rt-frame {
+    position: absolute;
+    height: 100%;
+    background: var(--rt-muted);
+    border-radius: inherit;
+  }
+  #ringtone-window input[type='range'] {
+    appearance: none;
+    -webkit-appearance: none;
+    position: absolute;
+    z-index: 1;
+    left: calc(var(--rt-inset) - 12px);
+    width: calc(100% - 2 * var(--rt-inset) + 24px);
+    height: 44px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    cursor: ew-resize;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    touch-action: pan-y;
+  }
+  #ringtone-window input::-webkit-slider-thumb {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--rt-plot);
+    border-radius: 50%;
+    background: var(--rt-thumb);
+    box-shadow: 0 1px 4px #0004;
+  }
+  #ringtone-window input::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 24px;
+    height: 24px;
+    border: 3px solid var(--rt-plot);
+    border-radius: 50%;
+    background: var(--rt-thumb);
+    box-shadow: 0 1px 4px #0004;
+  }
+  #ringtone-window input:focus-visible,
+  #ringtone-window button:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+  #ringtone-window svg {
+    display: block;
+    width: 100%;
+  }
+  #ringtone-window .rt-projection {
+    height: clamp(26px, 5vw, 40px);
+    fill: var(--rt-fill);
+  }
+  #ringtone-window .rt-wave {
+    height: clamp(65px, 13vw, 93px);
+    background: var(--rt-plot);
+    box-shadow: 0 0 0 1px var(--rt-fill);
+    border-radius: 0.3rem;
+  }
+  #ringtone-window .rt-highlight {
+    fill: var(--rt-accent);
+    fill-opacity: 0.1;
+    stroke: var(--rt-accent);
+    stroke-width: 2;
+  }
+  #ringtone-window .rt-scale {
+    color: var(--rt-muted);
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+  }
+  #ringtone-window .rt-readout {
+    border-top: 1px solid var(--global-divider-color);
+    margin-top: 0.875rem;
+    padding-top: 0.875rem;
+    color: var(--rt-accent);
+    font-size: clamp(0.875rem, 3.8vw, 1.05rem);
+    font-weight: 600;
+  }
+  #ringtone-window output {
+    color: inherit;
+  }
+  @media (forced-colors: active) {
+    #ringtone-window input[type='range'] {
+      appearance: auto;
+    }
+    #ringtone-window .rt-wave use {
+      stroke: CanvasText;
+    }
+    #ringtone-window .rt-wave .rt-highlight {
+      stroke: Highlight;
+    }
+  }
+  @media print {
+    #ringtone-window .rt-live {
+      display: none;
+    }
+    #ringtone-window .rt-static[hidden] {
+      display: block !important;
+    }
+  }
+</style>
+
+<div id="ringtone-window">
+  <div class="rt-static">
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/12-audio-window.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/12-audio-window.webp" class="ringtone-shot" width="1840" height="760" decoding="async" alt="In a 98-second recording, the editor has decoded seconds 38 to 98. The selected clip runs from 62.5 to 68.3 seconds." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+</figure>
+
+  </div>
+  <figure class="rt-live" hidden="">
+    <div class="rt-shell">
+      <div class="rt-heading">
+        <label for="rt-position">98-second recording</label>
+        <button type="button" aria-label="Reset clip position">Reset</button>
+      </div>
+      <div class="rt-track">
+        <span class="rt-frame"></span>
+        <input id="rt-position" type="range" min="0" max="92.2" step="0.1" value="62.5" aria-describedby="rt-help">
+      </div>
+      <svg class="rt-projection" viewbox="0 0 600 36" preserveaspectratio="none" aria-hidden="true">
+        <polygon></polygon>
+      </svg>
+      <svg class="rt-wave" viewbox="0 0 600 84" preserveaspectratio="none" aria-hidden="true">
+        <defs>
+          <clippath id="rt-focus"><rect id="rt-cut" y="0" height="84"></rect></clippath>
+          <path id="rt-peaks" fill="none" stroke-width="2.4" stroke-linecap="round"></path>
+        </defs>
+        <rect class="rt-highlight" y="1" height="82" rx="3"></rect>
+        <use href="#rt-peaks" stroke="var(--rt-line)"></use>
+        <use href="#rt-peaks" stroke="var(--rt-accent)" clip-path="url(#rt-focus)"></use>
+      </svg>
+      <div class="rt-scale">
+<span class="rt-from"></span><span>60-second window</span><span class="rt-to"></span>
+</div>
+      <div class="rt-readout">
+        <span>5.8 s clip</span>
+        <output for="rt-position" aria-live="off"></output>
+      </div>
+    </div>
+    <figcaption class="caption" id="rt-help">
+      Move the orange dot with a finger, mouse, or arrow keys. The waveform changes only when the clip leaves the shaded minute.
+    </figcaption>
+  </figure>
+</div>
+<script defer src="/assets/js/ringtone-window.js?2d2682c378f587285a315306dd5883d7"></script>
+
+<p>I made this example with a 98-second test video. I moved the start to 62.5 seconds, then shortened the clip to end at 68.3. Both ends still fit in the last minute, so the editor could reuse the audio it had already decoded.</p>
+
+<p>I use <a href="https://mediabunny.dev/guide/reading-media-files" rel="external nofollow noopener" target="_blank">Mediabunny</a> to read the local audio track. One minute of stereo sound at 48 kHz takes about <strong>22 MiB</strong> as 32-bit samples. An hour would take <strong>1.29 GiB</strong> just for those samples.</p>
+
+<hr class="article-section-divider">
+<h2 id="why-stop-at-298-seconds">Why stop at 29.8 seconds?</h2>
+
+<p>On iOS 26, the share sheet can offer <a href="https://www.macrumors.com/how-to/ios-set-custom-iphone-ringtone/" rel="external nofollow noopener" target="_blank">Use as Ringtone</a> for a short audio file. I wanted to keep the file under 30 seconds. The editor measures my selection, but the phone checks the finished file. Here’s how much the two differed in my tests.</p>
+
+<table class="ringtone-exports">
+  <caption>Three WebKit exports of the same <a href="https://github.com/ggml-org/whisper.cpp/blob/c331e9ca30b539cb5104150cabd654b6d6cd011c/samples/jfk.wav" rel="external nofollow noopener" target="_blank">public speech sample</a>. I measured each file with ffprobe and rounded to milliseconds.</caption>
+  <thead><tr>
+<th scope="col">Export</th>
+<th scope="col">Selected</th>
+<th scope="col">M4A file</th>
+</tr></thead>
+  <tbody>
+    <tr>
+<th scope="row">Default cut</th>
+<td>29.800 s</td>
+<td>29.813 s</td>
+</tr>
+    <tr>
+<th scope="row">Both fades</th>
+<td>14.300 s</td>
+<td>14.302 s</td>
+</tr>
+    <tr>
+<th scope="row">Direct copy</th>
+<td>14.300 s</td>
+<td>14.280 s</td>
+</tr>
+  </tbody>
+</table>
+
+<p>I used the same start and end marks for the last two clips. AAC stores audio in frames, and a cut can land in the middle of one. With both fades on, the encoder gave me two extra milliseconds. Direct copy kept only complete frames inside the cut, so the file came out 20 milliseconds shorter.</p>
+
+<p>I leave 0.2 seconds of room and reopen every finished M4A to check the duration. If it reaches 30 seconds, the editor rejects it. I prepare the file before enabling <strong>Share ringtone</strong> so the tap can open the <a href="https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share" rel="external nofollow noopener" target="_blank">share sheet</a> immediately.</p>
+
+<p><strong>A five-second file can still contain the wrong five seconds.</strong> My tests decode the export and compare its waveform with the source speech at the selected start, allowing for a small encoding delay. I also check the timestamps of every audio frame and verify that the test video’s location, title, and owner tags are gone.</p>
+
+<hr class="article-section-divider">
+<h2 id="back-to-clock">Back to Clock</h2>
+
+<p>I built the editor in TypeScript and Preact as an installable progressive web app. It processes recordings on the device. Vercel Web Analytics counts visits to the start screen. I stop reporting before the file picker or library opens, so file names, audio, and edits stay out of analytics.</p>
+
+<p>Tapping the bookmark saves the finished sound and its name in the browser’s local database. I can shorten the cut and save another version without losing the first.</p>
+
+<p>In one test I installed an update while editing, went offline, and reloaded. The new version opened with the saved clip still in my library. Clearing site data can erase the library, so I download the sounds I want to keep.</p>
+
+<div class="ringtone-pair" role="group" aria-label="Saved clips and the alarm guide">
+  <input type="radio" name="ringtone-finish" id="ringtone-saved" checked>
+  <label for="ringtone-saved">Saved clips</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/06-library.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/06-library.webp" class="ringtone-shot" width="828" height="1704" decoding="async" alt="My ringtones lists Short version at 4.3 seconds and Weekdays at 14.3 seconds, with controls for the longer clip." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">Two cuts from the same recording.</figcaption>
+
+</figure>
+
+  <input type="radio" name="ringtone-finish" id="ringtone-guide">
+  <label for="ringtone-guide">Alarm guide</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/05-alarm-guide.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/VideoToRingtone/05-alarm-guide.webp" class="ringtone-shot" width="828" height="1704" decoding="async" alt="The editor’s guide explains how to share the file, choose a sound in Clock, and check the call ringtone." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">I put the iPhone instructions beside the export controls.</figcaption>
+
+</figure>
+
+</div>
+
+<p>On an iPhone, tap <strong>Share ringtone</strong> and look for <strong>Use as Ringtone</strong>. If it’s missing, save the M4A to Files and try sharing it there. Importing the sound <a href="https://www.idownloadblog.com/2025/07/10/how-to-use-audio-file-as-iphone-ringtone/" rel="external nofollow noopener" target="_blank">can also change the call ringtone</a>.</p>
+
+<p>In <a href="https://support.apple.com/guide/iphone/set-an-alarm-iph2909d3a74/ios" rel="external nofollow noopener" target="_blank">Clock</a>, open a regular alarm, tap <strong>Sound</strong>, choose the saved name, and save the alarm. This is where I’m glad I called the longer cut <em>Weekdays</em>.</p>
+
+
+  </article>
+
+
+
+
+</div>
+
+
+    </main>
+
+    <!-- Footer -->
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+      © 2026
+      Tongze
+
+      Mao. All rights reserved.
+
+
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>

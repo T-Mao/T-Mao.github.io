@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Video to Ringtone",
+      "summary": "Built a bilingual progressive web app (PWA) in TypeScript and Preact that turns video clips into iPhone ringtones on the device, even offline.",
+      "highlights": [
+        "Used a Web Worker to decode up to 60 seconds of audio at a time and reused those samples as users adjusted the cut.",
+        "Separated preview from export so a failed preview transfer no longer blocks saving. Added a direct AAC copy option when encoding fails.",
+        "Compared exported audio with the source waveform at the selected start time and verified AAC timestamps and metadata with ffprobe. All 10 unit tests and 92 Playwright checks passed."
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-24",
+      "url": "/projects/VideoToRingtone/"
+    },
+    {
       "name": "Suanpan · Interactive Chinese Abacus",
       "summary": "Built a bilingual progressive web app (PWA) with TypeScript and Preact. All eight abacus lessons and four quiz types work offline.",
       "highlights": [

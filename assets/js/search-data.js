@@ -126,6 +126,8 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/VideoToRingtone/", title: "Video to Ringtone", description: "Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.", section: 'Work', handler: () => { window.location.href = "/projects/VideoToRingtone/"; } },
+
     { id: "project-/projects/VirtualMemorySimulator/", title: "Virtual Memory Simulator (C)", description: "A C simulator for address translation, page faults, and FIFO/LRU replacement.", section: 'Work', handler: () => { window.location.href = "/projects/VirtualMemorySimulator/"; } },
     
     { id: "project-/projects/WayLater/", title: "WayLater App", description: "Letters to your future self, with date-based delivery and a personal archive.", section: 'Work', handler: () => { window.location.href = "/projects/WayLater/"; } },
