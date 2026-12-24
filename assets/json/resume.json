@@ -153,11 +153,12 @@
       "summary": "Built a bilingual progressive web app (PWA) with TypeScript and Preact. All eight abacus lessons and four quiz types work offline.",
       "highlights": [
         "Modeled all 18 bead arrangements per rod so lessons can verify carries and quizzes can accept equivalent answers.",
-        "Separated up to 91 moving beads from the frame in two Canvas 2D layers and limited redraws to the areas the beads cross.",
-        "Tested animation and state restoration in Playwright by tracking a bead mid-move and after the demo. All 18 unit tests and 84 browser tests passed."
+        "Designed retry hints that compare answers rod by rod and highlight which beads to recheck without giving away the answer.",
+        "Rendered up to 91 beads on a separate Canvas 2D layer, redrawing only the areas the beads cross.",
+        "Automated 8,142 layout checks across Chromium, Firefox, and WebKit. All 20 unit tests and 99 Playwright tests passed."
       ],
       "startDate": "2026-12-23",
-      "endDate": "2026-12-23",
+      "endDate": "2026-12-24",
       "url": "/projects/Suanpan/"
     },
     {

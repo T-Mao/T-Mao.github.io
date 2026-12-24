@@ -389,7 +389,7 @@
 .suanpan-shot, .project-article .app-demo-video { display: block; width: 100%; height: auto; border-radius: .5rem; }
 .project-article .post-content figure { margin: 1.5rem auto; }
 .project-article .post-content .caption { margin: .65rem auto 0; line-height: 1.5; text-wrap: pretty; }
-.project-article .post-content .app-demo { width: min(100%, 580px); }
+.project-article .post-content .app-demo { width: min(100%, 476px); }
 .suanpan-motion {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -422,20 +422,27 @@
 .suanpan-compare input:focus-visible + label { outline: 2px solid var(--global-theme-color); outline-offset: 2px; }
 .project-article .suanpan-compare figure { grid-column: 1 / -1; grid-row: 2; margin: 0; }
 .suanpan-values input:not(:checked) + label + figure { display: none; }
-.suanpan-pair { width: min(100%, 580px); }
-.suanpan-pair input, .suanpan-pair label { display: none; }
-@media screen and (max-width: 559px) {
-  .suanpan-pair { width: min(100%, 314px); }
-  .suanpan-pair input { display: block; }
-  .suanpan-pair label { display: grid; }
-  .suanpan-carry-panel, .suanpan-quiz-panel { aspect-ratio: 780 / 1380; object-fit: cover; object-position: left; }
-  .suanpan-pair input:last-of-type:checked ~ figure img { object-position: right; }
-  body:has(#suanpan-carry-right:checked) .suanpan-carry-panel,
-  body:has(#suanpan-quiz-right:checked) .suanpan-quiz-panel { object-position: right; }
+.suanpan-history { margin-block: 1rem; }
+.suanpan-history summary {
+  width: fit-content;
+  padding-block: .625rem;
+  font-size: .95rem;
+  cursor: pointer;
 }
-@media print {
-  .suanpan-pair input, .suanpan-pair label { display: none; }
-  .suanpan-pair img { aspect-ratio: auto; }
+.suanpan-history summary:hover { text-decoration: underline; }
+.suanpan-history .suanpan-compare { margin-top: .5rem; }
+.suanpan-early { width: min(100%, 580px); }
+.suanpan-pair { width: min(100%, 640px); column-gap: 1rem; }
+.suanpan-early :is(input, label), .suanpan-pair :is(input, label) { display: none; }
+.project-article .suanpan-pair figure { grid-area: auto; min-width: 0; }
+@media screen and (max-width: 559px) {
+  .suanpan-pair, .suanpan-early { width: min(100%, 314px); column-gap: 0; }
+  .suanpan-compare input { display: block; }
+  .suanpan-compare label { display: grid; }
+  .project-article .suanpan-pair figure { grid-area: 2 / 1 / 3 / -1; }
+  .suanpan-pair input:not(:checked) + label + figure { display: none; }
+  .suanpan-early-panel { aspect-ratio: 780 / 1380; object-fit: cover; object-position: left; }
+  body:has(#suanpan-second:checked) .suanpan-early-panel { object-position: right; }
 }
 
   </style>
@@ -476,15 +483,40 @@
 
 <p>The arrow pointed to exactly the right bead. I still had to hunt for the question.</p>
 
-<p>I was trying a lesson on my phone. The abacus showed <strong>13</strong>. The largest text on the screen told me to slide a bead down. Tucked inside a menu at the top was the problem I was supposed to be solving, <strong>8 + 4</strong>.</p>
+<p>I was testing the first version of my <strong>Carry</strong> lesson on my phone. The abacus showed <strong>13</strong>. The largest text told me to slide a bead down. I finally spotted <strong>8 + 4</strong> in small type next to the name of the lesson.</p>
 
 <p>I could follow every arrow and get a check mark. Would I know why I had just subtracted one to add four?</p>
 
-<div class="suanpan-compare suanpan-pair" role="group" aria-label="The Carry lesson before and after the redesign">
-  <input type="radio" name="suanpan-carry" id="suanpan-carry-left" checked>
-  <label for="suanpan-carry-left">Before</label>
-  <input type="radio" name="suanpan-carry" id="suanpan-carry-right">
-  <label for="suanpan-carry-right">After</label>
+<p>A <em>suanpan</em> is a Chinese abacus. The arithmetic you do with it is called <a href="https://ich.unesco.org/en/RL/chinese-zhusuan-knowledge-and-practices-of-mathematical-calculation-through-the-abacus-00853" rel="external nofollow noopener" target="_blank"><em>zhusuan</em></a>. Only beads pushed toward the horizontal beam count. On the rightmost rod, an upper bead is worth five and a lower bead is worth one. One rod to the left, each bead is worth ten times as much.</p>
+
+<p>Set 8 with one upper bead and three lower beads. There are only two lower beads left. How do you add four? In the <strong>Carry</strong> lesson, I split four into a ten I can add and a six I can take back.</p>
+
+<ol>
+  <li>
+<strong>8 + 10 = 18.</strong> Push one lower bead up on the tens rod.</li>
+  <li>
+<strong>18 − 5 = 13.</strong> Move the upper bead away from the beam on the units rod.</li>
+  <li>
+<strong>13 − 1 = 12.</strong> Slide one lower bead down on that same rod.</li>
+</ol>
+
+<figure class="app-demo">
+    <video class="app-demo-video" width="1280" height="1530" controls="" playsinline="" preload="none" poster="/assets/img/Suanpan/first-move.webp?f61aa1fc894755c842b1b7adbb26721a" aria-label="Suanpan app demonstration">
+      <source src="/assets/video/suanpan.mp4?3f003876a2041b741cfdb772941696af" type="video/mp4"></source>
+      <a href="/assets/video/suanpan.mp4">Watch the Suanpan demonstration</a>.
+    </video>
+    <figcaption class="caption">I start at 8, add 10, and take away 5. At 13 I open the steps, close them, and slide one bead down to reach 12.</figcaption>
+  </figure>
+
+<p>I moved <strong>8 + 4</strong> above the beads. Then I counted how many times I’d asked someone to subtract one. I’d written it in a sentence, repeated it in an equation, and described the gesture. The arrow was still there, too.</p>
+
+<details class="suanpan-history">
+  <summary>Compare my first two designs</summary>
+  <div class="suanpan-compare suanpan-early" role="group" aria-label="Two earlier versions of the Carry lesson">
+    <input type="radio" name="suanpan-early" id="suanpan-first" checked>
+    <label for="suanpan-first">First design</label>
+    <input type="radio" name="suanpan-early" id="suanpan-second">
+    <label for="suanpan-second">Second design</label>
 
 
 
@@ -503,36 +535,77 @@
 
       <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/02-carry.webp" sizes="95vw"></source>
 
-    <img src="/assets/img/Suanpan/02-carry.webp" class="suanpan-shot suanpan-carry-panel" width="1584" height="1380" decoding="async" alt="Two versions of the third step. On the left, 8 + 4 is inside the Carry menu. On the right it appears above the explanation, equation, and gesture." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/Suanpan/02-carry.webp" class="suanpan-shot suanpan-early-panel" width="1584" height="1380" decoding="async" alt="In the first design, 8 + 4 sits inside the Carry menu. In the second, it appears above the explanation, equation, and gesture." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
-    <figcaption class="caption">I moved the question out of the menu and put it above the board. The word “Now” beside 13 tells you the calculation is still in progress.</figcaption>
+    <figcaption class="caption">I recreated the first design for this comparison. In the second, I could see the question but had four lines to read before moving a bead.</figcaption>
+
+</figure>
+
+  </div>
+</details>
+
+<p>I kept the question and put the goal and gesture on one line. The arrow shows where to put your finger and disappears when you grab a bead. Tap the line to see how you got to 13.</p>
+
+<div class="suanpan-compare suanpan-pair" role="group" aria-label="The current Carry lesson and its calculation">
+  <input type="radio" name="suanpan-carry" id="suanpan-carry-left" checked>
+  <label for="suanpan-carry-left">Next move</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/02b-carry.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/Suanpan/02b-carry.webp" class="suanpan-shot" width="786" height="1516" decoding="async" alt="With 13 on the abacus, the prompt beneath 8 + 4 reads Subtract 1 to get 12 and Slide 1 down. An arrow marks the bead." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">The next move fits on one line.</figcaption>
+
+</figure>
+
+  <input type="radio" name="suanpan-carry" id="suanpan-carry-right">
+  <label for="suanpan-carry-right">All three steps</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/02c-steps.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/Suanpan/02c-steps.webp" class="suanpan-shot" width="786" height="1516" decoding="async" alt="The steps panel shows the three equations and highlights the current one, 13 − 1 = 12." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">Closing the steps leaves every bead in place.</figcaption>
 
 </figure>
 
 </div>
-
-<p>A <em>suanpan</em> is a Chinese abacus. The arithmetic you do with it is called <a href="https://ich.unesco.org/en/RL/chinese-zhusuan-knowledge-and-practices-of-mathematical-calculation-through-the-abacus-00853" rel="external nofollow noopener" target="_blank"><em>zhusuan</em></a>. Only beads pushed toward the horizontal beam count. On the rightmost rod, an upper bead is worth five and a lower bead is worth one. One rod to the left, each bead is worth ten times as much.</p>
-
-<p>Set 8 with one upper bead and three lower beads. There are only two lower beads left. How do you add four? In the <strong>Carry</strong> lesson, I split four into a ten I can add and a six I can take back.</p>
-
-<ol>
-  <li>
-<strong>8 + 10 = 18.</strong> Push one lower bead up on the tens rod.</li>
-  <li>
-<strong>18 − 5 = 13.</strong> Move the upper bead away from the beam on the units rod.</li>
-  <li>
-<strong>13 − 1 = 12.</strong> Slide one lower bead down on that same rod.</li>
-</ol>
-
-<figure class="app-demo">
-    <video class="app-demo-video" width="1440" height="1158" controls="" playsinline="" preload="none" poster="/assets/img/Suanpan/first-move.webp?0eec3f247756cabdd4892b4e1cddcd13" aria-label="Suanpan app demonstration">
-      <source src="/assets/video/suanpan.mp4?cb4d269286141a7270bf351dc41bcb4b" type="video/mp4"></source>
-      <a href="/assets/video/suanpan.mp4">Watch the Suanpan demonstration</a>.
-    </video>
-    <figcaption class="caption">Adding four in three moves. The board goes from 8 to 18, then to 13 and finally to 12.</figcaption>
-  </figure>
 
 <hr class="article-section-divider">
 <h2 id="two-ways-to-make-13">Two ways to make 13</h2>
@@ -618,17 +691,15 @@
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/07-recovery.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/Suanpan/07-recovery.webp" class="suanpan-shot" width="1620" height="1200" decoding="async" alt="A rosewood board shows 1,013. Under 8 + 4, the lesson now asks for 1,013 minus 1,000, with an arrow on the thousands rod." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/Suanpan/07-recovery.webp?35387f67dad7dc9aaaa6801498343437" class="suanpan-shot" width="2060" height="1410" decoding="async" alt="A rosewood board shows 1,013. The prompt below 8 + 4 says Reset rod 4. An arrow points down on the thousands rod." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
-    <figcaption class="caption">The question stays put. The next move changes to 1,013 − 1,000 = 13.</figcaption>
+    <figcaption class="caption">Counting from the right, the fourth rod is worth thousands. Sliding one bead down takes me back to 13.</figcaption>
 
 </figure>
 
-<p>Each step has a starting board, a move, and a target board. If I move the wrong group of beads, the lesson works out how to put it back. The equation, gesture, arrow, and <strong>Demo</strong> button all use that same correction.</p>
+<p>Each step has a starting board, a move, and a target board. If I disturb another rod, the lesson works out how to put it back first. Here the prompt changes to <strong>Reset rod 4</strong>. Tapping it shows <strong>1,013 − 1,000 = 13</strong>. Once I fix that rod, the arrow returns to the ones.</p>
 
 <p>Demo shows the next move, then gives me my attempt back, mistake included. That made for an unusual test. <strong>A demo that never played would finish in exactly the right state.</strong></p>
 
@@ -816,11 +887,13 @@
 <hr class="article-section-divider">
 <h2 id="why-23-is-a-good-wrong-answer">Why 23 is a good wrong answer</h2>
 
-<div class="suanpan-compare suanpan-pair" role="group" aria-label="The last quiz question and the results">
+<p>In <strong>Quiz</strong>, I can practice reading or setting numbers, addition and subtraction, or multiplication and division. Each set has five questions at one of three difficulty levels.</p>
+
+<p>For the last reading question, I set up a board showing 28 and chose <strong>23</strong>. A line went through my answer. A thin outline appeared around the two upper beads on the units rod. One of them was touching the beam, worth exactly the five I’d missed.</p>
+
+<div class="suanpan-compare suanpan-pair" role="group" aria-label="A reading quiz after a wrong answer and after a retry">
   <input type="radio" name="suanpan-quiz" id="suanpan-quiz-left" checked>
-  <label for="suanpan-quiz-left">Question</label>
-  <input type="radio" name="suanpan-quiz" id="suanpan-quiz-right">
-  <label for="suanpan-quiz-right">Results</label>
+  <label for="suanpan-quiz-left">Hint</label>
 
 
 
@@ -837,21 +910,57 @@
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/08-next-set.webp" sizes="95vw"></source>
+      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/08a-review.webp" sizes="95vw"></source>
 
-    <img src="/assets/img/Suanpan/08-next-set.webp" class="suanpan-shot suanpan-quiz-panel" width="1584" height="1380" decoding="async" alt="A reading quiz offers 23, 18, 28, and 27. The adjacent results screen shows four correct on the first try out of five." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/Suanpan/08a-review.webp" class="suanpan-shot" width="786" height="1516" decoding="async" alt="A gold abacus shows 28. The choice 23 is crossed out. A thin outline marks the upper beads of the rightmost rod." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
-    <figcaption class="caption">I missed an earlier question and got it on my second try. The score still reads 4 out of 5.</figcaption>
+    <figcaption class="caption">The hint gives me a place to look. I can try again.</figcaption>
+
+</figure>
+
+  <input type="radio" name="suanpan-quiz" id="suanpan-quiz-right">
+  <label for="suanpan-quiz-right">After the retry</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+    <img src="/assets/img/Suanpan/08-next-set.webp?5ae1f3691c624e6085f9cdb946dba7f5" class="suanpan-shot" width="786" height="1516" decoding="async" alt="The answer 28 is correct on the second try. The score is 4 out of 5. The next set covers addition and subtraction at Medium difficulty." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">I got the fifth question on my second try. The score counts first tries.</figcaption>
 
 </figure>
 
 </div>
 
-<p>The board shows 28. Miss the upper bead worth five and you get 23. Overlook a ten and you get 18. Miss a single lower bead on the units rod and you get 27. I draw the choices from nearby values so a wrong answer can give you a clue about which bead to look at again.</p>
+<p>What if I’m off by just one? Reading <strong>28 as 27</strong> changes a lower bead on the units rod. Reading <strong>30 as 29</strong> changes two rods. I’d want to check the tens first.</p>
 
-<p>The eight lessons cover 30 steps, from a single bead to carrying twice in <strong>99 + 1</strong>. In Quiz, you can practice reading and setting numbers or try the four arithmetic operations at three levels of difficulty.</p>
+<details class="suanpan-history">
+  <summary>Compare the two hints</summary>
+  <div class="suanpan-compare suanpan-pair" role="group" aria-label="Two reading errors that are both off by one">
+    <input type="radio" name="suanpan-hints" id="suanpan-units" checked>
+    <label for="suanpan-units">28 read as 27</label>
+
+
+
+
+
+
 
 <figure>
   <picture>
@@ -862,9 +971,68 @@
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/09-twelve.webp" sizes="95vw"></source>
+      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/answer-27.webp" sizes="95vw"></source>
 
-    <img src="/assets/img/Suanpan/09-twelve.webp" class="suanpan-shot" width="1760" height="1288" decoding="async" alt="The Carry lesson in Simplified Chinese shows 8 + 4 = 12 on a nine-rod Pearl abacus." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/Suanpan/answer-27.webp" class="suanpan-shot" width="786" height="1348" decoding="async" alt="With 27 crossed out, the outline surrounds the lower beads on the rightmost rod of a board showing 28." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">The tens match. Count the ones again.</figcaption>
+
+</figure>
+
+    <input type="radio" name="suanpan-hints" id="suanpan-tens">
+    <label for="suanpan-tens">30 read as 29</label>
+
+
+
+
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/Suanpan/answer-29.webp" sizes="95vw"></source>
+
+    <img src="/assets/img/Suanpan/answer-29.webp" class="suanpan-shot" width="786" height="1348" decoding="async" alt="With 29 crossed out, the outline marks the lower beads on the tens rod of a board showing 30." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+    <figcaption class="caption">Two tens or three? Start one rod to the left.</figcaption>
+
+</figure>
+
+  </div>
+</details>
+
+<p>I turn the selected number back into beads and compare the rods from left to right. On the first rod that differs, I highlight the upper beads, the lower beads, or both. I drew on <a href="https://journals.sagepub.com/doi/10.3102/0034654314564881" rel="external nofollow noopener" target="_blank">Van der Kleij and colleagues’ review of feedback in computer-based learning</a> when designing retries. I can tell which beads differ. I can’t tell why someone chose 23.</p>
+
+<hr class="article-section-divider">
+<h2 id="keeping-my-place">Keeping my place</h2>
+
+<p>The eight lessons cover 30 steps, from moving a single bead to carrying twice in <strong>99 + 1</strong>. I was testing step seven of that lesson on a short landscape screen. I opened the list, and it started at step one.</p>
+
+<p>The close button had taken focus. Now I check where the current row sits after the panel opens and whenever it changes size. If the header hides the row or it falls below the screen, I scroll it into view.</p>
+
+<p>I ran 118 lesson and quiz states across both languages at 23 viewport sizes in each of three browser engines. The <strong>8,142 layout checks</strong> covered Chromium, Firefox, and WebKit. I looked for overlapping controls, clipped text, and small tap targets, including on screens with simulated safe areas.</p>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+    <img src="/assets/img/Suanpan/09-twelve.webp?8db45316146cba641d42d69a416b0b83" class="suanpan-shot" width="1668" height="1460" decoding="async" alt="The Carry lesson in Simplified Chinese shows 8 + 4 = 12 on a nine-rod Pearl abacus." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -874,7 +1042,7 @@
 
 <p>I built Suanpan as an installable progressive web app (PWA). After the first complete download you can practice offline. The browser keeps a separate board for each mode, plus lesson progress and scores. Clearing site data removes those saves.</p>
 
-<p>Try this in <strong>Learn</strong>. Open the lesson menu and choose <strong>Carry</strong>. Stop at 13 and cover the arrow. Which bead would you move, and why?</p>
+<p>Try this in <strong>Learn</strong>. Open the lesson menu and choose <strong>Carry</strong>. Stop at 13 and cover the arrow. Which bead would you move, and why? Tap the instruction to check your reasoning.</p>
 
 
   </article>
