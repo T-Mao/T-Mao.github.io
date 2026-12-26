@@ -22,7 +22,7 @@
 
 </title>
 <meta name="author" content="Tongze Mao">
-<meta name="description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix Mandarin and English speech with a recording on your device.">
+<meta name="description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix a spoken reminder with the original sound on your device.">
 
   <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
 
@@ -38,9 +38,9 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tongze Mao | Video to Ringtone">
   <meta property="og:url" content="https://t-mao.github.io/projects/VideoToRingtone/">
-  <meta property="og:description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix Mandarin and English speech with a recording on your device.">
+  <meta property="og:description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix a spoken reminder with the original sound on your device.">
 
-    <meta property="og:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png">
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png?v=fe7fd1b5a9a2">
     <meta property="og:image:alt" content="Video to Ringtone in dark mode with two spoken reminders and separate volume controls for the voice and recording.">
 
       <meta property="og:image:width" content="1200">
@@ -55,9 +55,9 @@
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Video to Ringtone">
-  <meta name="twitter:description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix Mandarin and English speech with a recording on your device.">
+  <meta name="twitter:description" content="Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix a spoken reminder with the original sound on your device.">
 
-    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png">
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/VideoToRingtone/share.png?v=fe7fd1b5a9a2">
     <meta name="twitter:image:alt" content="Video to Ringtone in dark mode with two spoken reminders and separate volume controls for the voice and recording.">
 
 
@@ -384,9 +384,8 @@
   <style type="text/css">
     .project-article .post-title, .project-article .post-content h2 { text-wrap: balance; }
 .project-article .post-content p a, .ringtone-exports caption a { text-decoration: underline; text-underline-offset: .18em; }
-.ringtone-launch { display: flex; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem; margin-bottom: 1rem; }
-.ringtone-launch a { font-weight: 500; text-decoration: underline; padding-block: .5rem; }
-.ringtone-launch small { font-size: .875rem; color: var(--global-text-color-light); }
+.ringtone-launch { margin-bottom: 1rem; }
+.ringtone-launch a { display: inline-block; font-weight: 500; text-decoration: underline; padding-block: .5rem; }
 .ringtone-shot, .project-article .app-demo-video { display: block; width: 100%; height: auto; border-radius: .5rem; }
 .project-article .post-content figure { margin: 1.5rem auto; }
 .project-article .post-content .caption { margin: .65rem auto 0; line-height: 1.5; text-wrap: pretty; }
@@ -440,7 +439,6 @@
 .ringtone-extra { margin-block: 1rem; }
 .ringtone-extra summary { display: list-item; width: fit-content; padding: .6rem 0; cursor: pointer; font-weight: 500; }
 .ringtone-extra[open] summary { color: var(--global-theme-color); }
-.ringtone-extra .ringtone-pair { margin-top: .75rem; }
 .project-article .ringtone-extra .rt-exports { margin: .5rem 0 1.25rem; }
 .rt-take { display: grid; gap: .25rem; margin-bottom: .75rem; font-size: .875rem; }
 .rt-take svg { display: block; width: 100%; height: 48px; color: var(--global-text-color-light); }
@@ -455,9 +453,7 @@ html[data-theme="dark"] .rt-take + .rt-take svg { color: #ff9864; }
 }
 html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 #ringtone-sample [hidden] { display: none !important; }
-#ringtone-words { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .85rem; }
-#ringtone-words > span:first-child { font-size: 1.125rem; font-weight: 500; }
-#ringtone-words > span + span { font-size: .9375rem; }
+#ringtone-words { font-size: 1.125rem; line-height: 1.45; font-weight: 500; text-wrap: balance; }
 #ringtone-sample audio { width: 100%; margin-top: .5rem; vertical-align: middle; }
 #ringtone-sample button {
   display: flex;
@@ -501,27 +497,23 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 <div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 341;">
   <header class="post-header">
     <h1 class="post-title">Video to Ringtone</h1>
-    <p class="post-description">Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix Mandarin and English speech with a recording on your device.</p>
+    <p class="post-description">Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix a spoken reminder with the original sound on your device.</p>
   </header>
 
   <article class="post-content">
 
       <div class="ringtone-launch">
   <a href="https://tongze-ringtone.vercel.app/" target="_blank" rel="noopener noreferrer">Open the editor</a>
-  <small>English · <span lang="zh-Hans">简体中文</span></small>
 </div>
 
 <p>The night before an important meeting, I know exactly why I’m setting an early alarm. I’m less sure I’ll remember in the few seconds between hearing it and reaching for Snooze.</p>
 
-<p>I wanted my phone to say “<span lang="zh-Hans">有个</span> meeting.” Give me a moment. Then say it again.</p>
+<p>So I made a ringtone that tells me twice.</p>
 
 <figure id="ringtone-sample" aria-label="Spoken reminder">
-  <figcaption id="ringtone-words">
-    <span lang="zh-Hans">有个 <span lang="en">meeting</span>。有个 <span lang="en">meeting</span>。</span>
-    <span>There’s a meeting. There’s a meeting.</span>
-  </figcaption>
-  <audio controls="" preload="none" aria-label="Synthesized reminder" aria-describedby="ringtone-words" src="/assets/audio/Meeting.m4a?5c12f8ec00a8756f01bbb64ff8d85475"></audio>
-  <button type="button" hidden="" aria-label="Play reminder, 2.8 s" aria-describedby="ringtone-words">
+  <figcaption id="ringtone-words">There’s a meeting. There’s a meeting.</figcaption>
+  <audio controls="" preload="none" aria-label="Synthesized reminder" aria-describedby="ringtone-words" src="/assets/audio/Meeting.m4a?2b92fe257bbe782c927a014159e55be3"></audio>
+  <button type="button" hidden="" aria-label="Play reminder, 2.9 s" aria-describedby="ringtone-words">
     <span class="rt-toggle" aria-hidden="true">
       <svg viewbox="0 0 24 24" width="24" height="24" fill="currentColor">
         <path class="rt-play" d="M7 4.9a1 1 0 0 1 1.5-.87l12 7.1a1 1 0 0 1 0 1.74l-12 7.1A1 1 0 0 1 7 19.1Z"></path>
@@ -535,21 +527,21 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
       <path id="rt-voice" stroke="currentColor"></path>
       <use href="#rt-voice" clip-path="url(#rt-played)"></use>
     </svg>
-    <span>2.8 s</span>
+    <span class="rt-duration">2.9 s</span>
   </button>
   <div class="rt-file">
-    <span>Synthesized voice</span>
-    <a href="/assets/audio/Meeting.m4a?5c12f8ec00a8756f01bbb64ff8d85475" download="Meeting.m4a">Download M4A</a>
+    <span>AI voice · English</span>
+    <a href="/assets/audio/Meeting.m4a?2b92fe257bbe782c927a014159e55be3" download="Meeting.m4a">Download M4A</a>
   </div>
 </figure>
-<script defer src="/assets/js/ringtone-sample.js?bf935f6e14d1de93be9a1ce66f271930"></script>
+<script defer src="/assets/js/ringtone-sample.js?d8d2555052d0fb742bcc24eed0f78a7f"></script>
 
-<p>That’s the file I exported. I can use those 2.8 seconds on their own or mix the words into a recording.</p>
+<p>I can use that 2.9-second clip on its own or mix it into a recording.</p>
 
 <figure class="ringtone-cover">
   <picture>
-    <source media="(max-width: 579px)" width="880" height="1912" srcset="/assets/img/VideoToRingtone/07-mix.webp?92bf23d06c29af9819fa7bb3d1871019"></source>
-    <img src="/assets/img/VideoToRingtone/01-editor.webp?711258c27daaa6af927ec1b9e54b1bfc" alt="The Morning ringtone mixes two readings of 有个 meeting with 14.3 seconds of audio. The recording is at 25% and the voice at 100%." class="project-cover-image ringtone-shot" width="1912" height="880" loading="eager" fetchpriority="high" decoding="async" data-zoomable="">
+    <source media="(max-width: 579px)" width="880" height="1912" srcset="/assets/img/VideoToRingtone/07-mix.webp?c5dd92984afd02728cc3622205158d60"></source>
+    <img src="/assets/img/VideoToRingtone/01-editor.webp?4e1299645390f3136744abd3019ed78b" alt="The Morning ringtone mixes two readings of “There’s a meeting” with 14.3 seconds of audio. The recording is at 25% and the voice at 100%." class="project-cover-image ringtone-shot" width="1912" height="880" loading="eager" fetchpriority="high" decoding="async" data-zoomable="">
   </picture>
   <figcaption class="caption">For this 14.3-second cut, I started with the recording at 25% and the voice at 100%.</figcaption>
 </figure>
@@ -580,13 +572,11 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/02-speech.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/02-speech.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The text field contains 有个 meeting. The first voice and two readings are selected." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/02-speech.webp?9ff3062b84df6c21003985f4baa28778" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The message reads “There’s a meeting.” The first voice and two readings are selected." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
-    <figcaption class="caption">I can write the way I speak, switching languages mid-sentence.</figcaption>
+    <figcaption class="caption">I type the sentence once and choose how often to hear it.</figcaption>
 
 </figure>
 
@@ -608,9 +598,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/03-result.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/03-result.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The Meeting waveform has two clusters of speech and a quiet stretch between them." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/03-result.webp?45516d391ec83edc54177356b38ba3bc" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The Meeting waveform has two clusters of speech and a quiet stretch between them." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -629,69 +617,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 
 <p>A browser can <a href="https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/speak" rel="external nofollow noopener" target="_blank">read a sentence aloud</a>. I needed the actual audio samples so Clock could play them the next morning with the browser closed.</p>
 
-<p>I run <a href="https://huggingface.co/Luigi/PrimeTTS" rel="external nofollow noopener" target="_blank">PrimeTTS</a> on the device with <a href="https://onnxruntime.ai/docs/get-started/with-javascript/web.html" rel="external nofollow noopener" target="_blank">ONNX Runtime Web</a>. In “<span lang="zh-Hans">今天 9:05 有个</span> meeting,” I expand 9:05 to <span lang="zh-Hans">九点零五分</span> in Mandarin and keep the English stress on “meeting.” I still listen back to check names.</p>
-
-<details class="ringtone-extra">
-  <summary>See the controls in Simplified Chinese</summary>
-  <div class="ringtone-pair" role="group" aria-label="Speech settings in Simplified Chinese">
-    <input type="radio" name="ringtone-language" id="ringtone-voice-cn" checked>
-    <label for="ringtone-voice-cn">Voice</label>
-
-
-
-
-
-
-
-<figure>
-  <picture>
-    <!-- Auto scaling with imagemagick -->
-    <!--
-      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
-      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
-    -->
-
-
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/10-voice-cn.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/10-voice-cn.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The Chinese speech editor shows the reminder, three voices, and a count of two." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
-  </picture>
-
-
-    <figcaption class="caption">I can edit the words or remove them from the mix.</figcaption>
-
-</figure>
-
-    <input type="radio" name="ringtone-language" id="ringtone-mix-cn">
-    <label for="ringtone-mix-cn">Mix</label>
-
-
-
-
-
-
-
-<figure>
-  <picture>
-    <!-- Auto scaling with imagemagick -->
-    <!--
-      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
-      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
-    -->
-
-
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/09-chinese.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/09-chinese.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="In the Chinese editor, 原声 controls the recording and 朗读 controls the voice." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
-  </picture>
-
-
-    <figcaption class="caption">The two sliders set the balance in the file.</figcaption>
-
-</figure>
-
-  </div>
-</details>
+<p>I run <a href="https://huggingface.co/Luigi/PrimeTTS" rel="external nofollow noopener" target="_blank">PrimeTTS</a> on the device with <a href="https://onnxruntime.ai/docs/get-started/with-javascript/web.html" rel="external nofollow noopener" target="_blank">ONNX Runtime Web</a>. The model gives me audio samples I can trim, repeat and mix. I always play the result back to check how it pronounced any names.</p>
 
 <p>I split the work between two Web Workers. <strong>The one that downloads the voice package never sees my words.</strong> The worker that reads them can’t make network requests. The first time I generate speech, the app fetches about 30.5 MB. Once it’s cached, I can write a new reminder offline. Trimming a video alone skips that download.</p>
 
@@ -721,9 +647,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/03-trim.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/03-trim.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The orange handles select audio from 0.6 to 14.9 seconds. Both fade controls are on." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/03-trim.webp?0495e7236e29a79027ad9d30d4da6362" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The orange handles select audio from 0.6 to 14.9 seconds. Both fade controls are on." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -749,9 +673,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/04-precision.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/04-precision.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The Start dialog shows 0:00.6 between minus and plus buttons, above Done." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/04-precision.webp?3c623f605734b39ee3226132b0962058" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The Start dialog shows 0:00.6 between minus and plus buttons, above Done." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -1037,13 +959,13 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     <div class="rt-take">
       <span>Both fades</span>
       <svg viewbox="0 -1 429 46" preserveaspectratio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-        <path d="M1 22v0M4 21v2M7 21v2M10 21v2M13 20v4M16 20v4M19 20v4M22 19v6M25 18v8M28 19v6M31 18v8M34 18v8M37 17v10M40 17v10M43 21v2M46 21v2M49 22v0M52 22v0M55 22v0M58 22v0M61 22v0M64 22v0M67 22v0M70 22v0M73 22v0M76 22v0M79 18v8M82 12v20M85 11v22M88 9v26M91 9v26M94 21v2M97 21v2M100 21v2M103 10v24M106 10v24M109 10v24M112 21v2M115 21v2M118 22v0M121 21v2M124 21v2M127 22v0M130 21v2M133 21v2M136 21v2M139 22v0M142 21v2M145 10v24M148 11v22M151 17v10M154 10v24M157 13v18M160 12v20M163 9v26M166 21v2M169 15v14M172 15v14M175 19v6M178 13v18M181 20v4M184 15v14M187 16v12M190 20v4M193 16v12M196 15v14M199 11v22M202 11v22M205 17v10M208 20v4M211 21v2M214 21v2M217 21v2M220 21v2M223 21v2M226 19v6M229 11v22M232 9v26M235 12v20M238 21v2M241 11v22M244 12v20M247 21v2M250 15v14M253 14v16M256 17v10M259 16v12M262 17v10M265 18v8M268 18v8M271 19v6M274 18v8M277 12v20M280 11v22M283 18v8M286 12v20M289 21v2M292 20v4M295 21v2M298 21v2M301 21v2M304 20v4M307 20v4M310 18v8M313 22v0M316 22v0M319 22v0M322 12v20M325 9v26M328 19v6M331 13v18M334 7v30M337 7v30M340 9v26M343 10v24M346 9v26M349 12v20M352 10v24M355 8v28M358 13v18M361 11v22M364 11v22M367 11v22M370 11v22M373 19v6M376 19v6M379 21v2M382 22v0M385 21v2M388 21v2M391 22v0M394 22v0M397 21v2M400 22v0M403 22v0M406 22v0M409 20v4M412 16v12M415 17v10M418 17v10M421 18v8M424 22v0M427 22v0"></path>
+        <path d="M1 22v0M4 21v2M7 21v2M10 21v2M13 20v4M16 20v4M19 20v4M22 19v6M25 18v8M28 19v6M31 18v8M34 18v8M37 18v8M40 17v10M43 21v2M46 21v2M49 22v0M52 22v0M55 22v0M58 22v0M61 22v0M64 22v0M67 22v0M70 22v0M73 22v0M76 22v0M79 19v6M82 12v20M85 12v20M88 10v24M91 10v24M94 21v2M97 21v2M100 21v2M103 10v24M106 10v24M109 10v24M112 21v2M115 21v2M118 22v0M121 21v2M124 21v2M127 22v0M130 21v2M133 22v0M136 21v2M139 22v0M142 21v2M145 10v24M148 11v22M151 17v10M154 10v24M157 13v18M160 12v20M163 9v26M166 21v2M169 15v14M172 15v14M175 19v6M178 13v18M181 20v4M184 15v14M187 16v12M190 20v4M193 16v12M196 16v12M199 11v22M202 12v20M205 17v10M208 20v4M211 21v2M214 21v2M217 21v2M220 21v2M223 21v2M226 19v6M229 11v22M232 9v26M235 12v20M238 21v2M241 11v22M244 12v20M247 21v2M250 15v14M253 15v14M256 17v10M259 16v12M262 17v10M265 18v8M268 18v8M271 19v6M274 18v8M277 13v18M280 11v22M283 18v8M286 12v20M289 21v2M292 20v4M295 21v2M298 21v2M301 21v2M304 20v4M307 20v4M310 18v8M313 22v0M316 22v0M319 22v0M322 12v20M325 9v26M328 19v6M331 13v18M334 7v30M337 8v28M340 9v26M343 11v22M346 10v24M349 12v20M352 10v24M355 9v26M358 13v18M361 11v22M364 12v20M367 11v22M370 11v22M373 19v6M376 19v6M379 21v2M382 22v0M385 21v2M388 21v2M391 22v0M394 22v0M397 21v2M400 22v0M403 22v0M406 22v0M409 20v4M412 16v12M415 17v10M418 18v8M421 19v6M424 22v0M427 22v0"></path>
       </svg>
     </div>
     <div class="rt-take">
       <span>Fades + two readings</span>
       <svg viewbox="0 -1 429 46" preserveaspectratio="none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-        <path d="M1 22v0M4 22v0M7 3v38M10 4v36M13 0v44M16 2v40M19 10v24M22 18v8M25 13v18M28 18v8M31 21v2M34 21v2M37 21v2M40 21v2M43 22v0M46 22v0M49 20v4M52 3v38M55 7v30M58 0v44M61 10v24M64 10v24M67 18v8M70 12v20M73 19v6M76 22v0M79 21v2M82 20v4M85 19v6M88 19v6M91 19v6M94 22v0M97 22v0M100 22v0M103 19v6M106 19v6M109 19v6M112 22v0M115 22v0M118 22v0M121 22v0M124 22v0M127 22v0M130 22v0M133 22v0M136 22v0M139 22v0M142 22v0M145 19v6M148 19v6M151 21v2M154 19v6M157 20v4M160 20v4M163 19v6M166 22v0M169 20v4M172 20v4M175 21v2M178 20v4M181 21v2M184 20v4M187 21v2M190 22v0M193 21v2M196 21v2M199 19v6M202 20v4M205 21v2M208 22v0M211 22v0M214 22v0M217 22v0M220 22v0M223 22v0M226 21v2M229 19v6M232 19v6M235 20v4M238 22v0M241 19v6M244 20v4M247 22v0M250 20v4M253 20v4M256 21v2M259 21v2M262 21v2M265 21v2M268 21v2M271 21v2M274 21v2M277 20v4M280 19v6M283 21v2M286 20v4M289 22v0M292 22v0M295 22v0M298 22v0M301 22v0M304 22v0M307 21v2M310 21v2M313 22v0M316 22v0M319 22v0M322 20v4M325 19v6M328 21v2M331 20v4M334 18v8M337 19v6M340 19v6M343 19v6M346 19v6M349 19v6M352 19v6M355 19v6M358 20v4M361 19v6M364 19v6M367 19v6M370 19v6M373 21v2M376 21v2M379 22v0M382 22v0M385 22v0M388 22v0M391 22v0M394 22v0M397 22v0M400 22v0M403 22v0M406 22v0M409 21v2M412 21v2M415 21v2M418 21v2M421 21v2M424 22v0M427 22v0"></path>
+        <path d="M1 22v0M4 22v0M7 0v44M10 1v42M13 5v34M16 4v36M19 10v24M22 11v22M25 13v18M28 16v12M31 21v2M34 21v2M37 21v2M40 21v2M43 22v0M46 22v0M49 22v0M52 4v36M55 0v44M58 3v38M61 4v36M64 7v30M67 10v24M70 18v8M73 13v18M76 21v2M79 21v2M82 20v4M85 19v6M88 19v6M91 19v6M94 22v0M97 22v0M100 22v0M103 19v6M106 19v6M109 19v6M112 22v0M115 22v0M118 22v0M121 22v0M124 22v0M127 22v0M130 22v0M133 22v0M136 22v0M139 22v0M142 22v0M145 19v6M148 19v6M151 21v2M154 19v6M157 20v4M160 20v4M163 19v6M166 22v0M169 20v4M172 20v4M175 21v2M178 20v4M181 21v2M184 20v4M187 21v2M190 22v0M193 21v2M196 21v2M199 19v6M202 20v4M205 21v2M208 22v0M211 22v0M214 22v0M217 22v0M220 22v0M223 22v0M226 21v2M229 19v6M232 19v6M235 20v4M238 22v0M241 19v6M244 20v4M247 22v0M250 20v4M253 20v4M256 21v2M259 21v2M262 21v2M265 21v2M268 21v2M271 21v2M274 21v2M277 20v4M280 19v6M283 21v2M286 20v4M289 22v0M292 22v0M295 22v0M298 22v0M301 22v0M304 22v0M307 22v0M310 21v2M313 22v0M316 22v0M319 22v0M322 20v4M325 19v6M328 21v2M331 20v4M334 19v6M337 19v6M340 19v6M343 19v6M346 19v6M349 19v6M352 19v6M355 19v6M358 20v4M361 19v6M364 20v4M367 19v6M370 19v6M373 21v2M376 21v2M379 22v0M382 22v0M385 22v0M388 22v0M391 22v0M394 22v0M397 22v0M400 22v0M403 22v0M406 22v0M409 21v2M412 21v2M415 21v2M418 21v2M421 21v2M424 22v0M427 22v0"></path>
       </svg>
     </div>
     <figcaption class="caption">
@@ -1055,7 +977,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 
 <p>Both exports with fades lasted 14.302 seconds. I’d get the same result if the voice were missing. To check, I decoded both files, matched their levels where only the recording was playing, and subtracted that scaled recording from the mix.</p>
 
-<p><strong>I found two matching waveforms, 1.468 seconds apart.</strong> The time from one reading to the next matched what I measured in the voice clip at the top of this page.</p>
+<p><strong>I found two matching waveforms, 1.548 seconds apart.</strong> The time from one reading to the next matched what I measured in the voice clip at the top of this page.</p>
 
 <hr class="article-section-divider">
 <h2 id="the-waveform-was-there-play-was-gray">The waveform was there. Play was gray.</h2>
@@ -1074,8 +996,8 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 
 
   <figure class="app-demo">
-    <video class="app-demo-video" width="828" height="1472" controls="" playsinline="" preload="none" poster="/assets/img/VideoToRingtone/first-frame.webp?ec5cc1ccf7030825a68a73814443ab61" aria-label="Video to Ringtone app demonstration">
-      <source src="/assets/video/video-to-ringtone.mp4?d9a2caaf8ee5e17a82d11f4dcb0e6010" type="video/mp4"></source>
+    <video class="app-demo-video" width="828" height="1472" controls="" playsinline="" preload="none" poster="/assets/img/VideoToRingtone/first-frame.webp?7e791849f7b64833e7d9252df2532a34" aria-label="Video to Ringtone app demonstration">
+      <source src="/assets/video/video-to-ringtone.mp4?1d65fbc46b6754e4f1c9ac12e94c57e0" type="video/mp4"></source>
       <a href="/assets/video/video-to-ringtone.mp4">Watch the Video to Ringtone demonstration</a>.
     </video>
     <figcaption class="caption">Offline test, 12 seconds, silent. I force an export failure on a clip with no added speech, then save the same cut without fades.</figcaption>
@@ -1110,9 +1032,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/06-library.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/06-library.webp" class="ringtone-shot" width="660" height="1434" decoding="async" alt="My ringtones lists Morning at 14.3 seconds and Meeting at 2.8 seconds." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/06-library.webp?4e4f9420aaf77fac53ca6bc86ff65eec" class="ringtone-shot" width="880" height="1912" decoding="async" alt="My ringtones lists Morning at 14.3 seconds and Meeting at 2.9 seconds." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -1138,9 +1058,7 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
     -->
 
 
-      <source class="responsive-img-srcset" srcset="/assets/img/VideoToRingtone/05-alarm-guide.webp" sizes="95vw"></source>
-
-    <img src="/assets/img/VideoToRingtone/05-alarm-guide.webp" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The editor’s guide explains how to share the file, choose a sound in Clock, and check the call ringtone." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+    <img src="/assets/img/VideoToRingtone/05-alarm-guide.webp?ca6d42b635525a403fbd7bda06b17a32" class="ringtone-shot" width="880" height="1912" decoding="async" alt="The editor’s guide explains how to share the file, choose a sound in Clock, and check the call ringtone." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
   </picture>
 
 
@@ -1152,7 +1070,9 @@ html[data-theme="dark"] #ringtone-sample { --voice-accent: #ff9864; }
 
 <p>On iPhone, tap <strong>Share ringtone</strong> and look for <strong>Use as Ringtone</strong>. If it’s missing, save the M4A to Files and share it there. Importing <a href="https://www.idownloadblog.com/2025/07/10/how-to-use-audio-file-as-iphone-ringtone/" rel="external nofollow noopener" target="_blank">can also change the call ringtone</a>. In <a href="https://support.apple.com/guide/iphone/set-an-alarm-iph2909d3a74/ios" rel="external nofollow noopener" target="_blank">Clock</a>, open a regular alarm, tap <strong>Sound</strong>, pick the saved name and save the alarm.</p>
 
-<p>Clock schedules the alarm. The words are fixed in the file, so they won’t change if the meeting moves. Even when I make the ringtone the night before, I write “<span lang="zh-Hans">今天九点有个</span> meeting.” There’s a meeting at nine <strong>today</strong>. That’s when I’ll hear it.</p>
+<p>Clock schedules the alarm. The words in the file stay the same, even if the meeting moves.</p>
+
+<p>I write the message for the morning. Even if I’m setting the alarm the night before, I type “You have a meeting at nine <strong>today</strong>.”</p>
 
 
   </article>
