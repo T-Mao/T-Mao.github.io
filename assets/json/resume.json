@@ -150,14 +150,14 @@
   "projects": [
     {
       "name": "Video to Ringtone",
-      "summary": "Built a bilingual progressive web app (PWA) in TypeScript and Preact that turns video clips into iPhone ringtones on the device, even offline.",
+      "summary": "Built a progressive web app (PWA) in TypeScript and Preact that turns video, audio, or text into iPhone ringtones on the device.",
       "highlights": [
-        "Used a Web Worker to decode up to 60 seconds of audio at a time and reused those samples as users adjusted the cut.",
-        "Separated preview from export so a failed preview transfer no longer blocks saving. Added a direct AAC copy option when encoding fails.",
-        "Compared exported audio with the source waveform at the selected start time and verified AAC timestamps and metadata with ffprobe. All 10 unit tests and 92 Playwright checks passed."
+        "Added offline speech synthesis for Mandarin and English with PrimeTTS and ONNX Runtime Web. Disabled network access for the speech worker.",
+        "Mixed speech and recordings with independent volume controls. Decoupled preview and export so a failed preview transfer no longer blocked saving.",
+        "Compared decoded waveforms to verify speech timing in exported AAC files. Passed 16 unit tests and 106 Playwright checks across Chromium, Firefox, and WebKit."
       ],
       "startDate": "2026-12-24",
-      "endDate": "2026-12-24",
+      "endDate": "2026-12-25",
       "url": "/projects/VideoToRingtone/"
     },
     {

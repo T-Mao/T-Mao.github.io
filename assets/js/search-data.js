@@ -126,7 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
-    { id: "project-/projects/VideoToRingtone/", title: "Video to Ringtone", description: "Trim a sound from a video, preview it, and save an M4A for your iPhone alarm. Your recording stays on your device.", section: 'Work', handler: () => { window.location.href = "/projects/VideoToRingtone/"; } },
+    { id: "project-/projects/VideoToRingtone/", title: "Video to Ringtone", description: "Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix Mandarin and English speech with a recording on your device.", section: 'Work', handler: () => { window.location.href = "/projects/VideoToRingtone/"; } },
 
     { id: "project-/projects/VirtualMemorySimulator/", title: "Virtual Memory Simulator (C)", description: "A C simulator for address translation, page faults, and FIFO/LRU replacement.", section: 'Work', handler: () => { window.location.href = "/projects/VirtualMemorySimulator/"; } },
     
