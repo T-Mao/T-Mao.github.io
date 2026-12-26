@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+
+
+
+      Horde Break | Tongze Mao
+
+
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Horde Break">
+  <meta property="og:url" content="https://t-mao.github.io/projects/HordeBreak/">
+  <meta property="og:description" content="A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.">
+
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/HordeBreak/share.png">
+    <meta property="og:image:alt" content="The Horde Break title screen with a runner in a yellow coat, a full moon and a crowd of zombies.">
+
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+
+
+      <meta property="og:image:type" content="image/png">
+
+
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Horde Break">
+  <meta name="twitter:description" content="A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.">
+
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/HordeBreak/share.png">
+    <meta name="twitter:image:alt" content="The Horde Break title screen with a runner in a yellow coat, a full moon and a crowd of zombies.">
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/HordeBreak/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+
+        <a class="navbar-brand title font-weight-lighter" href="/">
+
+
+              <span class="font-weight-bold">Tongze</span>
+
+
+            Mao
+
+        </a>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+
+
+  <!-- Page/Post style -->
+  <style type="text/css">
+    .project-article { --hb-accent: #5a439a; --hb-tint: #f4f1fc; --hb-muted: #ebe9f1; }
+html[data-theme="dark"] .project-article { --hb-accent: #c4b6ff; --hb-tint: #2a263d; --hb-muted: #3c3947; }
+.project-article .post-content h2 { text-wrap: balance; }
+.project-article .post-content p a { text-decoration: underline; }
+.hb-launch a { display: inline-block; padding-block: .5rem; margin-bottom: .45rem; font-weight: 500; text-decoration: underline; }
+.project-article .post-content figure, .hb-replay, .hb-phones { margin: 1.5rem auto; }
+.project-article .post-content .caption { margin: .65rem auto 0; line-height: 1.5; text-wrap: pretty; }
+.hb-screen, .hb-enlarge, .project-article .app-demo-video { display: block; width: 100%; height: auto; border-radius: .5rem; }
+.hb-screen, .hb-enlarge { cursor: zoom-in; }
+.hb-screen.medium-zoom-image--opened { cursor: zoom-out; }
+.hb-screen.project-cover-image { aspect-ratio: 16 / 9; }
+.project-article .post-content .app-demo { width: 100%; }
+.hb-phones, .hb-pause { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 496px; }
+.hb-pause { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); max-width: none; align-items: center; padding-top: 1rem; }
+.project-article .hb-phones .hb-shot, .project-article .hb-pause .hb-shot { margin: 0; }
+.hb-more summary { color: var(--global-theme-color); cursor: pointer; font-weight: 500; padding-block: .55rem; }
+.hb-credits { margin-top: 1.7rem; color: var(--global-text-color-light); font-size: .875rem; }
+.hb-views { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.hb-status { display: flex; align-items: baseline; justify-content: space-between; font-weight: 500; margin-bottom: .4rem; }
+.hb-status span, .hb-control label, .hb-replay legend { font-weight: 400; font-size: .9rem; color: var(--global-text-color-light); }
+.hb-frame {
+  position: relative;
+  aspect-ratio: 12 / 5;
+  border-radius: .4rem;
+  background: #252437 var(--hb-frames) 20% 36.363636% / 600% 1200% no-repeat;
+}
+.hb-split { background-position: 100% 54.545455%; }
+.hb-split::after { content: ""; position: absolute; left: calc(50% - 1px); width: 2px; height: 100%; background: #fff; }
+.hb-control:not([hidden]) { display: grid; grid-template-columns: auto 1fr 3em; align-items: center; gap: .8rem; margin: .85rem auto 0; }
+.hb-control label { margin: 0; }
+.hb-control output { grid-area: 1 / 3; text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+.hb-control input { grid-area: 1 / 2; cursor: pointer; width: 100%; min-width: 0; height: 44px; margin: 0; accent-color: var(--hb-accent); }
+#hb-camera .caption { margin-top: .25rem; }
+.hb-replay { padding: 0; min-width: 0; }
+.hb-replay legend { margin-bottom: .6rem; }
+.hb-cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .65rem; }
+.hb-cards label {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  line-height: 1.35;
+  text-align: center;
+  padding: 1rem .4rem;
+  gap: .35rem;
+  cursor: pointer;
+  font-weight: 500;
+  margin: 0;
+  border: 1px solid var(--global-divider-color);
+  border-radius: .5rem;
+}
+.hb-cards svg { margin-bottom: .15rem; color: var(--hb-accent); }
+.hb-cards small { font-size: .875rem; font-weight: 400; color: var(--global-text-color-light); text-wrap: balance; }
+.hb-cards label:hover, .hb-cards input:checked + label { border-color: var(--hb-accent); }
+.hb-cards input:checked + label { background: var(--hb-tint); box-shadow: inset 0 0 0 1px var(--hb-accent); }
+.hb-cards input:focus-visible + label { outline: 2px solid var(--hb-accent); outline-offset: 3px; }
+.hb-outcome { display: none; grid-column: 1 / -1; font-size: .95rem; }
+.hb-cards input:checked ~ .hb-outcome { display: block; }
+.hb-outcome table { margin: .45rem auto .8rem; table-layout: fixed; width: 100%; font-variant-numeric: tabular-nums; }
+.hb-outcome th, .hb-outcome td { padding: .42rem .65rem; text-align: left; vertical-align: middle; font-weight: 400; }
+.hb-outcome thead th { color: var(--global-text-color-light); font-size: .875rem; border-bottom: 1px solid var(--global-divider-color); }
+.hb-outcome td span { display: flex; align-items: center; gap: .6rem; }
+.hb-outcome td span::before {
+  content: "";
+  height: .45rem;
+  border-radius: .12rem;
+  flex: 1;
+  background: linear-gradient(to right, var(--bar, var(--global-text-color-light)) var(--hp), var(--hb-muted) var(--hp));
+}
+.hb-outcome p { display: none; margin: 0; }
+#hb-aid:checked ~ .hb-outcome tr.hb-aid, #hb-rally:checked ~ .hb-outcome tr.hb-rally, #hb-pierce:checked ~ .hb-outcome tr.hb-pierce {
+  --bar: var(--hb-accent);
+  color: var(--hb-accent);
+  background: var(--hb-tint);
+}
+#hb-aid:checked ~ .hb-outcome p.hb-aid, #hb-rally:checked ~ .hb-outcome p.hb-rally, #hb-pierce:checked ~ .hb-outcome p.hb-pierce { display: block; }
+@media (max-width: 575px) {
+  .hb-views { grid-template-columns: minmax(0, 1fr); gap: .85rem; }
+  .hb-phones, .hb-pause { gap: .65rem; }
+  .hb-pause { grid-template-columns: 1fr; }
+  .hb-pause .hb-shot:last-child { max-width: 210px; justify-self: center; }
+  .hb-control:not([hidden]) { gap: .4rem; grid-template-columns: auto 1fr 2.8rem; }
+  .hb-cards { gap: .45rem; }
+  .hb-cards label { padding: .8rem .25rem; font-size: .93rem; }
+  .hb-cards small { font-size: .8125rem; }
+  .hb-outcome th, .hb-outcome td { padding-inline: .3rem; }
+  .hb-outcome td span { gap: .3rem; }
+}
+
+  </style>
+
+
+<div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 416;">
+  <header class="post-header">
+    <h1 class="post-title">Horde Break</h1>
+    <p class="post-description">A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.</p>
+  </header>
+
+  <article class="post-content">
+
+      <div class="hb-launch">
+  <a href="https://tongze-horde-break.vercel.app/" target="_blank" rel="noopener noreferrer">Play Horde Break</a>
+</div>
+
+<p>I kept trying to get away from my teammate. I’d hold down a key and my character would stop in the middle of an empty street. I’d hit the edge of our shared camera.</p>
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/split.webp?a27f8edba27adbb585f45bc904d1eba9" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/split-preview.webp?91fddd7ad9e462b9591a59a6a168b427" class="hb-screen project-cover-image" width="1200" height="675" alt="Yellow has a railgun at the Docks on the left. Blue guards a beacon in the Grove on the right." decoding="async" loading="eager" fetchpriority="high" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/split.webp?a27f8edba27adbb585f45bc904d1eba9">
+  </a>
+
+    <figcaption class="caption">00:57 in a scripted run after I let the screen split. Yellow has ten seconds left on a railgun. Blue is holding the beacon.</figcaption>
+
+</figure>
+
+<p>I wanted to explore. My teammate had good reasons to stay put. I’d accidentally given each of us the power to stop the other from moving.</p>
+
+<p>So I let us walk off each other’s screens. <strong>What would we still need each other for?</strong></p>
+
+<hr class="article-section-divider">
+<h2 id="a-skill-that-fires-on-someone-elses-screen">A skill that fires on someone else’s screen</h2>
+
+<p>I’d always wanted to make a zombie game I could play with a friend on one keyboard. You move, your character fires and the crowd closes in. Each time the team levels up, you each pick one of three random skills. The Overlord is due at five minutes. Kill it and get out alive.</p>
+
+<p>I replayed the start of a two-player run with scripted inputs and no permanent upgrades. Thirteen seconds in, Yellow had a choice. One card made it safer to cross lava. One brought down a hammer. The third, <strong>Cover fire</strong>, periodically fired eight piercing rounds in a circle around Blue.</p>
+
+<p>I love how little control I have over that last one. I pick the card. By moving, you decide where my bullets come from.</p>
+
+<p>At the Grove, holding a beacon takes six seconds, even if both players stand on it. Blue could finish the job while Yellow went looking for weapons at the Docks. Each optional objective we finish takes 8% off the final boss’s starting health.</p>
+
+<hr class="article-section-divider">
+<h2 id="one-street-two-cameras">One street, two cameras</h2>
+
+<p>If I split the screen the instant we crossed a line and joined it again at the same line, a single sidestep could rearrange the screen twice. I gave the camera two thresholds instead.</p>
+
+<p>Look at the street between the players. At <strong>45%</strong>, they’re exactly as far apart in both scenes. Why does only one screen split?</p>
+
+<figure id="hb-camera" style="--hb-frames: url('/assets/img/HordeBreak/camera.webp?d39eee2a1de191c145f652c5427b26cf')">
+  <div class="hb-views">
+    <div>
+      <div class="hb-status">Moving apart <span>Shared</span>
+</div>
+      <div class="hb-frame" aria-hidden="true"></div>
+    </div>
+    <div>
+      <div class="hb-status">Coming back <span>Split</span>
+</div>
+      <div class="hb-frame hb-split" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="hb-control" hidden="">
+    <label for="hb-gap">Horizontal gap</label>
+    <output for="hb-gap">45%</output>
+    <input id="hb-gap" type="range" min="20" max="75" step="1" value="45" aria-describedby="hb-rules">
+  </div>
+  <noscript>At 45% of the view width, the pair moving apart still shares one view. The pair coming back still has two.</noscript>
+  <figcaption id="hb-rules" class="caption">
+    The screen splits above 53% of its width and rejoins at 37% or less. Both examples use the same stretch of road.
+  </figcaption>
+</figure>
+
+<p>That little bit of memory is called <em>hysteresis</em>. The game checks both the horizontal and vertical gaps, relative to the width and height of the current view. I held the vertical gap at zero here.</p>
+
+<p>The harder part was deciding where to put the next zombie. A spot just outside my screen might be right in the middle of yours. Before spawning an enemy, I check both views so we each see the crowd walk in from the edges.</p>
+
+<hr class="article-section-divider">
+<h2 id="what-would-you-take-at-54-hp">What would you take at 54 HP?</h2>
+
+<p>At 01:17, Yellow had 54 health points left out of 100. Blue had 114 out of 124. The team had just reached level 13.</p>
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/decision.webp?63622a6a8d4d81589b1f9b36f8d38bbe" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/decision-preview.webp?dde329bfb9164ce6b3ade3999d056888" class="hb-screen" width="1200" height="675" alt="Yellow chooses between Field kit, Rally and Piercing. Both health bars, inventories and the map remain visible above the cards." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/decision.webp?63622a6a8d4d81589b1f9b36f8d38bbe">
+  </a>
+
+</figure>
+
+<p>Field kit heals you when you pick up a gun or ammo. Rally heals the team on each level up. Piercing adds damage and lets a bullet pass through one more enemy.</p>
+
+<p>I replayed the same save three times. Blue always took Cold start. I fed both players the same movement inputs on every tick. <strong>Only Yellow’s card changed.</strong></p>
+
+<fieldset class="hb-replay">
+  <legend>Pick a skill to compare Yellow’s health.</legend>
+  <div class="hb-cards">
+
+      <input id="hb-aid" type="radio" name="hb-skill" class="sr-only">
+      <label for="hb-aid">
+        <svg width="28" height="28" viewbox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <path d="M7 3H13V7H17V13H13V17H7V13H3V7H7Z"></path>
+        </svg>
+        <span>Field kit</span>
+        <small>Heal on pickups</small>
+      </label>
+
+      <input id="hb-rally" type="radio" name="hb-skill" class="sr-only">
+      <label for="hb-rally">
+        <svg width="28" height="28" viewbox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 18V2L17 3 14 7 17 11H3M8 7H12M10 5V9"></path>
+        </svg>
+        <span>Rally</span>
+        <small>Heal on level up</small>
+      </label>
+
+      <input id="hb-pierce" type="radio" name="hb-skill" class="sr-only">
+      <label for="hb-pierce">
+        <svg width="28" height="28" viewbox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 4L9 10 3 16M10 4L16 10 10 16"></path>
+        </svg>
+        <span>Piercing</span>
+        <small>Hit an extra target</small>
+      </label>
+
+    <div class="hb-outcome">
+      <table aria-label="Yellow’s health out of 100 in each replay at two times">
+        <thead>
+          <tr>
+            <th scope="col">Yellow’s HP</th>
+            <th scope="col">01:26</th>
+            <th scope="col">01:27.5</th>
+          </tr>
+        </thead>
+        <tbody>
+
+            <tr class="hb-aid">
+              <th scope="row">Field kit</th>
+              <td>
+                <span style="--hp: 62%">62</span>
+              </td>
+              <td>
+                <span style="--hp: 84%">84</span>
+              </td>
+            </tr>
+
+            <tr class="hb-rally">
+              <th scope="row">Rally</th>
+              <td>
+                <span style="--hp: 54%">54</span>
+              </td>
+              <td>
+                <span style="--hp: 76%">76</span>
+              </td>
+            </tr>
+
+            <tr class="hb-pierce">
+              <th scope="row">Piercing</th>
+              <td>
+                <span style="--hp: 76%">76</span>
+              </td>
+              <td>
+                <span style="--hp: 76%">76</span>
+              </td>
+            </tr>
+
+        </tbody>
+      </table>
+
+        <p class="hb-aid">Two pickups healed Yellow by four HP each. A medkit added 22 more at 01:27.32, putting Field kit in front.</p>
+
+        <p class="hb-rally">The team stayed at level 13, so Rally never triggered. All 22 HP came from a medkit at 01:27.32.</p>
+
+        <p class="hb-pierce">Piercing has no healing effect. On this path Yellow reached a medkit at 01:25.38, almost two seconds before the other two runs.</p>
+
+    </div>
+  </div>
+  <div class="sr-only" aria-live="polite" aria-atomic="true"></div>
+</fieldset>
+
+<p>I didn’t expect the attack card to leave Yellow healthiest at 01:26. A second and a half later, Field kit was ahead. Holding the inputs constant still left room for the timing of a single pickup to change the answer.</p>
+
+<p>Try covering the top corners of the screenshot. It gets much harder to make that bet. During a fight I barely have time to glance at my teammate’s skills. The instant the action stops, I want to see everything. That’s why I keep the clock, map, health bars and both players’ skills visible while you choose.</p>
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/rejoin.webp?2dd4c23acf73bc9964938185717f331a" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/rejoin-preview.webp?ef9c2eaeee6d398c0f82f60c8ff6f623" class="hb-screen" width="1200" height="675" alt="Yellow and Blue share the same street again. A red warning lane crosses their path." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/rejoin.webp?2dd4c23acf73bc9964938185717f331a">
+  </a>
+
+    <figcaption class="caption">01:26 on the Piercing path. The first boss arrives in four seconds.</figcaption>
+
+</figure>
+
+<details class="hb-more">
+  <summary>Which skills can I keep for the next run?</summary>
+  <p>One early win gave me several permanent upgrades at once. I couldn’t tell which one had changed the way I played. Now a win earns one choice until character level 40.</p>
+  <p>Of the 88 skills in a two-player run, 37 can become permanent starting skills. Another 11 permanent options change character traits, like how far you can reach for pickups.</p>
+  <p>Take Backspin. Run until the arrows light up, then turn around to throw three blades. Keep it and you can lead a crowd down the very first street of your next run and double back through it.</p>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="a-little-room-for-error">A little room for error</h2>
+
+<p>Splitting up has a cost. When Blue goes down, Yellow has to run all the way back. If the team levels up on the way, Blue misses that pick.</p>
+
+<p>A rescue takes 1.6 seconds. At the edge of a crowd that feels like a long time. I let the rescue start just outside the painted circle and keep the progress if you step away for a moment to dodge.</p>
+
+<p>I used to dodge my own rockets, too. Now gold and cyan tell me which teammate fired. Red tells me to move.</p>
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/quake.webp?37fab69a908bb6a6a67e7ff7ba8bcf42" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/quake-preview.webp?a80801a63d98fcb0ff3f0855b18a968c" class="hb-screen" width="1200" height="675" alt="Quake attacks both players in the Foundry. Red impact zones mark the center and the surrounding ring." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/quake.webp?37fab69a908bb6a6a67e7ff7ba8bcf42">
+  </a>
+
+    <figcaption class="caption">Stage seven, a separate encounter. The first impact sends you out. The ring that follows sends you back in.</figcaption>
+
+</figure>
+
+<p>I run the simulation in TypeScript at 60 steps per second. A spatial grid narrows each bullet’s search to nearby enemies, and I check the whole path it traveled between steps. A fast shot can cross a zombie without landing on it in either frame.</p>
+
+<p>I draw the fight on a 2D canvas and reuse sprites across the crowd. Preact updates the menus, skill cards and status panels separately.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-run-that-ended-at-0409">The run that ended at 04:09</h2>
+
+<p>One of our online games ended after 3,194 kills. The screen said the connection had dropped. We were 51 seconds from the final boss. I wanted a test that would play past the point where we’d been cut off.</p>
+
+<p>Online, each browser draws its own view. The host decides what happened. The guest can show movement immediately and correct it when the host’s reply arrives. Every three seconds of play, the host sends a full snapshot.</p>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+
+      <source class="responsive-img-srcset" srcset="/assets/img/HordeBreak/network-480.webp?v=71cb7d64fcf9 480w,/assets/img/HordeBreak/network-800.webp?v=71cb7d64fcf9 800w,/assets/img/HordeBreak/network-1400.webp?v=71cb7d64fcf9 1400w," type="image/webp" sizes="95vw"></source>
+
+    <img src="/assets/img/HordeBreak/network.png" class="hb-screen" width="1800" height="640" decoding="async" alt="Blue sends movement and aim to Yellow. The host sends ordered steps back to Blue, plus a full checkpoint every three seconds and at transitions." data-zoomable="" loading="lazy" onerror="var picture=this.closest('picture');if(picture&amp;&amp;picture.querySelector('source')){picture.querySelectorAll('source').forEach(function(source){source.remove();});}else{this.onerror=null;this.dataset.imageFallback='true';this.src='/assets/img/image-unavailable.svg';}">
+  </picture>
+
+
+</figure>
+
+<p>The browsers try a direct WebRTC connection first. If that fails, they can exchange encrypted messages through a WebSocket relay. A relay connection has a limited lifetime, so I open its replacement while the old one still works.</p>
+
+<p>In a separate test, I forced two local browsers through the relay. They switched connections and paused at <strong>04:18</strong>. Both showed <strong>3,660 kills, level 30</strong> and the same inventories. I resumed play, ended the run and started another in the same room.</p>
+
+<p>That gave me a repeatable way to test connection renewal. I still don’t know what caused the original disconnect.</p>
+
+<details class="hb-more">
+  <summary>See the pause from both sides</summary>
+  <div class="hb-pause">
+
+
+
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/online-pause.webp?dce4ed8d7e953f4412fee074af3c3456" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/online-pause-preview.webp?23dcc9ef2fda7c5b2726518fdea07c46" class="hb-screen" width="1000" height="563" alt="The host sees the map, a Teammate ready indicator and a Ready button." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/online-pause.webp?dce4ed8d7e953f4412fee074af3c3456">
+  </a>
+
+    <figcaption class="caption">Yellow can keep checking the map.</figcaption>
+
+</figure>
+
+
+
+
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/online-ready.webp?85194e53880d62da348f258a1e30e397" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/online-ready-preview.webp?2326dd20a3fddb9d29e95eefb18c1fd1" class="hb-screen" width="448" height="970" alt="Blue sees a Waiting for teammate message and a Cancel ready button." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/online-ready.webp?85194e53880d62da348f258a1e30e397">
+  </a>
+
+    <figcaption class="caption">Blue can still change their mind.</figcaption>
+
+</figure>
+
+  </div>
+  <p>These views come from a shorter two-browser session. Play resumes only when both players are ready.</p>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="where-a-thumb-expects-to-land">Where a thumb expects to land</h2>
+
+<p>A friend can join from a phone by scanning a QR code or following a link. One person I play with wanted the joystick to stay put. I’d thought a stick that appeared wherever a thumb landed would be convenient. But if the center moves, you have to find it again.</p>
+
+<p>Now the stick can float or stay fixed on either side. In portrait, the two views of a shared game stack vertically.</p>
+
+<div class="hb-phones">
+
+
+
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/phone-missions.webp?a4cc5974a8b9d5c3fa951ae33b66a89e" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/phone-missions-preview.webp?c45c7562edd106c16c37ede7bd846e28" class="hb-screen" width="560" height="1212" alt="The beacon checklist is open in a portrait game with a virtual joystick near the bottom." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/phone-missions.webp?a4cc5974a8b9d5c3fa951ae33b66a89e">
+  </a>
+
+    <figcaption class="caption">A solo run with the objectives open.</figcaption>
+
+</figure>
+
+
+
+
+
+<figure class="hb-shot">
+  <a href="/assets/img/HordeBreak/phone-split.webp?f7760ec49bfd0e184623d20b51e3819f" class="hb-enlarge">
+    <img src="/assets/img/HordeBreak/phone-split-preview.webp?c1f50b952f24056d9c048dccb0dfb072" class="hb-screen" width="560" height="1212" alt="Yellow at the Docks above Blue in the Grove, with a separate camera for each player." decoding="async" loading="lazy" data-zoomable="" data-zoom-src="/assets/img/HordeBreak/phone-split.webp?f7760ec49bfd0e184623d20b51e3819f">
+  </a>
+
+    <figcaption class="caption">The same 00:57 split as the opening image.</figcaption>
+
+</figure>
+
+</div>
+
+<p>I tested these portrait layouts in a simulated phone viewport in WebKit. On my own phone, installing the game as a progressive web app exposed a strip where the artwork stopped. I extended the background to the edges and kept the controls inside the safe area.</p>
+
+<p>Once cached, the game works offline for solo and shared-screen runs. I wait until someone opens online play to load the networking code. That keeps the offline game under 1 MiB, including artwork and sound effects. Updates can wait until a run ends.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-last-thing-we-do-together">The last thing we do together</h2>
+
+<p>An early version put a victory panel over the action as soon as the Overlord died. After five minutes of trying to stay alive, I wanted a few seconds to enjoy having done it.</p>
+
+<p>Now the fight goes quiet. The boss drops an antidote. Someone has to pick it up, and someone has to reach the ride out. My favorite part is that those jobs can go to different people. Blue can wait at the landing site while Yellow runs back for the antidote. Either of us can get us both aboard.</p>
+
+<figure class="app-demo">
+    <video class="app-demo-video" width="1320" height="744" controls="" playsinline="" preload="none" poster="/assets/img/HordeBreak/liftoff.webp?b2b72fed3cf1beb918912354244e4652" aria-label="Horde Break app demonstration">
+      <source src="/assets/video/horde-break.mp4?0ef3f886c74e49ee5e42c3d0738ff9d7" type="video/mp4"></source>
+      <a href="/assets/video/horde-break.mp4">Watch the Horde Break demonstration</a>.
+    </video>
+    <figcaption class="caption">Both players board the helicopter and fly out together. Silent, 3.8 seconds.</figcaption>
+  </figure>
+
+<p>I spent much of this project making sure we could walk off each other’s screens. When the helicopter lifts off, the game brings us back into the same frame.</p>
+
+<p class="hb-credits">I built Horde Break with AI assistance. I used OpenAI ImageGen for the cover art and icons, drew the game effects in code and edited clips from OpenAI Sound. The scripted run and card replays use v1.2.0. The camera comparison and departure use v1.2.1.</p>
+
+<script defer src="/assets/js/horde-break.js?648324281f136fabb2982a9fa68ae5c1"></script>
+
+
+
+  </article>
+
+
+
+
+</div>
+
+
+    </main>
+
+    <!-- Footer -->
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+      © 2026
+      Tongze
+
+      Mao. All rights reserved.
+
+
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>

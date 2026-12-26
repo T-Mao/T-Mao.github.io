@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Horde Break",
+      "summary": "Built a zombie survival game in TypeScript, Canvas 2D, and Preact. The installable PWA supports solo play, shared-screen co-op, and online multiplayer.",
+      "highlights": [
+        "Designed a camera that splits and rejoins at different distances to prevent flicker. Checked both players’ views before spawning enemies.",
+        "Implemented host-authoritative play over WebRTC with a WebSocket relay fallback. Tested connection renewal and rematches across two browsers.",
+        "Kept the offline game under 1 MiB by loading networking code on demand. Wrote Playwright tests for saved-game recovery and offline updates across Chromium, Firefox, and WebKit."
+      ],
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-25",
+      "url": "/projects/HordeBreak/"
+    },
+    {
       "name": "Video to Ringtone",
       "summary": "Built a progressive web app (PWA) in TypeScript and Preact that turns video, audio, or text into iPhone ringtones on the device.",
       "highlights": [
