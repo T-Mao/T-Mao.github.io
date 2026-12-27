@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+
+
+
+      Night Rail | Tongze Mao
+
+
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="A survival game for one or two players. The train you’re defending keeps moving while you’re off it.">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Night Rail">
+  <meta property="og:url" content="https://t-mao.github.io/projects/NightRail/">
+  <meta property="og:description" content="A survival game for one or two players. The train you’re defending keeps moving while you’re off it.">
+
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/NightRail/share.png">
+    <meta property="og:image:alt" content="Night Rail’s title screen with a locomotive racing through the snow and a choice of solo or online co-op.">
+
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+
+
+      <meta property="og:image:type" content="image/png">
+
+
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Night Rail">
+  <meta name="twitter:description" content="A survival game for one or two players. The train you’re defending keeps moving while you’re off it.">
+
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/NightRail/share.png">
+    <meta name="twitter:image:alt" content="Night Rail’s title screen with a locomotive racing through the snow and a choice of solo or online co-op.">
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/NightRail/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+
+        <a class="navbar-brand title font-weight-lighter" href="/">
+
+
+              <span class="font-weight-bold">Tongze</span>
+
+
+            Mao
+
+        </a>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+
+
+  <!-- Page/Post style -->
+  <style type="text/css">
+    .project-article {
+  --nr-ink: #132439;
+  --nr-orange: #ffb347;
+  --nr-sea: #126961;
+  --nr-warm: #a8490a;
+  --nr-sub: #4c5c6c;
+  --nr-paper: #f3f6f9;
+  --nr-rule: #c0cbd6;
+}
+html[data-theme="dark"] .project-article {
+  --nr-sea: #79dfd1;
+  --nr-warm: #ffb762;
+  --nr-sub: #c1cfdd;
+  --nr-paper: #202c39;
+  --nr-rule: #5f7287;
+}
+.project-article .post-content h2 { text-wrap: balance; }
+.project-article .post-content p a { text-decoration: underline; }
+.nr-cover, .nr-shot, .nr-cover picture, .nr-shot img, .project-article .app-demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .65rem;
+}
+.nr-cover { position: relative; isolation: isolate; margin-bottom: 1.8rem; }
+.nr-cover img.project-cover-image { width: 100%; height: auto; object-fit: cover; aspect-ratio: 1672 / 941; border-radius: inherit; background: #0b1735; }
+.nr-launch {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .55em;
+  left: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: .72em 1.12em;
+  box-sizing: border-box;
+  max-width: 90%;
+  min-height: 46px;
+  background: var(--nr-orange);
+  color: #101e32;
+  border-radius: .55rem;
+  box-shadow: 0 3px 0 #ba560d, 0 4px 12px #070e2566;
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.22;
+  text-align: center;
+}
+.nr-cover:hover .nr-launch { background: #ffc56e; }
+.nr-launch svg { flex-shrink: 0; }
+.nr-cover:focus-visible, .nr-shot:focus-visible, .nr-switch input:focus-visible + label, .nr-details summary:focus-visible,
+.nr-controls button:focus-visible, .nr-chart:focus-within { outline: 3px solid var(--nr-warm); outline-offset: 3px; }
+.post-content .app-demo, .nr-view, .nr-switch, .nr-pair, .nr-journey { width: 100%; min-width: 0; margin: 1.6rem auto; }
+.post-content .nr-warning, .post-content .nr-caption, .nr-frame .nr-note, .nr-journey #nr-help {
+  margin: .6rem 0 0;
+  font-size: .92rem;
+  color: var(--nr-sub);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.post-content .nr-warning { margin: 0 0 .5rem; }
+.nr-details { margin: .4rem 0; }
+.nr-details summary {
+  display: list-item;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--nr-sea);
+  font-weight: 500;
+  padding: .65rem 0;
+  line-height: 1.45;
+}
+.nr-details[open] summary { margin-bottom: .4rem; }
+.nr-details p:last-child { margin-bottom: .85rem; }
+.nr-timeline { margin: 0; font-size: .95rem; }
+.nr-timeline div { display: grid; grid-template-columns: 3em 1fr; gap: .55rem; }
+.nr-timeline dt { font-variant-numeric: tabular-nums; font-weight: 500; }
+.nr-switch { padding: 0; border: 0; }
+.nr-switch legend, .nr-journey figcaption { padding: 0; font-size: 1.05rem; font-weight: 500; line-height: 1.4; margin-bottom: .65rem; }
+.nr-options { position: relative; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; gap: .7rem .5rem; }
+.nr-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.nr-options label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  gap: .42em;
+  border: 1px solid var(--nr-rule);
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  border-radius: .55rem;
+  margin: 0;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: .58rem .35rem;
+  cursor: pointer;
+}
+.nr-options label:hover { border-color: var(--nr-sea); }
+.nr-options input:checked + label {
+  color: var(--nr-ink);
+  border-color: #b65706;
+  box-shadow: inset 0 0 0 1px #b65706;
+  background: #ffcf84;
+}
+.nr-dot { width: .85em; height: .85em; border: 1px solid #142744; border-radius: 50%; flex-shrink: 0; background: #ffcd29; }
+.nr-cyan { background: #3be6f2; }
+.nr-result { grid-column: 1 / -1; min-width: 0; }
+.nr-frame { display: none; }
+.nr-options input:first-of-type:checked ~ .nr-result .nr-frame:first-child,
+.nr-options input:last-of-type:checked ~ .nr-result .nr-frame:last-child { display: block; }
+.nr-stats { margin: 0 0 .75rem; display: grid; gap: .25rem; grid-template-columns: repeat(4,minmax(0,1fr)); }
+.nr-stats div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: flex-end; text-align: center; }
+.nr-stats dt { font-size: .85rem; color: var(--nr-sub); font-weight: 400; line-height: 1.35; }
+.nr-stats dd { font-variant-numeric: tabular-nums; font-size: 1.22rem; font-weight: 500; margin: 0; }
+.nr-pair { display: grid; align-items: center; grid-template-columns: minmax(0,3fr) minmax(0,1fr); gap: .8rem; }
+.nr-pair .nr-caption { grid-column: 1 / -1; margin: 0; }
+.nr-journey { border-block: 1px solid var(--nr-rule); padding-block: 1.25rem .45rem; font-variant-numeric: tabular-nums; }
+.nr-journey figcaption { margin-bottom: 1rem; }
+.nr-controls:not([hidden]) { display: grid; grid-template-columns: 46px 1fr 46px; align-items: center; gap: .35rem; margin-bottom: 1rem; }
+.nr-controls button {
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--nr-rule);
+  border-radius: 50%;
+  background: var(--global-bg-color);
+  color: var(--global-text-color);
+  padding: 0;
+  cursor: pointer;
+}
+.nr-controls button:disabled { opacity: .38; cursor: default; }
+.nr-controls button:enabled:hover { background: var(--nr-paper); border-color: var(--nr-sea); }
+#nr-stage { text-align: center; font-weight: 600; line-height: 1.4; }
+#nr-stage span { display: block; font-size: .93rem; font-weight: 500; color: var(--nr-warm); }
+.nr-chart { position: relative; }
+.nr-bars, .nr-axis { display: grid; grid-template-columns: repeat(20,minmax(0,1fr)); align-items: end; }
+.nr-bars {
+  height: 106px;
+  border-block: 1px solid var(--nr-rule);
+  background: linear-gradient(transparent 49%,var(--nr-rule) 49%,var(--nr-rule) 50%,transparent 50%);
+}
+.nr-bars span { display: block; margin-inline: 13%; height: var(--level); background: var(--nr-sea); border-radius: 2px 2px 0 0; }
+.nr-bars span.nr-selected { background: var(--nr-warm); box-shadow: 0 4px var(--nr-warm); }
+.nr-axis { margin-top: .45rem; font-size: .78rem; line-height: 1.3; color: var(--nr-sub); text-align: center; }
+.nr-axis span { justify-self: center; white-space: nowrap; color: inherit; }
+#nr-scrub {
+  position: absolute;
+  left: calc(2.5% - 12px);
+  top: 0;
+  width: calc(95% + 24px);
+  max-width: none;
+  height: 100%;
+  opacity: 0;
+  padding: 0;
+  margin: 0;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+#nr-scrub::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 84px; }
+#nr-scrub::-moz-range-thumb { width: 24px; height: 84px; border: none; }
+#nr-help { text-align: center; }
+.nr-train { position: relative; margin: 1.2rem auto .6rem; background: #101f34; padding: .75rem .65rem .45rem; border-radius: .5rem; }
+.nr-train img { width: 100%; display: block; image-rendering: pixelated; clip-path: inset(0 0 0 var(--missing,0%)); }
+.nr-ranks { margin-top: .25rem; display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); text-align: center; line-height: 1.3; font-size: .85rem; }
+.nr-ranks span { color: #f8fafc; font-weight: 500; }
+#nr-event { margin: .7rem 0 .35rem; font-size: .95rem; line-height: 1.55; }
+.nr-journey .nr-details { font-size: .95rem; margin: 0; }
+.nr-log ol { padding-left: 1.55em; columns: 2 17em; column-gap: 2.5rem; }
+.nr-log li { margin: 0 0 1rem; break-inside: avoid; line-height: 1.5; }
+.nr-log li span { color: var(--nr-sub); }
+@media (max-width: 575px) {
+  .nr-cover img.project-cover-image { aspect-ratio: 10 / 11; object-position: 50% 55%; }
+  .nr-launch { left: 50%; top: auto; bottom: 6%; width: max-content; transform: translateX(-50%); }
+  .nr-pair { gap: .5rem; grid-template-columns: minmax(0,2.6fr) minmax(0,1fr); }
+  .nr-stats { grid-template-columns: 1fr 1fr; gap: .65rem; }
+  .nr-stats div { background: var(--nr-paper); border-radius: .4rem; padding: .45rem .1rem; }
+  .nr-train { padding: .55rem .35rem .4rem; }
+  .nr-chart, .nr-axis { margin-inline: .4rem; }
+}
+@media (forced-colors: active) {
+  .nr-options input:checked + label { outline: 2px solid Highlight; }
+  .nr-bars span { background: CanvasText; forced-color-adjust: none; }
+  .nr-bars span.nr-selected { background: Highlight; }
+}
+@media print {
+  .nr-launch, .nr-options label, .nr-options input, .nr-controls button, #nr-help, #nr-scrub { display: none; }
+  .nr-frame { display: block; margin-bottom: 1rem; }
+  .nr-bars, .nr-train { print-color-adjust: exact; }
+  .nr-journey, .nr-frame, .nr-view, .nr-pair { break-inside: avoid; }
+}
+
+  </style>
+
+
+<div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 416;">
+  <header class="post-header">
+    <h1 class="post-title">Night Rail</h1>
+    <p class="post-description">A survival game for one or two players. The train you’re defending keeps moving while you’re off it.</p>
+  </header>
+
+  <article class="post-content">
+
+      <div>
+  <a class="nr-cover" href="https://tongze-night-rail.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Play Night Rail in a new tab">
+    <picture>
+      <source media="(max-width: 575px)" srcset="/assets/img/NightRail/cover-portrait.webp?722ee33cdeb4e0990d41169935443ed1" width="941" height="1672"></source>
+      <img class="project-cover-image" src="/assets/img/NightRail/cover.webp?cea2b5610d602262f50b77eb05e26622" width="1672" height="941" loading="eager" fetchpriority="high" alt="A survivor in a yellow coat rides a locomotive through the snow with zombies chasing it.">
+    </picture>
+    <span class="nr-launch">
+      Play Night Rail
+      <svg aria-hidden="true" width="18" height="18" viewbox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 15 15 3 M5 3h10v10"></path>
+      </svg>
+    </span>
+  </a>
+</div>
+
+<p>Half a second into a test run of Night Rail, I picked up four supplies. My first upgrade cost four. The counter still said <strong>Build 0/4</strong>.</p>
+
+<p>All four were in my backpack.</p>
+
+<p>I could hit Space, hook back to the train and pay for a new car. Or I could follow a teal arrow marked <strong>+16</strong> to a depot. While I was looking at the arrow, the train was leaving.</p>
+
+<figure class="app-demo">
+  <p class="nr-warning" id="nr-video-note">26 seconds of gameplay. Silent, with flashing damage effects.</p>
+  <video class="app-demo-video" controls="" playsinline="" preload="none" width="1280" height="720" poster="/assets/img/NightRail/first-crate.webp?d2e9d0cfe709ced9a0a70ad2f2579971" aria-label="Night Rail gameplay from the first crate to the final boss" aria-describedby="nr-video-note">
+    <source src="/assets/video/night-rail.mp4?318f7e8b57eef5532fb46ced8a4e987b" type="video/mp4"></source>
+    <a href="/assets/video/night-rail.mp4">Open the gameplay video</a>
+  </video>
+  <figcaption class="nr-caption">The depot trip takes 5.5 seconds. After the first purchase screen, the video cuts to a different run. I used scripted inputs for both.</figcaption>
+  <details class="nr-details">
+    <summary>Visual transcript</summary>
+    <dl class="nr-timeline">
+      <div>
+<dt>0:00</dt>
+<dd>Yellow leaves the train, picks up four supplies and follows a teal lane to the depot. The lock opens. Yellow hooks back with the freight while Cyan rides the train.</dd>
+</div>
+      <div>
+<dt>0:05</dt>
+<dd>Yellow picks Gatling. The button reads “Awaiting suggestion.” Cyan suggests Infirmary. Both cards are marked and Yellow can confirm.</dd>
+</div>
+      <div>
+<dt>0:08</dt>
+<dd>In another run, a three-car train fights Breaker. Red circles warn of attacks. The screen edges flash when the train takes damage.</dd>
+</div>
+      <div>
+<dt>0:11</dt>
+<dd>The players split up to activate switches in Canyon.</dd>
+</div>
+      <div>
+<dt>0:15</dt>
+<dd>At Shipyard, a supply truck drives alongside the train. Yellow follows it inside a moving ring.</dd>
+</div>
+      <div>
+<dt>0:19</dt>
+<dd>The Colossus attacks at Army Base. Red circles cover several cars at once.</dd>
+</div>
+      <div>
+<dt>0:23</dt>
+<dd>The crew clears 20 stages, travels 5.36 km and collects 92 crates. The results show 3,777 kills and the option to continue into Endless.</dd>
+</div>
+    </dl>
+  </details>
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="what-does-a-detour-cost">What does a detour cost?</h2>
+
+<p>Zombies attack from both sides of the tracks. Your character fires automatically. I wanted you to spend those seconds deciding how far to go. If the train breaks down or the whole crew falls, the run ends.</p>
+
+<p>I replayed the opening twice. Cyan stayed aboard. Yellow picked up the same four supplies on the same tick. Then I changed one decision.</p>
+
+<fieldset class="nr-switch">
+  <legend>Which way would you go?</legend>
+  <div class="nr-options">
+    <input type="radio" name="nr-trip" id="nr-hook" aria-controls="nr-return" autocomplete="off" checked>
+    <label for="nr-hook">Hook back</label>
+    <input type="radio" name="nr-trip" id="nr-depot" aria-controls="nr-return" autocomplete="off">
+    <label for="nr-depot">Visit the depot</label>
+    <div class="nr-result" id="nr-return" aria-live="polite" aria-atomic="true">
+      <div class="nr-frame">
+        <dl class="nr-stats">
+          <div>
+<dt>Delivery time</dt>
+<dd>0.95 s</dd>
+</div>
+          <div>
+<dt>Train travel</dt>
+<dd>6 m</dd>
+</div>
+          <div>
+<dt>Delivered</dt>
+<dd>4</dd>
+</div>
+          <div>
+<dt>After one car</dt>
+<dd>0</dd>
+</div>
+        </dl>
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/quick-return.webp?78234be1a25f673b2db4a243921aa720">
+  <img src="/assets/img/NightRail/quick-return-preview.webp?cddd55b99ab93ad040f70d9feb178f28" width="1110" height="624" alt="The first four supplies buy a choice of Drones, Railgun or Flamethrower." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/quick-return.webp?78234be1a25f673b2db4a243921aa720">
+</a>
+
+        <p class="nr-note">I can buy one car. For the next one, someone has to go back out.</p>
+      </div>
+      <div class="nr-frame">
+        <dl class="nr-stats">
+          <div>
+<dt>Delivery time</dt>
+<dd>5.50 s</dd>
+</div>
+          <div>
+<dt>Train travel</dt>
+<dd>37 m</dd>
+</div>
+          <div>
+<dt>Delivered</dt>
+<dd>20</dd>
+</div>
+          <div>
+<dt>After one car</dt>
+<dd>16</dd>
+</div>
+        </dl>
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/waiting.webp?be4ac473a162fdeb90ddd43ac36b8ca6">
+  <img src="/assets/img/NightRail/waiting-preview.webp?3eb1b2178517ddf9665d92d6e81fd5c1" width="1110" height="624" alt="The crew delivers 20 supplies. Yellow picks Gatling. The button reads Awaiting suggestion." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/waiting.webp?be4ac473a162fdeb90ddd43ac36b8ca6">
+</a>
+
+        <p class="nr-note">I can buy a second car for ten supplies and still have six left.</p>
+      </div>
+    </div>
+  </div>
+</fieldset>
+
+<p>Those sixteen extra supplies cost me <strong>4.55 seconds</strong> in these two runs, including 0.6 seconds I spent standing around after the lock opened. I measured from the start of play to delivery.</p>
+
+<p>The way back gets harder with every pickup. A full backpack slows you down by 20%. The depot freight takes up no space in the pack, but adds another ten percentage points to the slowdown.</p>
+
+<hr class="article-section-divider">
+<h2 id="what-can-i-do-from-the-train">What can I do from the train?</h2>
+
+<p>In <a href="/projects/HordeBreak/">Horde Break</a>, I made it possible for one player to save another from across the map. In Night Rail, I gave them a home to share. Then I let it drive out of sight.</p>
+
+<fieldset class="nr-switch">
+  <legend>One moment, two screens</legend>
+  <div class="nr-options">
+    <input type="radio" name="nr-seat" id="nr-yellow" aria-controls="nr-views" autocomplete="off" checked>
+    <label for="nr-yellow"><span class="nr-dot" aria-hidden="true"></span>Yellow</label>
+    <input type="radio" name="nr-seat" id="nr-cyan" aria-controls="nr-views" autocomplete="off">
+    <label for="nr-cyan"><span class="nr-dot nr-cyan" aria-hidden="true"></span>Cyan</label>
+    <div class="nr-result" id="nr-views" aria-live="polite" aria-atomic="true">
+      <div class="nr-frame">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/depot-yellow.webp?3008ccd9233d8c66411b48ff95cd21f4">
+  <img src="/assets/img/NightRail/depot-yellow-preview.webp?92acb1b9b3773aceb3520948555f64a5" width="1110" height="624" alt="Yellow waits beside a locked crate. The train has disappeared below the screen." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/depot-yellow.webp?3008ccd9233d8c66411b48ff95cd21f4">
+</a>
+
+        <p class="nr-note">I can see how close the lock is to opening. I can’t see the train.</p>
+      </div>
+      <div class="nr-frame">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/depot-cyan.webp?9e0f3c5bcd6846d50b2da470b123465b">
+  <img src="/assets/img/NightRail/depot-cyan-preview.webp?545138663ae07beb8d55e210048b8c35" width="1110" height="624" alt="Cyan rides the guard car. A yellow marker points to the teammate beyond the top of the screen." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/depot-cyan.webp?9e0f3c5bcd6846d50b2da470b123465b">
+</a>
+
+        <p class="nr-note">I can see the train. A little yellow marker tells me which way you went.</p>
+      </div>
+    </div>
+  </div>
+</fieldset>
+
+<p>I gave Space two jobs. On foot, it fires the hook. On board, it sounds the horn. The blast pushes ordinary zombies away from the train and resets the hook for a teammate outside.</p>
+
+<p>If you’ve just used your hook, I can give you another way home. You still decide when to take it.</p>
+
+<details class="nr-details">
+  <summary>How does the horn reach the last car?</summary>
+  <p>A circle around the driver would leave the tail exposed as the train grew. I measure the distance to the nearest point on a line along the train. The line extends 28 world units past the first and last car centers. The shock wave follows the same outline.</p>
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/horn-range.svg?3243b2438e2fbc2e072027480c1c5cb8">
+  <img src="/assets/img/NightRail/horn-range.svg?3243b2438e2fbc2e072027480c1c5cb8" width="1200" height="582" alt="The horn reaches 190 world units from a line through six cars. Its rounded ends protect the engine and the tail." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/horn-range.svg?3243b2438e2fbc2e072027480c1c5cb8">
+</a>
+
+</details>
+
+<hr class="article-section-divider">
+<h2 id="we-can-disagree">We can disagree</h2>
+
+<p>Back aboard with twenty supplies, I used two connected browsers to try something simple. Yellow wanted a gun. Cyan wanted a place to heal.</p>
+
+<p>An early version let Yellow buy the gun before Cyan’s suggestion even arrived. I’d built a way to ask for an opinion and a much faster way to ignore it.</p>
+
+<figure class="nr-view">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/first-build.webp?01f09d4287a1b3644fb04fb7fa2a439a">
+  <img src="/assets/img/NightRail/first-build-preview.webp?e63848f42e3dca42321d0e7b4410b5b2" width="1110" height="624" alt="Yellow has picked Gatling. Cyan suggests Infirmary. The Confirm choice button is now available." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/first-build.webp?01f09d4287a1b3644fb04fb7fa2a439a">
+</a>
+
+  <figcaption class="nr-caption">Both picks are in. They don’t have to match.</figcaption>
+</figure>
+
+<p>Now the button reads <strong>Awaiting suggestion</strong> until both players pick. Either player can change their mind. Only the player whose turn it is can confirm.</p>
+
+<p>I kept all three health bars above the cards. A Workshop repairs the train. An Infirmary heals someone standing inside it. I want you to see who’s hurting while you’re making the case for a new gun.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-train-that-nearly-stopped-at-pines">The train that nearly stopped at Pines</h2>
+
+<p>At a junction, a single card picks a skill, a destination and a job. In one scripted campaign, the fork after Tundra offered me a choice. I could take Echo shield and power switches in Refinery, Ricochet and destroy nests in Pines, or Lockpick and time the horn to smash barriers at Solar farm.</p>
+
+<figure class="nr-view">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/junction.webp?461ed92ee39d381141951bedc23107d6">
+  <img src="/assets/img/NightRail/junction-preview.webp?c1f6cf04c7d082437fc7b69e80b865a9" width="1110" height="624" alt="Cyan selects Refinery with Echo shield. Yellow suggests Pines with Ricochet. Solar farm offers Lockpick." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/junction.webp?461ed92ee39d381141951bedc23107d6">
+</a>
+
+  <figcaption class="nr-caption">I like that I can want a skill and dread its route.</figcaption>
+</figure>
+
+<p>We took Refinery. Two switches give us a reason to split up. A burning car brings us back together because two people can put the fire out faster. Finish the job in time and we usually skip the local boss.</p>
+
+<p>Pines caught up with us on stage 15. That’s a mandatory fight.</p>
+
+<figure class="nr-view">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/seer.webp?a4f3375b1d4de66ca11b2384a4ae3894">
+  <img src="/assets/img/NightRail/seer-preview.webp?13fba1a09b42faace4fece8c926bad2a" width="1110" height="624" alt="Red impact circles overlap across the train as both players fight the Seer in Pines." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/seer.webp?a4f3375b1d4de66ca11b2384a4ae3894">
+</a>
+
+  <figcaption class="nr-caption">The ten-car train just before the Seer went down.</figcaption>
+</figure>
+
+<p>We came in with a full hull, <strong>840 out of 840</strong>. Two upgrades to the Tempest car raised the ceiling to 888. One tick before we cleared Pines, we had <strong>153</strong> left. The automatic repair brought us back to 253.</p>
+
+<figure class="nr-journey">
+  <figcaption id="nr-heading">Train health after each stage</figcaption>
+  <div class="nr-controls" hidden="">
+    <button type="button" aria-label="Previous stage" aria-controls="nr-stage">
+      <svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="m15 5-7 7 7 7"></path>
+      </svg>
+    </button>
+    <div id="nr-stage" aria-live="polite" aria-atomic="true"></div>
+    <button type="button" aria-label="Next stage" aria-controls="nr-stage">
+      <svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="m9 5 7 7-7 7"></path>
+      </svg>
+    </button>
+  </div>
+  <div class="nr-chart">
+    <div class="nr-bars" aria-hidden="true">
+
+        <span style="--level: 41%"></span>
+
+        <span style="--level: 80%"></span>
+
+        <span style="--level: 95%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 99%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 84%"></span>
+
+        <span style="--level: 99%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 100%"></span>
+
+        <span style="--level: 28%"></span>
+
+        <span style="--level: 46%"></span>
+
+        <span style="--level: 60%"></span>
+
+        <span style="--level: 77%"></span>
+
+        <span style="--level: 90%"></span>
+
+        <span style="--level: 48%"></span>
+
+    </div>
+    <input type="range" id="nr-scrub" aria-label="Campaign stage" aria-describedby="nr-help" min="1" max="20" value="15" step="1" hidden="">
+  </div>
+  <div class="nr-axis" aria-hidden="true">
+
+
+      <span>1</span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span>5</span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span>10</span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span>15</span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span></span>
+
+
+      <span>20</span>
+
+  </div>
+  <div class="nr-inspector" hidden="">
+    <p id="nr-help">Select a bar or use the arrows to follow the train.</p>
+    <div class="nr-train" role="img">
+      <img alt="" width="582" height="42" loading="lazy" src="/assets/img/NightRail/train.webp?ae820084846c394dd0c4779b255df065">
+      <div class="nr-ranks" aria-hidden="true">
+
+          <span data-car="Tempest"></span>
+
+          <span data-car="Sniper"></span>
+
+          <span data-car="Salvo"></span>
+
+          <span data-car="Missiles"></span>
+
+          <span data-car="Mortar"></span>
+
+          <span data-car="Cryo"></span>
+
+          <span data-car="Vortex"></span>
+
+          <span data-car="Sawblades"></span>
+
+          <span data-car="Guard car"></span>
+
+          <span data-car="Engine"></span>
+
+      </div>
+    </div>
+    <p id="nr-event"></p>
+    <details class="nr-details">
+      <summary>Train and upgrades</summary>
+      <p id="nr-picks"></p>
+      <p id="nr-cars"></p>
+    </details>
+  </div>
+  <details class="nr-details nr-log">
+    <summary>All 20 stages and 51 choices</summary>
+    <ol>
+
+        <li data-ranks="1 1 1" data-goal="Breaker" data-method="boss" data-entry="480/480" data-before="105" data-hp="205" data-max="504" data-pct="41">
+          <strong>Old Town</strong> · Breaker<br>
+          Hull 205/504 (41%)<br>
+          <span>Sawblades · Shatter</span>
+        </li>
+
+        <li data-ranks="1 1 1" data-goal="Fight fires" data-method="mission" data-entry="205/504" data-before="267" data-hp="403" data-max="504" data-pct="80">
+          <strong>Dam</strong> · Fight fires<br>
+          Hull 403/504 (80%)<br>
+          <span>Focus</span>
+        </li>
+
+        <li data-ranks="1 1 1 1" data-goal="Blast barriers" data-method="mission" data-entry="403/504" data-before="408" data-hp="501" data-max="528" data-pct="95">
+          <strong>Dunes</strong> · Blast barriers<br>
+          Hull 501/528 (95%)<br>
+          <span>Heavy rounds · Vortex</span>
+        </li>
+
+        <li data-ranks="1 1 1 1 1 1" data-goal="Power switches" data-method="mission" data-entry="501/528" data-before="557" data-hp="576" data-max="576" data-pct="100">
+          <strong>Canyon</strong> · Power switches<br>
+          Hull 576/576 (100%)<br>
+          <span>Frost shot · Cryo · Mortar</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 1 2" data-goal="Warden" data-method="boss" data-entry="576/576" data-before="520" data-hp="620" data-max="624" data-pct="99">
+          <strong>Greenhouse</strong> · Warden<br>
+          Hull 620/624 (99%)<br>
+          <span>Hunter · Mortar · Sawblades · Team care</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 1 2 1" data-goal="Intercept trucks" data-method="mission" data-entry="620/624" data-before="648" data-hp="648" data-max="648" data-pct="100">
+          <strong>Docks</strong> · Intercept trucks<br>
+          Hull 648/648 (100%)<br>
+          <span>Quick reload · Missiles</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 1 2 2" data-goal="Fight fires" data-method="mission" data-entry="648/648" data-before="643" data-hp="672" data-max="672" data-pct="100">
+          <strong>Silos</strong> · Fight fires<br>
+          Hull 672/672 (100%)<br>
+          <span>Recall · Missiles</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 1 2 2 1" data-goal="Rescue survivors" data-method="mission" data-entry="672/672" data-before="696" data-hp="696" data-max="696" data-pct="100">
+          <strong>Tundra</strong> · Rescue survivors<br>
+          Hull 696/696 (100%)<br>
+          <span>Bounty · Salvo</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 1 2 2 1" data-goal="Power switches" data-method="mission" data-entry="696/696" data-before="696" data-hp="696" data-max="696" data-pct="100">
+          <strong>Refinery</strong> · Power switches<br>
+          Hull 696/696 (100%)<br>
+          <span>Echo shield</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 2 2 3 1" data-goal="Reaper" data-method="boss" data-entry="696/696" data-before="531" data-hp="625" data-max="744" data-pct="84">
+          <strong>Wind farm</strong> · Reaper<br>
+          Hull 625/744 (84%)<br>
+          <span>Blast rounds · Missiles · Cryo · Focus</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 2 2 4 1" data-goal="Blast barriers" data-method="mission" data-entry="625/744" data-before="661" data-hp="761" data-max="768" data-pct="99">
+          <strong>Marsh</strong> · Blast barriers<br>
+          Hull 761/768 (99%)<br>
+          <span>Last stand · Missiles</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 2 2 4 1" data-goal="Destroy nests" data-method="mission" data-entry="761/768" data-before="768" data-hp="768" data-max="768" data-pct="100">
+          <strong>Grid</strong> · Destroy nests<br>
+          Hull 768/768 (100%)<br>
+          <span>Lifeline</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 2 2 4 1 1" data-goal="Intercept trucks" data-method="mission" data-entry="768/768" data-before="792" data-hp="792" data-max="792" data-pct="100">
+          <strong>Hospital</strong> · Intercept trucks<br>
+          Hull 792/792 (100%)<br>
+          <span>Finisher · Sniper</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 1 1 1" data-goal="Power switches" data-method="mission" data-entry="792/792" data-before="829" data-hp="840" data-max="840" data-pct="100">
+          <strong>Airfield</strong> · Power switches<br>
+          Hull 840/840 (100%)<br>
+          <span>Focus · Tempest · Cryo</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 1 1 3" data-goal="Seer" data-method="boss" data-entry="840/840" data-before="153" data-hp="253" data-max="888" data-pct="28">
+          <strong>Pines</strong> · Seer<br>
+          Hull 253/888 (28%)<br>
+          <span>Bounty · Tempest · Dual shot · Tempest</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 1 2 3" data-goal="Rescue survivors" data-method="mission" data-entry="253/888" data-before="317" data-hp="422" data-max="912" data-pct="46">
+          <strong>Solar farm</strong> · Rescue survivors<br>
+          Hull 422/912 (46%)<br>
+          <span>Quickdraw · Sniper</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 1 2 4" data-goal="Blast barriers" data-method="mission" data-entry="422/912" data-before="458" data-hp="558" data-max="936" data-pct="60">
+          <strong>Quarry</strong> · Blast barriers<br>
+          Hull 558/936 (60%)<br>
+          <span>Bounty · Tempest</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 2 3 4" data-goal="Destroy nests" data-method="mission" data-entry="558/936" data-before="662" data-hp="762" data-max="984" data-pct="77">
+          <strong>Rail yard</strong> · Destroy nests<br>
+          Hull 762/984 (77%)<br>
+          <span>Shatter · Sniper · Salvo</span>
+        </li>
+
+        <li data-ranks="1 1 2 1 3 2 4 2 4 4" data-goal="Intercept trucks" data-method="mission" data-entry="762/984" data-before="810" data-hp="910" data-max="1008" data-pct="90">
+          <strong>Shipyard</strong> · Intercept trucks<br>
+          Hull 910/1008 (90%)<br>
+          <span>Overdrive · Sniper</span>
+        </li>
+
+        <li data-ranks="1 1 3 1 3 2 5 2 5 6" data-goal="Colossus" data-method="boss" data-entry="910/1008" data-before="443" data-hp="543" data-max="1128" data-pct="48">
+          <strong>Army Base</strong> · Colossus<br>
+          Hull 543/1128 (48%)<br>
+          <span>Quick reload · Missiles · Sniper · First aid · Sawblades · Tempest · Tempest</span>
+        </li>
+
+    </ol>
+  </details>
+</figure>
+
+<p>That train made it all the way to Army Base. The victory screen showed 5.36 km and 92 crates. I kept all 51 decisions from the run because the last screen alone would have told me very little about Pines.</p>
+
+<details class="nr-details">
+  <summary>What changes from one campaign to the next?</summary>
+  <p>I started with three districts, nine buildable cars and eight skills. A campaign now takes you through 20 different districts from a pool of 22. The game has 27 buildable cars, 30 shared skills and 12 bosses.</p>
+  <p>I kept the train at ten cars. The engine and guard car already take up two places. At full length you can upgrade a car, replace one and keep its rank, or save your supplies. You always fight a boss on stages 1, 5, 10, 15 and 20.</p>
+  <p>The chart follows one completed simulation with two scripted players. Each bar shows the fraction of the maximum hull left after that stage’s repair.</p>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="a-head-start-of-54-ticks">A head start of 54 ticks</h2>
+
+<p>I wrote a test that kept the connection open but held back the guest’s controls. I expected the host to wait at zero. It had already sent <strong>54 ticks</strong> of play.</p>
+
+<p>At 60 ticks per second, that’s 0.9 seconds. The short trip to the first crate and back took 57 ticks. One player could almost finish it before the other got a move in.</p>
+
+<p>Now the host waits for the guest’s first input report. Each report includes the last tick the guest has played. The host can get at most 36 ticks ahead of that number. Then the train waits.</p>
+
+<p>The part of the test I care about most is a single press of Space while the train is waiting. Read the button too early and the press disappears. When the connection catches up, the hook has to fire once, and both saves have to show the same four supplies.</p>
+
+<details class="nr-details">
+  <summary>What do the two browsers send each other?</summary>
+  <p>Both browsers run the same TypeScript simulation. The host puts both players’ inputs in order and normally sends three ticks at a time. The guest replays them and predicts its own movement for display. The host settles damage, loot and purchases.</p>
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/network.svg?3b4d9122952df51766c25fd2986833ed">
+  <img src="/assets/img/NightRail/network.svg?3b4d9122952df51766c25fd2986833ed" width="1200" height="548" alt="The guest sends controls and its last tick. The host sends ordered inputs and periodic checkpoints. Both browsers save the run locally." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/network.svg?3b4d9122952df51766c25fd2986833ed">
+</a>
+
+  <p>The game tries WebRTC first and can fall back to a WebSocket relay. A gap in the input stream triggers a request for a fresh copy of the game state. If play stalls for 3.2 seconds without a new report, both players pause.</p>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="i-turned-the-tracks">I turned the tracks</h2>
+
+<p>Fitting a ten-car train across a narrow phone would make the crew tiny. So I turned the tracks to run up the long side of the screen.</p>
+
+<figure class="nr-pair">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/switches.webp?e6014708bf5aadbff86e3e03920a69f1">
+  <img src="/assets/img/NightRail/switches-preview.webp?2bb8a299783e569f75127899d577ee3c" width="1110" height="624" alt="On desktop, the train moves right through Canyon. Cyan runs down to a switch while Yellow stays aboard." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/switches.webp?e6014708bf5aadbff86e3e03920a69f1">
+</a>
+
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/phone-switches.webp?2c41cea98e069017752662abb7984773">
+  <img src="/assets/img/NightRail/phone-switches-preview.webp?46efef554286c11fd747c10271eec960" width="508" height="1099" alt="In portrait, the train heads up the screen between two switches. A touch stick and horn sit below the train." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/phone-switches.webp?2c41cea98e069017752662abb7984773">
+</a>
+
+  <figcaption class="nr-caption">The same instant in Canyon on desktop and in a simulated WebKit phone layout.</figcaption>
+</figure>
+
+<p>The two browsers still agree about where the switches are. I rotate the camera and convert the direction of a thumb movement back into track coordinates. Up on the phone and right on the computer both mean forward.</p>
+
+<p>I draw the world in Canvas 2D and use Preact for the controls. That lets me lower the resolution of the scenery without blurring the text. Night Rail is an installable progressive web app in English and Simplified Chinese. Once the offline files have loaded, you can play solo without a connection.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-room-can-disappear">The room can disappear</h2>
+
+<p>Two friends can start a game from a link. Getting both of them to stay for twenty stages is a bigger ask.</p>
+
+<p>I gave each browser a local copy of the shared run. The host sends a full checkpoint every three seconds of play and at moments like a pause or a card choice. Either player can host next time with a fresh invitation.</p>
+
+<figure class="nr-view">
+
+
+
+
+
+<a class="nr-shot" href="/assets/img/NightRail/resume.webp?98e0076d0f01658b0fa4700bfbf965b6">
+  <img src="/assets/img/NightRail/resume-preview.webp?c4ae7f30685d3ecaac2f0e6d2c2e3376" width="1110" height="624" alt="Resume co-op offers an eight-car train in Refinery on stage nine. The room code field is empty." loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/NightRail/resume.webp?98e0076d0f01658b0fa4700bfbf965b6">
+</a>
+
+  <figcaption class="nr-caption">Cyan can bring back the train, even if Yellow sent the original invitation.</figcaption>
+</figure>
+
+<p>In a separate test, I closed both browsers, reopened them and switched hosts five times. On the last restart, the crew took a winning train into Endless.</p>
+
+<p>Changing hosts keeps the same characters, cargo and turn. Clearing browser storage can erase a save, so I added a backup export. If we left a choice open, the same three cards come back. We get to pick again.</p>
+
+<p>At the depot, four and a half seconds felt expensive. Here we can close both laptops on Tuesday and come back on Friday still deciding between a gun and somewhere to heal.</p>
+
+<script defer src="/assets/js/night-rail.js?d65f77bf6452ae22c635b1a6fc8d9f6c"></script>
+
+
+
+  </article>
+
+
+
+
+</div>
+
+
+    </main>
+
+    <!-- Footer -->
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+      © 2026
+      Tongze
+
+      Mao. All rights reserved.
+
+
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>

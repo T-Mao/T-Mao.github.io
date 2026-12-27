@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Night Rail",
+      "summary": "Built a 20-stage train survival game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline solo play and online co-op.",
+      "highlights": [
+        "Synchronized two browsers over WebRTC with a WebSocket fallback. Reproduced a 54-tick head start and made the host wait for the guest’s first input.",
+        "Saved checkpoints on both devices so either player can host the next session. Tested five host changes across browser restarts, including a return to Endless mode.",
+        "Rotated the camera in portrait mode and mapped touch input back to game coordinates so phone and desktop players can share the same tracks."
+      ],
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-27",
+      "url": "/projects/NightRail/"
+    },
+    {
       "name": "Row or Loot",
       "summary": "Built a bilingual strategy game in TypeScript and Preact. Players can compete online or install the PWA for offline solo and pass-and-play matches.",
       "highlights": [
