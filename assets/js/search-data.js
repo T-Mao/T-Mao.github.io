@@ -126,6 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/DevilsShare/", title: "Devil’s Share", description: "Two heroes choose from three cards in this survival game. The last card is the Devil's share, a skill for the final boss.", section: 'Work', handler: () => { window.location.href = "/projects/DevilsShare/"; } },
     { id: "project-/projects/NightRail/", title: "Night Rail", description: "A survival game for one or two players. The train you’re defending keeps moving while you’re off it.", section: 'Work', handler: () => { window.location.href = "/projects/NightRail/"; } },
     { id: "project-/projects/RowOrLoot/", title: "Row or Loot", description: "Two pirates share a leaking boat. After five turns with the bucket, I can’t win. I can still decide whether you do.", section: 'Work', handler: () => { window.location.href = "/projects/RowOrLoot/"; } },
     { id: "project-/projects/ZombieKing/", title: "Zombie King", description: "A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?", section: 'Work', handler: () => { window.location.href = "/projects/ZombieKing/"; } },

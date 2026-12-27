@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Devil’s Share",
+      "summary": "Built a 20-stage survival game in TypeScript, Preact, and Canvas 2D. Two players each pick a card and the final boss inherits the one they leave behind.",
+      "highlights": [
+        "Resolved competing card picks across browsers over WebRTC with a WebSocket fallback. The host confirms both choices before awarding all three cards and spending shared XP.",
+        "Fixed a premature victory by separating revival from defeat. Verified in a two-browser test that both players saw the boss return at half health and advanced together after 12 hands.",
+        "Shipped a bilingual PWA with offline solo and local co-op modes. The shared camera splits when players move apart and rejoins at a different threshold to prevent flicker."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "url": "/projects/DevilsShare/"
+    },
+    {
       "name": "Night Rail",
       "summary": "Built a 20-stage train survival game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline solo play and online co-op.",
       "highlights": [
