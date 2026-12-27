@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+
+
+
+      Zombie King | Tongze Mao
+
+
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Zombie King">
+  <meta property="og:url" content="https://t-mao.github.io/projects/ZombieKing/">
+  <meta property="og:description" content="A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?">
+
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/ZombieKing/share.png">
+    <meta property="og:image:alt" content="Crimson and Azure on the Zombie King title screen with options for online co-op and solo play.">
+
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+
+
+      <meta property="og:image:type" content="image/png">
+
+
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Zombie King">
+  <meta name="twitter:description" content="A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?">
+
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/ZombieKing/share.png">
+    <meta name="twitter:image:alt" content="Crimson and Azure on the Zombie King title screen with options for online co-op and solo play.">
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/ZombieKing/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+
+        <a class="navbar-brand title font-weight-lighter" href="/">
+
+
+              <span class="font-weight-bold">Tongze</span>
+
+
+            Mao
+
+        </a>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+
+
+  <!-- Page/Post style -->
+  <style type="text/css">
+    .project-article .post-content h2 { text-wrap: balance; }
+.project-article .post-content p a { text-decoration: underline; }
+.zk-cover, .zk-shot, .zk-shot img, .zk-cover .project-cover-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(.45rem, 1.3vw, .85rem);
+}
+.zk-cover { position: relative; margin: 0 auto 1.5rem; }
+.zk-title {
+  position: absolute;
+  width: 42%;
+  left: 2%;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+}
+.zk-title img { width: 100%; height: auto; display: block; }
+.zk-title span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: clamp(.6rem, 2vw, 1.5rem);
+  min-height: 44px;
+  width: 69%;
+  background: #bafa32;
+  color: #111831;
+  font-weight: 700;
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  gap: .35em;
+  border-radius: .22rem;
+  box-shadow: 0 3px #76aa20;
+}
+.zk-cover:hover span, .zk-cover:focus span { background: #d6ff7b; }
+.zk-cover:focus-visible, .zk-shot:focus-visible, .zk-more summary:focus-visible { outline: 3px solid var(--global-theme-color); outline-offset: 4px; }
+.zk-shot, .zk-shot img { cursor: zoom-in; }
+.zk-shot img.medium-zoom-image--opened { cursor: zoom-out; }
+.zk-bite, .zk-routes, .zk-still, .zk-pair { margin: 1.5rem auto; }
+.zk-pair { display: grid; grid-template-columns: 3.46fr 1fr; gap: 0 .85rem; align-items: center; }
+.zk-pair .caption { grid-column: 1 / -1; }
+.project-article .post-content .caption { font-size: .93rem; line-height: 1.45; margin: .7rem 0 0; text-wrap: pretty; }
+.zk-more { margin: -.4rem 0 1.2rem; }
+.zk-more summary { padding-block: .7rem; min-height: 44px; cursor: pointer; color: var(--global-theme-color); font-weight: 500; }
+.zk-more .zk-still { margin-top: .5rem; }
+.zk-demo:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 37%);
+  align-items: center;
+  border-radius: .85rem;
+  overflow: hidden;
+  background: #111c33;
+  color: #f9fbff;
+  font-variant-numeric: tabular-nums;
+}
+.zk-street {
+  width: 100%;
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+  background-color: #15223b;
+  background-image: linear-gradient(#acbada12 1px, transparent 1px), linear-gradient(90deg, #acbada12 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+.zk-street image { image-rendering: pixelated; }
+.zk-street text { fill: #f9fbff; }
+.zk-controls { padding: 1rem 1.2rem; color-scheme: dark; }
+.zk-controls label, .zk-controls label span { color: #f9fbff; }
+.zk-controls label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  font-weight: 500;
+}
+.zk-controls :is(select, button) {
+  min-width: 0;
+  min-height: 44px;
+  padding: .4rem .6rem;
+  color: #fafcff;
+  border: 1px solid #71849e;
+  border-radius: .5rem;
+  background: #253651;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 500;
+}
+.zk-controls :is(input, select, button):focus { outline: 2px solid #fff; outline-offset: 2px; }
+.zk-controls :is(select, button):hover { background-color: #364c6f; }
+.zk-controls input[type=range]:focus { outline-offset: -2px; border-radius: .5rem; }
+.zk-controls select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 1.6rem;
+  background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%);
+  background-position: right 14px center, right 9px center;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+.zk-controls input { cursor: pointer; accent-color: #c5ff73; }
+.zk-controls input[type=range] { display: block; margin: 0; height: 44px; width: 100%; }
+.zk-controls input[type=checkbox] { width: 1.2rem; height: 1.2rem; margin-right: .45rem; }
+.zk-stops, .zk-options { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.zk-options { margin-top: .75rem; }
+.zk-options label { min-height: 44px; justify-content: center; cursor: pointer; }
+.zk-controls button[aria-pressed=true], .zk-controls #zk-play { background: #c5ff73; border-color: #c5ff73; color: #111c33; }
+#zk-hit { margin-top: .9rem; font-weight: 500; line-height: 1.4; min-height: 2.8em; text-wrap: balance; }
+#zk-trial[data-target=guard] #zk-hit, #zk-trial[data-target=guard] #zk-heavy-hp { color: #ffc772; fill: #ffc772; }
+#zk-trial[data-target=tower] #zk-hit, #zk-trial[data-target=tower] #zk-tower-hp { color: #c5ff73; fill: #c5ff73; }
+#zk-route, #zk-play { width: 100%; }
+#zk-route { margin-bottom: 1rem; }
+@media (max-width: 660px) {
+  .zk-demo:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+  .zk-controls { padding: .9rem 1rem; }
+  .zk-options { margin-top: .6rem; }
+  #zk-hit { text-align: center; min-height: 1.4em; margin-top: .65rem; }
+  .zk-pair { grid-template-columns: 100%; row-gap: .9rem; }
+  .zk-pair .zk-shot:nth-child(2) { width: min(63%, 240px); margin-inline: auto; }
+  .zk-pair .caption { margin-top: 0; }
+  .project-article .post-content .caption { text-align: left; }
+}
+@media (max-width: 370px) {
+  .zk-title span { width: 80%; }
+  #zk-hit { min-height: 2.8em; }
+}
+@media print {
+  .zk-cover, .zk-still, .zk-pair, .zk-bite, .zk-routes { break-inside: avoid; }
+  .zk-demo { print-color-adjust: exact; }
+  .zk-cover span, .zk-controls input, .zk-controls button { display: none; }
+}
+
+  </style>
+
+
+<div class="post project-article" style="--cover-width: 1672px; --cover-ratio: 1672 / 941;">
+  <header class="post-header">
+    <h1 class="post-title">Zombie King</h1>
+    <p class="post-description">A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?</p>
+  </header>
+
+  <article class="post-content">
+
+      <p><a class="zk-cover" href="https://tongze-zombie-king.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Play Zombie King">
+  <img class="project-cover-image" src="/assets/img/ZombieKing/rooftop.webp?3ac9eb23065a96714955e0be945837f2" width="1672" height="941" alt="Two crowned zombies stand on a rooftop above a crowd at sunset." loading="eager" fetchpriority="high">
+  <span class="zk-title">
+    <img src="/assets/img/ZombieKing/logo.webp?4f3b8b9b801394d89d273a651c613cd3" width="910" height="308" alt="Zombie King">
+    <span>Play <svg width="16" height="16" viewbox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 13 13 3M4 3H13V12"></path></svg></span>
+  </span>
+</a></p>
+
+<p>In <a href="/projects/HordeBreak/">Horde Break</a>, I spent most of my time running away from zombies. In Zombie King, I’d get to a watchtower, look back and wonder where all my zombies had gone.</p>
+
+<p>Some were still chasing people down the street. Fair enough. Anyone they caught could join the horde. But we had to knock down every tower before we could storm the fort.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-builders-next-bite">The Builder’s next bite</h2>
+
+<p>I set up a fight in Old Town with one follower, a Builder in a yellow hard hat. An armored guard called a Heavy was 19 units away. The tower was 30 units away. Both were close enough for the Builder to hit.</p>
+
+<p>I held the Heavy still and moved just the king. <span id="zk-hint" hidden="">Try switching from <strong>56 units to 55</strong>. Then go back to 56 and turn on Fangs.</span></p>
+
+<figure class="zk-bite">
+  <div id="zk-trial" class="zk-demo" hidden="">
+    <svg class="zk-street" viewbox="0 0 370 246" aria-hidden="true" focusable="false">
+      <path fill="#354666" d="M0 0H244V43H0Z"></path>
+      <path stroke="#7689aa" stroke-width="6" stroke-dasharray="11 10" d="M0 40H244"></path>
+      <text x="18" y="26" font-weight="bold">Tower</text>
+      <text id="zk-tower-hp" x="228" y="26" text-anchor="end">990 HP</text>
+      <g fill="#c5ff73" id="zk-up">
+        <path d="M0 41H244V45H0Z M216 83V60H209L218 47L227 60H220V83Z"></path>
+      </g>
+      <g fill="#ffc772" id="zk-right">
+        <path d="M245 103H274V96L288 105L274 114V107H245Z"></path>
+      </g>
+      <g stroke="#bbc9dd" fill="none">
+        <path d="M25 48H39M32 48V158" id="zk-rule"></path>
+        <path d="M25 158H74" id="zk-end" stroke-dasharray="4 3"></path>
+      </g>
+      <g id="zk-measure" transform="translate(32 103)">
+        <rect x="-16" y="-14" width="32" height="28" fill="#15223b"></rect>
+        <text id="zk-units" y="6" text-anchor="middle">56</text>
+      </g>
+      <g id="zk-king" transform="translate(97 158)">
+        <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-31" y="-31" width="62" height="62"></image>
+        <text x="0" y="44" text-anchor="middle">King</text>
+      </g>
+      <g text-anchor="middle">
+        <image id="zk-builder" href="/assets/img/ZombieKing/builder.webp?ac41e94754e2c034a4cece0fcc5df0f2" x="187" y="69" width="62" height="62"></image>
+        <image id="zk-civilian" href="/assets/img/ZombieKing/civilian.webp?fffcc32d555f04f480f7b405c9731314" x="187" y="69" width="62" height="62"></image>
+        <image href="/assets/img/ZombieKing/heavy.webp?651bcb824698f8d2236ac47c7c2caa4c" x="285" y="69" width="62" height="62"></image>
+        <text id="zk-origin" x="218" y="147">Builder</text>
+        <text id="zk-heavy" x="316" y="147">Heavy</text>
+        <text id="zk-heavy-hp" x="316" y="171">100 HP</text>
+      </g>
+    </svg>
+    <div class="zk-controls">
+      <label for="zk-distance">King to tower <span id="zk-value">56 units</span></label>
+      <input id="zk-distance" type="range" min="40" max="84" value="56" step="1">
+      <div class="zk-stops">
+        <button type="button" id="zk-inside">55 units</button>
+        <button type="button" id="zk-outside">56 units</button>
+      </div>
+      <div class="zk-options">
+        <label for="zk-role" class="sr-only">Follower</label>
+        <select id="zk-role">
+          <option>Builder</option>
+          <option>Civilian</option>
+        </select>
+        <label for="zk-fangs"><input id="zk-fangs" type="checkbox"> Fangs</label>
+      </div>
+      <div id="zk-hit" role="status" aria-atomic="true"></div>
+    </div>
+  </div>
+  <noscript>
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/the-next-bite.webp?11743802d4a709541d2062582de2c6d0">
+  <img src="/assets/img/ZombieKing/the-next-bite.webp?11743802d4a709541d2062582de2c6d0" alt="At 56 units, the Builder hits the Heavy for 14 damage. At 55, the Builder hits the tower for 25." width="2000" height="986" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/the-next-bite.webp?11743802d4a709541d2062582de2c6d0">
+</a>
+
+  </noscript>
+  <figcaption class="caption">The first tick in Old Town. I tested 45 distances with two follower types, each with and without Fangs.</figcaption>
+</figure>
+
+<p>With the king’s usual reach, the Builder bit the guard for 14 damage at 56 units. One unit closer, the Builder hit the tower for 25. My king still had <strong>17 ticks left before he could bite</strong>.</p>
+
+<p>That was the test I cared about. At 60 ticks a second, waiting for my own attack could leave me standing at the wall for almost a third of a second, wondering if anybody had understood.</p>
+
+<p>I made the king’s position the order. When a vulnerable building is in sight and within biting distance, nearby followers with a clear view focus on it. Each still has to get close enough to land its own hit. Walking away releases the order. Fangs extends the king’s reach by 16 units, so it changes how far back I can stand and still give that order.</p>
+
+<figure class="zk-still">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/tower-approach.webp?b0d66536062a432298c5582a59ccc0f2">
+  <img src="/assets/img/ZombieKing/tower-approach-preview.webp?d54ab96e487767796e0a20b39d0453b1" alt="Crimson leads a column of zombies toward a watchtower in Old Town. Azure follows behind two parked cars." width="1120" height="700" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/tower-approach.webp?b0d66536062a432298c5582a59ccc0f2">
+</a>
+
+  <figcaption class="caption">Crimson on the way to a tower. A second player controls Azure online. In solo play, the computer takes the other crown.</figcaption>
+</figure>
+
+<p>I kept the hard hat after infection because I wanted to spot a good recruit at a glance. Builders deal 75% extra damage to buildings. A Medic who used to heal people will now patch up wounded zombies. Sometimes it’s worth taking the long way to a tower.</p>
+
+<details class="zk-more">
+  <summary>See all 15 roles before and after infection</summary>
+  <figure class="zk-still">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/inherited-roles.webp?55976bda17bf3b91fdea8aebd12522d7">
+  <img src="/assets/img/ZombieKing/inherited-roles.webp?55976bda17bf3b91fdea8aebd12522d7" alt="Fifteen pairs of human and infected characters. The Builder keeps a yellow hard hat, the Medic keeps a red cross and the six powered recruits keep their abilities." width="2000" height="1200" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/inherited-roles.webp?55976bda17bf3b91fdea8aebd12522d7">
+</a>
+
+    <figcaption class="caption">Gravity can pull my horde into the path of a shell. Once recruited, Gravity pulls guards together for a pounce.</figcaption>
+  </figure>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="the-last-step-around-a-crate">The last step around a crate</h2>
+
+<p>Other stragglers had stopped moving altogether. I found one stuck at a shipping crate. It knew where the next turn was. It just kept stopping a few units short.</p>
+
+<p>I’d given followers permission to rest within eight units of their spot beside the king. At a corner, those eight units mattered. The next step cut straight into the crate. I kept the tolerance for the final spot and made each zombie finish the turn.</p>
+
+<figure class="zk-routes">
+  <div id="zk-replay" class="zk-demo" hidden="">
+    <div class="zk-map">
+      <svg class="zk-street" viewbox="0 0 480 260" aria-hidden="true" focusable="false">
+
+
+          <g class="zk-track" display="none">
+            <path d="M-53.2,-52.9H108.3V24.8H-53.2Z M102.1,57.4H269.9V132H102.1Z M148.7,-52.9H254.3V24.8H148.7Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M213.5,43.4 L186,220.5" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="213.5,43.4 219,43.1 224.4,42.8 229.9,42.5 235.4,42.2 240.9,41.9 246.4,41.6 251.8,41.3 257.3,41 262.8,40.7 268.3,40.4 273.8,40.1 279.2,39.8 284.7,39.5 285.4,44.9 286,50.4 286.6,55.9 287.1,61.3 287.7,66.8 288.3,72.2 288.9,77.7 289.4,83.1 290,88.6 290.6,94.1 291.2,99.5 291.7,105 292.3,110.4 292.9,115.9 293.5,121.4 294,126.8" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(186,220.5)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(213.5,43.4)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M-170.7,155.8H23.7V234.6H-170.7Z M207.6,117.8H344.2V183.4H207.6Z M338.9,211H480.8V274H338.9Z M378.3,117.8H467.6V183.4H378.3Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M35.5,215.9 L444.5,43.8" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="35.5,215.9 42.1,215.9 48.7,215.9 55.3,215.9 61.9,216 68.5,216 75,216 81.6,216 88.2,216 94.8,216 101.4,216 108,216.1 114.6,216.1 121.2,216.1 127.8,216.1 134.3,216.1 140.9,216.1 147.5,216.1 154.1,216.1 160.7,216.1 167.3,216.2 173.9,216.2 178.5,216.2 183.2,216.2 187.8,216.2 192.5,216.2 197.1,216.2 201.7,216.2 206.4,216.2 211,216.2 215.6,216.2 220.3,216.2 224.9,216.2 229.5,215.2 234,214.1 238.5,213.1 243,212 247.6,211.2 252.1,210.4 256.7,209.5 261.3,208.7 265.9,207.9 270.4,207.1 275,206.3 279.6,205.4 284.1,204.6 288.7,204 293.3,203.4 297.9,202.8 302.5,202.3 307.1,201.7 311.7,201.1 316.3,200.5 320.9,199.9 325.6,199.3 325.6,198.7 330.2,198.2 334.8,197.7 339.4,197.2 344,196.7 348.6,196.2 353.2,195.7 357.3,195.2 357.3,190.6 357.3,186 357.3,181.3 357.3,176.7 357.3,172 357.3,167.4 357.3,162.8 357.3,158.1 357.3,153.5 357.3,148.8 357.3,144.2 357.3,139.6 357.3,134.9 357.3,130.3" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(444.5,43.8)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(35.5,215.9)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M140.7,-23.6H223.5V35.5H140.7Z M271.5,-23.6H355.1V35.5H271.5Z M196.9,122.4H219.9V143.7H196.9Z M271.5,88H355.1V147H271.5Z M163.3,212.6H201V250.3H163.3Z M275.6,210.1H295.3V229.8H275.6Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M270.6,39.5 L209.4,220.5" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="270.6,39.5 269.8,41.4 269,43.3 268.2,45.2 267.4,47.1 266.7,49 265.9,50.9 265.1,52.8 264.3,54.7 263.5,56.6 262.7,58.5 261.9,60.4 261.1,62.3 260.3,64.2 259.5,66.1 258.8,68 258,69.9 257.2,71.8 256.4,73.7 255.6,75.6 254.8,77.5 254,79.4 253.2,81.3 252.4,83.2 251.7,85.1 250.9,87 250.1,88.9 249.3,90.8 248.5,92.7 247.7,94.6 246.9,96.5 246.1,98.4 245.3,100.3 244.5,102.2 243.8,104.1 243,106 242.2,107.9 241.4,109.8 240.6,111.7 239.8,113.6 239,115.5 238.2,117.4 237.4,119.3 236.6,121.2 235.9,123.1 235.1,125 234.5,126.3 234,127.6 233.4,129 232.8,130.3 232.3,131.7 231.7,133 231.2,134.3 230.6,135.7 230.1,137 229.5,138.3 228.9,139.7 228.4,141 227.8,142.4 227.3,143.7 226.7,145 226.2,146.4 225.6,147.7 225.1,149 224.5,150.4 223.9,151.7 223.4,153.1 222.8,154.4 222.3,155.7 221.7,157.1 221.2,158.4 220.6,159.7 220,161.1 219.5,162.4 218.9,163.8 218.4,165.1 217.8,166.4 217.3,167.8 216.7,169.1 216.2,170.4 215.6,171.8 215,173.1 214.5,174.5 213.9,175.8 213.4,177.1 212.8,178.5 212.3,179.8 211.7,181.1 211.2,182.5" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(209.4,220.5)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(270.6,39.5)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M213.3,-42.2H322V34.5H213.3Z M213.3,247.5H322V324.2H213.3Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M209.9,39.5 L254.1,220.5" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="209.9,39.5 211,41.9 212.1,44.4 213.2,46.8 214.3,49.3 215.4,51.7 216.5,54.1 217.6,56.6 218.7,59 219.7,61.4 220.8,63.9 221.9,66.3 223,68.8 224.1,71.2 225.2,73.6 226.3,76.1 227.4,78.5 228.5,81 229.6,83.4 230.7,85.8 231.8,88.3 232.9,90.7 233.9,93.1 234.7,94.9 235.5,96.6 236.2,98.3 237,100 237.8,101.7 238.6,103.4 239.3,105.2 240.1,106.9 240.9,108.6 241.6,110.3 242.4,112 243.2,113.8 243.9,115.5 244.7,117.2 245.5,118.9 246.2,120.6 247,122.3 247.8,124.1 248.6,125.8 249.3,127.5 250.1,129.2 250.9,130.9 251.6,132.6 252.4,134.4 253.2,136.1 253.9,137.8 254.7,139.5 255.5,141.2 256.2,142.9 257,144.7 257.8,146.4 258.5,148.1 259.3,149.8 260.1,151.5 260.9,153.2 261.6,155 262.4,156.7 263.2,158.4 263.9,160.1 264.7,161.8 265.5,163.5 266.2,165.3 267,167 267.8,168.7 268.6,170.4 269.3,172.1 270.1,173.9" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(254.1,220.5)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(209.9,39.5)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M-39.9,-47.1H190.7V117H-39.9Z M470.1,50.5H532.2V108.2H470.1Z M385.8,70.5H425.8V110.4H385.8Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M35.5,127.3 L444.5,132.7" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="35.5,127.3 41.1,127.4 46.6,127.5 52.2,127.6 57.8,127.6 63.3,127.7 68.9,127.8 74.4,127.8 80,127.9 85.6,128 91.1,128.1 96.7,128.1 102.2,128.2 107.8,128.3 113.4,128.3 118.9,128.4 124.5,128.5 130.1,128.6 135.6,128.6 141.2,128.7 146.7,128.8 152.3,128.9 157.9,128.9 163.4,129 169,129.1 174.6,129.1 178.5,129.2 182.4,129.2 186.3,129.3 190.2,129.4 194.1,129.4 198.1,129.5 202,129.5 205.9,129.6 209.8,129.6 213.7,129.7 217.6,129.7 221.6,129.8 225.5,129.8 229.4,129.9 233.3,129.9 237.2,130 241.1,130 245.1,130.1 249,130.1 252.9,130.2 256.8,130.2 260.7,130.3 264.6,130.3 268.6,130.4 272.5,130.4 276.4,130.5 280.3,130.5 284.2,130.6 288.2,130.6 292.1,130.7 296,130.7 299.9,130.8 303.8,130.8 307.7,130.9 311.7,130.9 315.6,131 319.5,131 323.4,131.1 327.3,131.1 331.2,131.2 335.2,131.2 339.1,131.3 343,131.3" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(444.5,132.7)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(35.5,127.3)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M236.5,-11.3H313.1V42.8H236.5Z M239.9,199.5H272.2V216.8H239.9Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M236.2,220.5 L231,39.5" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="236.2,220.5 236.1,218.6 236.1,216.7 236,214.8 236,213 235.9,211.1 235.9,209.2 235.8,207.3 235.7,205.4 235.7,203.5 235.6,201.7 235.9,199.8 236.1,197.9 236.3,196 236.6,194.2 236.8,192.3 237,190.4 237.3,188.6 237.5,186.7 237.8,184.8 238,182.9 238.2,181.1 238.5,179.2 238.7,177.3 238.9,175.5 239.2,173.6 239.4,171.7 239.6,169.8 239.9,168 240.1,166.1 240.3,164.2 240.6,162.4 240.8,160.5 241,158.6 241.3,156.7 241.5,154.9 241.8,153 242,151.1 242.2,149.3 242.5,147.4 242.7,145.5 242.9,143.7 243.2,141.8 243.4,139.9 243.6,138 243.9,136.2 244.1,134.3 244.3,132.4 244.6,130.6 244.7,129.2 244.9,127.9 245.1,126.6 245.2,125.3 245.4,124 245.6,122.6 245.7,121.3 245.9,120 246.1,118.7 246.2,117.4 246.4,116.1 246.6,114.7 246.7,113.4 246.9,112.1 247.1,110.8 247.2,109.5 247.4,108.2 247.6,106.8 247.7,105.5 247.9,104.2 248.1,102.9 248.2,101.6 248.4,100.3 248.6,98.9 248.7,97.6 248.9,96.3 249,95 247.9,94.3 248.1,93 248.3,91.7 247.2,90.9 247.5,89.6 246.3,88.9 246.6,87.6 245.5,87 245.8,85.7 244.8,84.8 245.2,83.5 244.1,82.7 244.5,81.5 243.6,80.5 244,79.3 243.3,78.2 243.8,77 242.9,76 242.1,75 242.7,73.8 242,72.7" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(231,39.5)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(236.2,220.5)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+
+          <g class="zk-track" display="none">
+            <path d="M-13.6,102.2H141.7V211.8H-13.6Z" fill="#364969" stroke="#607899" stroke-width="1.5"></path>
+            <path d="M122.4,219.4 L357.6,39.5" stroke="#ff9e79" stroke-width="2" stroke-dasharray="5 6"></path>
+            <polyline points="122.4,219.4 126.2,219.6 130,219.8 133.8,219.9 137.6,220.1 141.4,220.2 145.2,220.4 149.1,220.5 151.9,217.9 154.7,215.4 157.6,212.8 160.4,210.3 163.3,207.7 166.1,205.2 168.9,202.6 171.8,200.1 174.6,197.5 177.5,195 180.3,192.4 183.1,189.9 186,187.3 188.8,184.8 191.7,182.2 194.5,179.7 197.3,177.1 200.2,174.6 203,172 205.9,169.5 208.7,166.9 211.5,164.4 214.4,161.8 217.2,159.3 219.2,157.5 221.2,155.7 223.2,153.9 225.2,152.1 227.2,150.3 229.2,148.5 231.2,146.7 233.2,144.9 235.2,143.1 237.2,141.3 239.2,139.5 241.2,137.7 243.2,135.9 245.2,134.1 247.2,132.3 249.2,130.5 251.2,128.7 253.2,126.9 255.2,125.1 257.2,123.3 259.2,121.5 261.2,119.7 263.2,117.9 265.2,116.1 267.2,114.3 269.2,112.5 271.2,110.7 273.2,108.9 275.2,107.1 277.2,105.3 279.2,103.5 281.2,101.7 283.2,100 285.2,98.1 287.2,96.4 289.2,94.6 291.2,92.8 293.2,91 295.2,89.2 297.2,87.4 299.2,85.6 301.2,83.8 303.2,82" fill="none" stroke="#d2dfa7" stroke-opacity=".36" stroke-width="4"></polyline>
+            <g transform="translate(357.6,39.5)">
+              <circle r="21" fill="#122039" stroke="#71d5ff" stroke-width="2.5"></circle>
+              <image href="/assets/img/ZombieKing/king.webp?9108b15c4cfdd6896b9c474dff13b660" x="-20" y="-20" width="40" height="40"></image>
+            </g>
+            <circle transform="translate(122.4,219.4)" r="6" stroke="white" stroke-width="3" fill="#142035"></circle>
+          </g>
+
+        <polyline id="zk-walk" fill="none" stroke="#c5ff73" stroke-width="4" stroke-linejoin="round"></polyline>
+        <circle id="zk-dot" r="7" fill="#c5ff73" stroke="#142035" stroke-width="2"></circle>
+      </svg>
+    </div>
+    <div class="zk-controls">
+      <label for="zk-route" class="sr-only">Recorded route</label>
+      <select id="zk-route">
+
+
+          <option value="0">Shipyard · 29 ticks</option>
+
+
+          <option value="1">Ironworks · 76 ticks</option>
+
+
+          <option value="2">Old Town · 88 ticks</option>
+
+
+          <option value="3">Shipyard · 69 ticks</option>
+
+
+          <option value="4">Quarantine · 68 ticks</option>
+
+
+          <option value="5">Frost Post · 96 ticks</option>
+
+
+          <option value="6">Last Stronghold · 74 ticks</option>
+
+      </select>
+      <label for="zk-tick">Tick <span id="zk-clock"></span></label>
+      <input id="zk-tick" type="range" min="0" step="1">
+      <button id="zk-play" type="button">Replay at ¼ speed</button>
+    </div>
+  </div>
+  <noscript>
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/corner-routes.webp?dd326abfbb6281581e149b5f56094237">
+  <img src="/assets/img/ZombieKing/corner-routes.webp?dd326abfbb6281581e149b5f56094237" alt="The paths in Shipyard and Ironworks turn around crates. A straight line to the king would cross a crate." width="2000" height="966" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/corner-routes.webp?dd326abfbb6281581e149b5f56094237">
+</a>
+
+  </noscript>
+  <figcaption class="caption">
+    The dashed line points straight to the king. The green trail ends when the follower gets within 94 units. Each route has its own scale.
+  </figcaption>
+</figure>
+
+<p>I saved seven spots where a follower had stalled for more than two seconds. I replayed each one after the fix with a stationary king and no traffic. In the Shipyard example above, the follower cleared the corner and got back within range in <strong>29 ticks</strong>, just under half a second.</p>
+
+<p>A whole crowd can use the same directions. When the straight path is blocked, I start at the king’s end of the street and count outward across a grid. Each recruit can follow the numbers downhill. I can reuse that map until the king moves into another cell.</p>
+
+<p>I tested two groups of 36 heading for different towers in all six districts. With tower fire and traffic turned off, all 72 followers made it within 150 units of their own king in every district.</p>
+
+<figure class="zk-still">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/last-stronghold.webp?a964b7bd4180be2fffc27696661c09ec">
+  <img src="/assets/img/ZombieKing/last-stronghold-preview.webp?afe8e185b3e02e821a8b310c6b279ccc" alt="Crimson and Azure lead 34 and 33 followers down the street to the exposed fort under a night skyline." width="1120" height="700" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/last-stronghold.webp?a964b7bd4180be2fffc27696661c09ec">
+</a>
+
+  <figcaption class="caption">A separate fight in Last Stronghold. All five towers are down and 67 followers are still standing.</figcaption>
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="what-the-other-player-sees">What the other player sees</h2>
+
+<p>Five infections between us unlock the towers. The fight pauses and we each get three mutations to choose from. In an early version, when I picked first, the game offered to let me leave the room.</p>
+
+<p>I was happy to stay. I just wanted to know what my teammate was doing. Now I see “Waiting for teammate” while they’re still deciding.</p>
+
+<figure class="zk-pair">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/waiting.webp?e5adff2309287de2eac244fed4918993">
+  <img src="/assets/img/ZombieKing/waiting-preview.webp?bfffec6be57781b408355581bb382ced" alt="On Crimson’s screen, a short message says Waiting for teammate." width="960" height="600" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/waiting.webp?e5adff2309287de2eac244fed4918993">
+</a>
+
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/choosing-phone.webp?a99b41db425c433776f1d4d244058377">
+  <img src="/assets/img/ZombieKing/choosing-phone-preview.webp?d104955e3e413f560c1f4705d22c5e4e" alt="Azure still has three choices on screen. Thick skin, Demolition and Fangs." width="393" height="852" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/choosing-phone.webp?a99b41db425c433776f1d4d244058377">
+</a>
+
+  <figcaption class="caption">I scripted both players in two local browsers. Chromium shows Crimson’s view. WebKit simulates a phone for Azure.</figcaption>
+</figure>
+
+<p>Later in the same run, we broke through to the fort. Watch the objective at the top of each screen.</p>
+
+<figure class="zk-pair">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/fort-desktop.webp?ef392b06c6501f79e349c0dbbf8c4613">
+  <img src="/assets/img/ZombieKing/fort-desktop-preview.webp?4ea91d86aa0b0f4d721cb54b10b289e0" alt="A padlock appears on Crimson’s fort and the objective reads Dodge barrage." width="960" height="600" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/fort-desktop.webp?ef392b06c6501f79e349c0dbbf8c4613">
+</a>
+
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/fort-phone.webp?4fe2f5718983af35a390bda27ce11e2b">
+  <img src="/assets/img/ZombieKing/fort-phone-preview.webp?b1998b5bf4a0cc5451963f3c8256e266" alt="Azure’s view still shows the fort at 53 percent health." width="393" height="852" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/fort-phone.webp?4fe2f5718983af35a390bda27ce11e2b">
+</a>
+
+  <figcaption class="caption">Two moments in the same attack. The browsers drew and captured their frames independently.</figcaption>
+</figure>
+
+<p>Azure sees 53% health. Crimson already has a warning to dodge. When a hit takes the fort to half health, the shield goes up. Even if the hit could have done more damage, the fort stops at 50%.</p>
+
+<p>I let the browser that opened the room decide which hit counted. The guest sends controls and can preview its own movement. The host sends back both players’ inputs in batches so the guest can replay the fight. The browsers try WebRTC first and fall back to an encrypted WebSocket relay.</p>
+
+<details class="zk-more">
+  <summary>What did the host send in 2.5 seconds?</summary>
+  <p>In a separate local WebRTC test, I moved the kings apart for 150 ticks. The host packed their inputs into 58 messages totaling 2,320 bytes. A single checkpoint took 10,620 bytes. It described 35 humans, ten followers, two projectiles and the rest of the match.</p>
+  <figure class="zk-still">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/network-trace.webp?3b19367769f53a859acaec500a35be01">
+  <img src="/assets/img/ZombieKing/network-trace.webp?3b19367769f53a859acaec500a35be01" alt="The 58 input batches account for 17.9 percent of the host payload. One checkpoint accounts for 82.1 percent." width="2000" height="908" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/network-trace.webp?3b19367769f53a859acaec500a35be01">
+</a>
+
+    <figcaption class="caption">Host to guest, ticks 151 through 300. I counted the game’s JSON messages, excluding network overhead.</figcaption>
+  </figure>
+  <p>That one checkpoint took 82% of the bytes in this sample. I still want it. It gives the guest an exact state to return to if the two simulations drift apart.</p>
+</details>
+
+<hr class="article-section-divider">
+<h2 id="two-rewards-for-one-win">Two rewards for one win</h2>
+
+<p>Crimson dealt 1,023 damage to buildings. Azure dealt 3,497. I like that I can check the scoreboard against the map. The total comes to 4,520, exactly two 990-health towers and one 2,540-health fort.</p>
+
+<figure class="zk-pair">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/win-crimson.webp?c5ce7a81086f368ad8771b8dc19e5fab">
+  <img src="/assets/img/ZombieKing/win-crimson-preview.webp?c76c317780166d78bd406a1d5d050eb4" alt="Crimson can keep Vanguard, Quick pounce or Life drain after capturing Old Town." width="960" height="600" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/win-crimson.webp?c5ce7a81086f368ad8771b8dc19e5fab">
+</a>
+
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/win-azure.webp?9b49ff37050d5b5418329ec824216c2c">
+  <img src="/assets/img/ZombieKing/win-azure-preview.webp?437615556ca074f81928002f2592ee74" alt="Azure sees the same score and a different set of rewards. Spine burst, Maul and Quick pounce." width="393" height="852" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/win-azure.webp?9b49ff37050d5b5418329ec824216c2c">
+</a>
+
+  <figcaption class="caption">Both players won Old Town. Crimson picked Vanguard. Azure picked Spine burst.</figcaption>
+</figure>
+
+<p>Mutations last for one run. A skill earned after a win stays with the player who picked it. I wanted the first choice to be something you could see the next time you played. In Shipyard, Crimson started with a Builder. Every time Azure landed a pounce, four spikes flew out. After another win, Azure picked Spine burst again. Four became eight.</p>
+
+<p>I built the simulation in TypeScript, drew the city in Canvas 2D and used Preact for the menus and touch controls. You can install the game in English or Simplified Chinese. Once the browser caches the full release, solo play works offline. I load the networking module on demand, keeping the offline files under 1 MiB in version 1.2.0.</p>
+
+<p>Each browser keeps its own progress. You can export a save to move it to another device. I needed a new skill to show up in a fresh district without changing an unfinished run or slipping into my partner’s save.</p>
+
+<figure class="zk-still">
+
+
+
+
+
+<a class="zk-shot" href="/assets/img/ZombieKing/hard-hat.webp?003f2de900f52d14fc4e7839d3da40d7">
+  <img src="/assets/img/ZombieKing/hard-hat-preview.webp?7c1402801f9c343d6429026f79678617" alt="At the start of Quarantine, the counter reads Infect 0/5. Crimson has one follower in a yellow hard hat. Azure has none." width="1120" height="700" loading="lazy" decoding="async" data-zoomable="" data-zoom-src="/assets/img/ZombieKing/hard-hat.webp?003f2de900f52d14fc4e7839d3da40d7">
+</a>
+
+  <figcaption class="caption">Quarantine, the third district. Look just to the left of Crimson.</figcaption>
+</figure>
+
+<p>My favorite numbers on this screen are <strong>zero</strong> and <strong>one</strong>. We haven’t infected anyone yet. I already have a follower.</p>
+
+<p>I’m taking that yellow hard hat straight to the first tower.</p>
+
+<script defer src="/assets/js/zombie-king.js?c7a32a4424f9bab7db07bcfb17cc2371"></script>
+
+
+
+  </article>
+
+
+
+
+</div>
+
+
+    </main>
+
+    <!-- Footer -->
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+      © 2026
+      Tongze
+
+      Mao. All rights reserved.
+
+
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>

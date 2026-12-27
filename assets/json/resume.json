@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Zombie King",
+      "summary": "Built a co-op action game with TypeScript, Preact, and Canvas 2D. Each player leads up to 36 zombies. The installable PWA supports offline solo play with an AI partner.",
+      "highlights": [
+        "Used a reverse breadth-first search so each horde can share a route map. Fixed seven cases where followers got stuck and tested two full hordes across six districts.",
+        "Ran a 60 Hz simulation in the host browser. Sent batches of player inputs and periodic checkpoints over WebRTC with a WebSocket relay fallback.",
+        "Checked targeting in 180 controlled encounters. Used Playwright to verify that co-op players keep separate upgrades and unclaimed rewards survive an offline restart."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "url": "/projects/ZombieKing/"
+    },
+    {
       "name": "Alien Lineup",
       "summary": "Built a two-player drawing game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline play on one device and online play across two.",
       "highlights": [

@@ -126,6 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/ZombieKing/", title: "Zombie King", description: "A co-op browser game where each player leads up to 36 zombies. How do you tell the whole horde to attack a tower with one thumb?", section: 'Work', handler: () => { window.location.href = "/projects/ZombieKing/"; } },
     { id: "project-/projects/AlienLineup/", title: "Alien Lineup", description: "You have five seconds to memorize an alien. Can your partner draw it from your description and pick it out of a lineup of up to 48?", section: 'Work', handler: () => { window.location.href = "/projects/AlienLineup/"; } },
     { id: "project-/projects/WhichOne/", title: "Which One?", description: "A two-player browser game. Hide among 100 bystanders and finish three tasks in 75 seconds, or find the spy with just three shots.", section: 'Work', handler: () => { window.location.href = "/projects/WhichOne/"; } },
     { id: "project-/projects/HordeBreak/", title: "Horde Break", description: "A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.", section: 'Work', handler: () => { window.location.href = "/projects/HordeBreak/"; } },
