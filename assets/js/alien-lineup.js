@@ -1,0 +1,1 @@
+for(const e of document.querySelectorAll(".al-shot")){const t=e.querySelector("img"),o=()=>{t.currentSrc&&(e.href=t.dataset.zoomSrc=t.currentSrc)};t.addEventListener("load",o),t.complete&&o(),e.addEventListener("click",(e=>{!window.medium_zoom||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||(e.preventDefault(),e.target!==t&&window.medium_zoom.open({target:t}))}))}

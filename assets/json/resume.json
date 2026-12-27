@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Alien Lineup",
+      "summary": "Built a two-player drawing game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline play on one device and online play across two.",
+      "highlights": [
+        "Generated lineups from 13,824 possible faces. For each suspect, at least two other faces differ by exactly one trait.",
+        "Packed pen position and pressure into 24 bits per point. Synced changes to the drawing over WebRTC with a WebSocket relay as a fallback.",
+        "Wrote a two-browser Playwright regression test that cuts the relay mid-turn. On reconnect, the highlight returns, the sketch stays locked, and chat stays read-only."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "url": "/projects/AlienLineup/"
+    },
+    {
       "name": "Which One?",
       "summary": "Built a two-player stealth game with TypeScript, Preact, and Canvas 2D. The installable PWA supports online matches, offline play on one screen, and solo practice.",
       "highlights": [
