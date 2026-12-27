@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Hive Duel",
+      "summary": "Built a real-time strategy game for two players with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports online duels and offline practice against AI.",
+      "highlights": [
+        "Synchronized matches over WebRTC with a WebSocket fallback. Both browsers replay the same orders at 20 ticks per second and keep the original rules for saved matches.",
+        "Used one visibility check for rendering, combat sounds, and AI. Verified 846 simulations against their replays and measured 5.05 seconds of extra warning in a scripted attack.",
+        "Moved unit selection before battle, cutting the hand from two rows to one. Measured a 17.8% taller battlefield in a simulated 390 × 844 WebKit viewport."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "url": "/projects/HiveDuel/"
+    },
+    {
       "name": "Devil’s Share",
       "summary": "Built a 20-stage survival game in TypeScript, Preact, and Canvas 2D. Two players each pick a card and the final boss inherits the one they leave behind.",
       "highlights": [

@@ -126,6 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/HiveDuel/", title: "Hive Duel", description: "A three-minute strategy game for two players. Pick five units, scout three bridges and defend your nest in the browser.", section: 'Work', handler: () => { window.location.href = "/projects/HiveDuel/"; } },
     { id: "project-/projects/DevilsShare/", title: "Devil’s Share", description: "Two heroes choose from three cards in this survival game. The last card is the Devil's share, a skill for the final boss.", section: 'Work', handler: () => { window.location.href = "/projects/DevilsShare/"; } },
     { id: "project-/projects/NightRail/", title: "Night Rail", description: "A survival game for one or two players. The train you’re defending keeps moving while you’re off it.", section: 'Work', handler: () => { window.location.href = "/projects/NightRail/"; } },
     { id: "project-/projects/RowOrLoot/", title: "Row or Loot", description: "Two pirates share a leaking boat. After five turns with the bucket, I can’t win. I can still decide whether you do.", section: 'Work', handler: () => { window.location.href = "/projects/RowOrLoot/"; } },
