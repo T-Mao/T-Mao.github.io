@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Stay Close!",
+      "summary": "Built a zombie survival game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline solo and shared-screen play, plus online co-op.",
+      "highlights": [
+        "Used a circular buffer of 884 path samples per captain to guide up to 160 followers around corners. Each follower needs just two samples to find their position.",
+        "Predicted guest movement locally while the host confirmed hits, rescues, and purchases at 60 simulation steps per second. Connected browsers over WebRTC with a WebSocket fallback.",
+        "Replayed 48 scripted routes to compare two releases. Line breaks fell from 2.26 to 1.02 per minute. Tested four combinations of rules to isolate the effect of allowing an extra hit."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-27",
+      "url": "/projects/StayClose/"
+    },
+    {
       "name": "Hive Duel",
       "summary": "Built a real-time strategy game for two players with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports online duels and offline practice against AI.",
       "highlights": [
