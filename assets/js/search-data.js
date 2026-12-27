@@ -126,6 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/WhichOne/", title: "Which One?", description: "A two-player browser game. Hide among 100 bystanders and finish three tasks in 75 seconds, or find the spy with just three shots.", section: 'Work', handler: () => { window.location.href = "/projects/WhichOne/"; } },
     { id: "project-/projects/HordeBreak/", title: "Horde Break", description: "A browser-based zombie roguelite for one or two players. Share a keyboard or play online. A skill you pick can save a teammate across the map.", section: 'Work', handler: () => { window.location.href = "/projects/HordeBreak/"; } },
     { id: "project-/projects/VideoToRingtone/", title: "Video to Ringtone", description: "Make an iPhone ringtone from a video, an audio clip, or a sentence. Mix a spoken reminder with the original sound on your device.", section: 'Work', handler: () => { window.location.href = "/projects/VideoToRingtone/"; } },
 

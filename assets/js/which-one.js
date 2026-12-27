@@ -1,0 +1,1 @@
+for(const e of document.querySelectorAll(".wo-shot a"))e.addEventListener("click",(t=>{!window.medium_zoom||t.metaKey||t.ctrlKey||t.shiftKey||t.altKey||(t.preventDefault(),t.target===e&&window.medium_zoom.open({target:e.querySelector("img")}))}));

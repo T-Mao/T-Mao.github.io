@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Which One?",
+      "summary": "Built a two-player stealth game with TypeScript, Preact, and Canvas 2D. The installable PWA supports online matches, offline play on one screen, and solo practice.",
+      "highlights": [
+        "Tested clue timing in 600 scripted openings across three maps. In 359, the spy crossed the circle’s edge in the last 50 ms before the clue.",
+        "Built multiplayer over WebRTC with a WebSocket fallback. Packed 101 walkers into 505 raw bytes per update while keeping the spy’s identity private during play.",
+        "Used deterministic replays to reproduce a targeting problem and verify that the redesigned markers stay distinct when they overlap."
+      ],
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "url": "/projects/WhichOne/"
+    },
+    {
       "name": "Horde Break",
       "summary": "Built a zombie survival game in TypeScript, Canvas 2D, and Preact. The installable PWA supports solo play, shared-screen co-op, and online multiplayer.",
       "highlights": [
