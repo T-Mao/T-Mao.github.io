@@ -126,6 +126,7 @@
     
     { id: "project-/projects/Veeva/", title: "Veeva Systems", description: "Platform quality, release validation, and test automation for Vault infrastructure.", section: 'Work', handler: () => { window.location.href = "/projects/Veeva/"; } },
     
+    { id: "project-/projects/CardTable/", title: "Card Table", description: "Play 20 card and board games in English or Simplified Chinese. Try a tricky move on your own or invite friends with a link.", section: 'Work', handler: () => { window.location.href = "/projects/CardTable/"; } },
     { id: "project-/projects/StayClose/", title: "Stay Close!", description: "A browser survival game for one or two players. Lead a line of survivors through a city full of zombies and decide who gets on the next helicopter.", section: 'Work', handler: () => { window.location.href = "/projects/StayClose/"; } },
     { id: "project-/projects/HiveDuel/", title: "Hive Duel", description: "A three-minute strategy game for two players. Pick five units, scout three bridges and defend your nest in the browser.", section: 'Work', handler: () => { window.location.href = "/projects/HiveDuel/"; } },
     { id: "project-/projects/DevilsShare/", title: "Devil’s Share", description: "Two heroes choose from three cards in this survival game. The last card is the Devil's share, a skill for the final boss.", section: 'Work', handler: () => { window.location.href = "/projects/DevilsShare/"; } },

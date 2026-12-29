@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Card Table",
+      "summary": "Built a bilingual PWA for 20 card and board games with TypeScript and Preact. Solo play and 145 interactive exercises work offline after the first download.",
+      "highlights": [
+        "Shared one set of rules across practice, solo play, and online rooms for 19 games. The server validates moves and sends each player a separate view, including during replays.",
+        "Designed a touch interface for hands of up to 33 cards. Players can drag to select a group and slide back to undo an overshoot without losing earlier picks.",
+        "Tested v1.5.0 with 150 automated checks and 243 browser tests across Chromium, Firefox, and WebKit, covering hidden hands, reconnects, and offline updates."
+      ],
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-28",
+      "url": "/projects/CardTable/"
+    },
+    {
       "name": "Stay Close!",
       "summary": "Built a zombie survival game with TypeScript, Preact, and Canvas 2D. The bilingual PWA supports offline solo and shared-screen play, plus online co-op.",
       "highlights": [
