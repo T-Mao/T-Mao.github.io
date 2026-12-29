@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!-- Head -->
+  <head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <!-- Metadata, OpenGraph and Schema.org -->
+
+
+
+
+<!-- Standard metadata -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>
+
+
+
+      Half Map | Tongze Mao
+
+
+</title>
+<meta name="author" content="Tongze Mao">
+<meta name="description" content="A real-time treasure hunt for two. You know the column. Your rival knows the row. Why would they dig the same hole twice?">
+
+  <meta name="keywords" content="Tongze Mao, software engineering, software testing, SwiftUI, Flutter, product design">
+
+
+
+
+
+
+
+
+  <!-- OpenGraph -->
+  <meta property="og:site_name" content="Tongze Mao">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tongze Mao | Half Map">
+  <meta property="og:url" content="https://t-mao.github.io/projects/HalfMap/">
+  <meta property="og:description" content="A real-time treasure hunt for two. You know the column. Your rival knows the row. Why would they dig the same hole twice?">
+
+    <meta property="og:image" content="https://t-mao.github.io/assets/img/HalfMap/share.png">
+    <meta property="og:image:alt" content="Blue and Red face the same island on the Half Map title screen.">
+
+      <meta property="og:image:width" content="1200">
+      <meta property="og:image:height" content="630">
+
+
+      <meta property="og:image:type" content="image/png">
+
+
+  <meta property="og:locale" content="en">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Half Map">
+  <meta name="twitter:description" content="A real-time treasure hunt for two. You know the column. Your rival knows the row. Why would they dig the same hole twice?">
+
+    <meta name="twitter:image" content="https://t-mao.github.io/assets/img/HalfMap/share.png">
+    <meta name="twitter:image:alt" content="Blue and Red face the same island on the Half Map title screen.">
+
+
+
+
+
+
+
+<!-- Bootstrap & MDB -->
+<link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+
+
+
+<!-- Fonts & Icons -->
+<!-- Self-host the template's typeface rather than depending on Google at runtime. -->
+<link rel="preload" href="/assets/fonts/Roboto-Latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Code Syntax Highlighting -->
+<link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?86fbbecec189054f486c8d20d21d47df" media="" id="highlight_theme_light">
+
+
+
+<!-- Styles -->
+
+
+
+
+  <link rel="shortcut icon" href="/assets/img/notion_tran.ico?77fbfb63394a7e37d18d66a902a5f583">
+
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?50fccf4bb70e5a97a60f41d848bd7ff2">
+<link rel="stylesheet" href="/assets/css/main.css?d0abee350d338f29bfbca875726cf848">
+<link rel="canonical" href="https://t-mao.github.io/projects/HalfMap/">
+
+<!-- Dark Mode -->
+<script src="/assets/js/theme.js?d98463a409656fe02a51d7f901d6c1b4"></script>
+
+  <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+  <script>
+    initTheme();
+  </script>
+
+
+
+
+
+
+
+
+
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+
+        <a class="navbar-brand title font-weight-lighter" href="/">
+
+
+              <span class="font-weight-bold">Tongze</span>
+
+
+            Mao
+
+        </a>
+
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">About
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv/">CV
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/projects/">Projects
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/blog/">Blog
+
+                  </a>
+                </li>
+
+
+
+
+
+
+
+
+            <!-- Search -->
+            <li class="nav-item">
+              <button id="search-toggle" title="Search" aria-label="Search this site" onclick="openSearchModal()">
+                <span class="nav-link"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></span>
+              </button>
+            </li>
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" title="Change theme" aria-label="Change color theme">
+                <span id="light-toggle-system" aria-hidden="true">◐</span>
+                <span id="light-toggle-dark" aria-hidden="true">☾</span>
+                <span id="light-toggle-light" aria-hidden="true">☼</span>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- Scrolling Progress Bar -->
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+
+</header>
+
+
+    <!-- Content -->
+    <main id="main-content" class="container mt-5" role="main" tabindex="-1">
+
+
+  <!-- Page/Post style -->
+  <style type="text/css">
+    .project-article {
+  --hm-text: #11364e;
+  --hm-soft: #475e70;
+  --hm-rule: #b7cbd8;
+  --hm-active: #074c79;
+  --hm-tint: #e8f2f8;
+  --hm-paper: #fff;
+  --hm-blue: #0968aa;
+  --hm-red: #a53621;
+}
+html[data-theme="dark"] .project-article {
+  --hm-text: #f1f8ff;
+  --hm-soft: #c2d5e2;
+  --hm-rule: #577281;
+  --hm-active: #a7dcff;
+  --hm-tint: #213944;
+  --hm-paper: #102635;
+  --hm-blue: #7cc8ff;
+  --hm-red: #ffa390;
+}
+.project-article .post-content { container: half-map / inline-size; }
+.project-article .post-content h2 { text-wrap: balance; }
+.hm-cover, .hm-shot, .hm-duel video, .hm-cover img.project-cover-image, .hm-shot img {
+  display: block; width: 100%; height: auto; border-radius: .65rem;
+}
+.hm-cover img.project-cover-image { aspect-ratio: 16 / 9; background: #057ac8; }
+.hm-cover { margin-bottom: 1.1rem; }
+.hm-cover:hover { text-decoration: none; }
+.hm-cover .hm-play {
+  display: flex; align-items: center; gap: .45rem; min-height: 46px;
+  color: var(--hm-active); font-weight: 600; text-decoration: underline; text-underline-offset: .16em;
+}
+.hm-cover:hover .hm-play { text-decoration-thickness: .12em; }
+.hm-shot { overflow: hidden; }
+.hm-shot img { cursor: zoom-in; }
+.hm-board { max-width: 100%; margin-inline: auto; }
+@media (max-width: 575px) {
+  .hm-board { max-width: 23rem; }
+  .hm-board img { aspect-ratio: 1200 / 1808; }
+}
+.hm-options, .hm-stops {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem;
+  min-width: 0; margin: 1.4rem 0 .65rem; padding: 0; border: none;
+}
+.hm-views { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 1.5rem; }
+.hm-options legend, .hm-results caption {
+  float: none; width: 100%; color: var(--hm-text); font-size: 1rem; line-height: 1.45;
+  font-weight: 600; text-align: left; padding: 0; margin: 0 0 .65rem; caption-side: top;
+}
+.hm-options legend { max-width: 100cqi; }
+.hm-options input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.hm-options label, .hm-stops button {
+  display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 44px;
+  text-align: center; border-radius: .48rem; font: inherit; font-size: .96rem; font-weight: 500;
+  line-height: 1.25; color: var(--hm-text); background: transparent; border: 1px solid var(--hm-rule);
+  cursor: pointer; margin: 0; padding: .45rem .18rem; font-variant-numeric: tabular-nums;
+}
+.hm-options label:hover, .hm-stops button:hover { background: var(--hm-tint); }
+.hm-options :checked + label, .hm-stops button[aria-current] {
+  background: var(--hm-active); color: var(--hm-paper); border-color: var(--hm-active); font-weight: 600;
+}
+.hm-views #hm-blue:checked + label { background: var(--hm-blue); border-color: var(--hm-blue); }
+.hm-views #hm-red:checked + label { background: var(--hm-red); border-color: var(--hm-red); }
+.hm-options :focus-visible + label, .hm-stops button:focus-visible, .hm-cover:focus-visible, .hm-shot:focus-visible {
+  outline: 3px solid var(--hm-active); outline-offset: 3px;
+}
+.hm-panel { display: none; grid-column: 1 / -1; grid-row: 2; min-width: 0; margin: .25rem 0 0; }
+.hm-options :checked + label + .hm-panel { display: block; }
+.hm-figure, .app-demo.hm-duel { width: 100%; margin: 1.5rem auto; }
+.project-article .post-content .hm-note, .hm-figure figcaption, .hm-options figcaption, .hm-duel figcaption {
+  font-size: .92rem; line-height: 1.46; color: var(--hm-soft); margin: .6rem 0 0;
+}
+.project-article .post-content .hm-note { margin-bottom: 1.25rem; }
+.hm-stops { margin-top: .75rem; }
+.hm-stops[hidden] { display: none; }
+.hm-blue { --hm-color: var(--hm-blue); }
+.hm-red { --hm-color: var(--hm-red); }
+.hm-race .hm-panel p { margin: .15rem 0 .85rem; }
+.hm-player {
+  display: grid; grid-template-columns: .45fr 1fr 1fr; align-items: baseline;
+  font-size: .9rem; font-variant-numeric: tabular-nums; gap: .25rem;
+}
+.hm-player span:last-child { text-align: right; }
+.hm-player strong { color: var(--hm-color); }
+.hm-clock, .hm-meter { background: var(--hm-tint); border-radius: .25rem; overflow: hidden; }
+.hm-clock { margin: .3rem 0 .7rem; height: .85rem; }
+.hm-clock div { height: 100%; background: repeating-linear-gradient(115deg, var(--hm-color) 0 2px, transparent 2px 6px); }
+.hm-clock span { display: block; height: 100%; background: var(--hm-color); }
+.hm-results { width: 100%; margin: 1.7rem auto 1rem; font-variant-numeric: tabular-nums; table-layout: fixed; }
+.hm-results th, .hm-results td {
+  padding: .75rem .8rem; text-align: left; color: var(--hm-soft); font-size: .9rem;
+  line-height: 1.35; vertical-align: middle; border-bottom: 1px solid var(--hm-rule);
+}
+.hm-results th { font-weight: 600; color: var(--hm-text); }
+.hm-results th:first-child { width: 24%; padding-left: 0; }
+.hm-results td strong { display: block; color: var(--hm-text); font-size: 1.24rem; }
+.hm-results td > span { color: var(--hm-soft); }
+.hm-meter { margin: .32rem 0; height: .46rem; }
+.hm-meter span { display: block; height: 100%; background: var(--hm-soft); }
+.hm-results td:last-child .hm-meter span { background: var(--hm-blue); }
+.hm-phone { margin: 1.35rem 0; display: grid; grid-template-columns: minmax(0, 32%) 1fr; gap: 1.6rem; align-items: center; }
+.hm-phone p:last-child { margin-bottom: 0; }
+@container half-map (max-width: 32rem) {
+  .hm-options, .hm-stops { gap: .36rem; }
+  .hm-race label, .hm-stops button, .hm-player, .hm-results td, .hm-results th { font-size: .86rem; }
+  .hm-results th, .hm-results td { padding: .65rem .2rem; }
+  .hm-phone { display: flex; flex-direction: column; gap: 1rem; }
+  .hm-phone .hm-shot { width: min(78%, 15rem); }
+}
+@container half-map (max-width: 15rem) {
+  .hm-race, .hm-stops { display: flex; flex-direction: column; }
+  .hm-race .hm-panel { order: 1; }
+  .hm-player { grid-template-columns: 1fr 1fr; }
+  .hm-player strong { grid-column: 1 / -1; }
+  .hm-results td > span { display: block; }
+}
+@media print {
+  .hm-options .hm-panel { display: block; grid-row: auto; }
+  .hm-options { display: block; }
+  .hm-options label { margin-top: 1rem; }
+  .hm-stops { display: none; }
+}
+
+  </style>
+
+
+<div class="post project-article" style="--cover-width: 740px; --cover-ratio: 740 / 416;">
+  <header class="post-header">
+    <h1 class="post-title">Half Map</h1>
+    <p class="post-description">A real-time treasure hunt for two. You know the column. Your rival knows the row. Why would they dig the same hole twice?</p>
+  </header>
+
+  <article class="post-content">
+
+      <div>
+  <a class="hm-cover" href="https://tongze-half-map.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Play Half Map in a new tab">
+    <img class="project-cover-image" src="/assets/img/HalfMap/cover.webp?aff93bde97b471b00c8c986fd74b6c37" width="2160" height="1215" loading="eager" fetchpriority="high" alt="Two explorers study a palm-covered island across a blue lagoon.">
+    <span class="hm-play">
+      Play Half Map
+      <svg aria-hidden="true" width="16" height="16" viewbox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 15 15 3 M5 3h10v10"></path>
+      </svg>
+    </span>
+  </a>
+</div>
+
+<p>You’re Blue. Your map says <strong>column D</strong>. Across the island, Red has spent six seconds at K6 and dug there twice. Red knows which row the treasure is in.</p>
+
+<p>You’re still at H8. Six steps would take you to D6.</p>
+
+<fieldset class="hm-options hm-views">
+  <legend>Would you dig at D6? Switch sides to see what Red knows.</legend>
+  <input type="radio" name="hm-view" id="hm-blue" aria-describedby="hm-blue-note" checked>
+  <label for="hm-blue">Blue’s view</label>
+  <figure class="hm-panel">
+
+
+<a class="hm-shot hm-board" href="/assets/img/HalfMap/blue-column.webp?f171dae36f264337a2d7518dc544c49d">
+  <picture>
+    <source media="(max-width: 575px)" srcset="/assets/img/HalfMap/blue-portrait.webp?345ae7f9f505491bdb90ade2d1e0a6af" width="1200" height="1808"></source>
+    <img src="/assets/img/HalfMap/blue-column.webp?f171dae36f264337a2d7518dc544c49d" alt="Column D is highlighted. Blue waits at H8 while Red stands at K6." width="1872" height="1170" loading="lazy" decoding="async" data-zoomable="">
+  </picture>
+</a>
+
+    <figcaption id="hm-blue-note">Ten squares in column D could hold the chest. D6 is one of them.</figcaption>
+  </figure>
+  <input type="radio" name="hm-view" id="hm-red" aria-describedby="hm-red-note">
+  <label for="hm-red">Red’s view</label>
+  <figure class="hm-panel">
+
+
+<a class="hm-shot hm-board" href="/assets/img/HalfMap/red-row.webp?fe791fecbff89edfc872efbad93c011d">
+  <picture>
+    <source media="(max-width: 575px)" srcset="/assets/img/HalfMap/red-portrait.webp?6cca4ade6d3179800bf1157f412cfd5a" width="1200" height="1808"></source>
+    <img src="/assets/img/HalfMap/red-row.webp?fe791fecbff89edfc872efbad93c011d" alt="Row 10 is highlighted, four rows below the hole Red dug at K6." width="1872" height="1170" loading="lazy" decoding="async" data-zoomable="">
+  </picture>
+</a>
+
+    <figcaption id="hm-red-note">Red drew row 10. Even the first dig at K6 was a bluff.</figcaption>
+  </figure>
+</fieldset>
+
+<p>I built Half Map around that decision. Both players start on the same square. The chest stays put. Whoever finishes digging where the two clues meet wins.</p>
+
+<p>One miss rules out K6 for good. A second dig costs Red another 2.3 seconds, enough time to walk six squares. I let players dig on any patch of sand, even an empty hole. If the shovel only worked along your clue, your first dig would give it away.</p>
+
+<p>Red is watching for the first move that gives away Blue’s column.</p>
+
+<hr class="article-section-divider">
+<h2 id="the-turn-at-h6">The turn at H6</h2>
+
+<p>I scripted this round in two browsers. Blue takes the bait, walks north to H6 and turns west. By the time Blue is between F6 and E6, Red has seen enough to bet on column D.</p>
+
+<p>Red already knows <strong>row 10</strong>. That puts the chest at <strong>D10</strong>. Red heads for the purple tunnel at H6, comes out at D15 and runs north. The shortcut cuts an eleven-step trip to nine, saving 740 milliseconds.</p>
+
+<figure class="hm-figure">
+
+
+<a class="hm-shot hm-board" href="/assets/img/HalfMap/tunnel-route.webp?d5835ea232a1f6d0c341c08b0bb0a0ab">
+  <picture>
+    <source media="(max-width: 575px)" srcset="/assets/img/HalfMap/route-portrait.webp?57494a27e46180005d3acfb65e396c26" width="1200" height="1808"></source>
+    <img src="/assets/img/HalfMap/tunnel-route.webp?d5835ea232a1f6d0c341c08b0bb0a0ab" alt="Red’s dotted route crosses the tunnel from H6 to D15 and continues up column D. Blue is digging at D6." width="1872" height="1170" loading="lazy" decoding="async" data-zoomable="">
+  </picture>
+</a>
+
+  <figcaption>Blue is four steps from the chest, with the shovel already in the wrong square.</figcaption>
+</figure>
+
+<p>The dotted line gave me a second design problem. Red needs the whole route to see where the tap will lead. If Blue’s browser receives that same line, it gives away the turn through the tunnel.</p>
+
+<p>I split the match into two views. When Red picks D10, Blue’s browser gets just <strong>K6 → J6</strong>. The Node.js server keeps the rest of Red’s route private. Both browsers can rebuild the island from the same public terrain seed. I use a separate draw on the server to pick the chest.</p>
+
+<figure class="app-demo hm-duel">
+  <video id="hm-duel" class="app-demo-video" controls="" muted="" playsinline="" preload="none" width="1208" height="904" poster="/assets/img/HalfMap/duel-poster.webp?6ade87cdab6b020b3d3f3f2a7b208755" aria-label="Half Map duel in two browsers, with Blue on the left and Red on the right" aria-describedby="hm-caption">
+    <source src="/assets/video/half-map-duel.mp4?23eaaf75fb69f89137681d6c99e5a40f" type="video/mp4"></source>
+    <track kind="captions" srclang="en" label="English" src="/assets/video/half-map-duel.en.vtt?38c14cbb4acd1b5d7cd8fc6d87110867" default=""></track>
+    <a href="/assets/video/half-map-duel.mp4">Open the silent replay</a>
+  </video>
+  <div class="hm-stops" role="group" aria-label="Pause at a moment in the replay" hidden="">
+    <button type="button" data-time="9.24" data-note="Red has dug twice at K6. Blue is still at the starting square." aria-controls="hm-duel">The bluff</button>
+    <button type="button" data-time="12.64" data-note="Red is entering the tunnel at H6 while Blue digs at D6." aria-controls="hm-duel">The tunnel</button>
+    <button type="button" data-time="16.76" data-note="Both shovels are in D10. Red started first." aria-controls="hm-duel">Both digging</button>
+  </div>
+  <figcaption id="hm-caption" aria-live="polite">Blue is on the left, Red on the right. I recorded both sides of a local match.</figcaption>
+</figure>
+
+<hr class="article-section-divider">
+<h2 id="one-millisecond-earlier">One millisecond earlier</h2>
+
+<p>Red starts digging at D10 at 15.151 seconds. Blue joins in at 16.522. For <strong>929 milliseconds</strong>, both players dig on the same square. When Red finishes at 17.451, Blue still needs 1.371 seconds to finish digging.</p>
+
+<p>I wanted to know how late Blue could change course. I kept Red’s moves fixed and replayed the round in the game engine. Try giving Blue a new destination one millisecond before the dig at D6 starts, then at the exact instant it begins.</p>
+
+<fieldset class="hm-options hm-race">
+  <legend>When does Blue try to turn toward D10?</legend>
+
+
+    <input type="radio" name="hm-turn" id="hm-turn-1" aria-describedby="hm-result-1" checked>
+    <label for="hm-turn-1">Recorded</label>
+    <div class="hm-panel" id="hm-result-1">
+      <p>Blue finishes the empty dig at D6 and sets off at 15.042 s. Red wins.</p>
+
+
+
+
+
+
+        <div class="hm-player hm-blue">
+          <strong>Blue</strong>
+          <span>Dig at 16.522 s</span>
+          <span>Due at 18.822 s</span>
+        </div>
+        <div class="hm-clock hm-blue" aria-hidden="true">
+          <div style="margin-left:58.7%;width:38.333333333333336%">
+            <span style="width:40.391304347826086%"></span>
+          </div>
+        </div>
+
+
+
+
+        <div class="hm-player hm-red">
+          <strong>Red</strong>
+          <span>Dig at 15.151 s</span>
+          <span>Due at 17.451 s</span>
+        </div>
+        <div class="hm-clock hm-red" aria-hidden="true">
+          <div style="margin-left:35.85%;width:38.333333333333336%">
+            <span style="width:100.0%"></span>
+          </div>
+        </div>
+
+    </div>
+
+
+    <input type="radio" name="hm-turn" id="hm-turn-2" aria-describedby="hm-result-2">
+    <label for="hm-turn-2">12.394 s</label>
+    <div class="hm-panel" id="hm-result-2">
+      <p>Blue cancels the queued dig, takes the last step into D6 and keeps walking. Blue wins.</p>
+
+
+
+
+
+
+        <div class="hm-player hm-blue">
+          <strong>Blue</strong>
+          <span>Dig at 13.875 s</span>
+          <span>Due at 16.175 s</span>
+        </div>
+        <div class="hm-clock hm-blue" aria-hidden="true">
+          <div style="margin-left:14.583333333333334%;width:38.333333333333336%">
+            <span style="width:100.0%"></span>
+          </div>
+        </div>
+
+
+
+
+        <div class="hm-player hm-red">
+          <strong>Red</strong>
+          <span>Dig at 15.151 s</span>
+          <span>Due at 17.451 s</span>
+        </div>
+        <div class="hm-clock hm-red" aria-hidden="true">
+          <div style="margin-left:35.85%;width:38.333333333333336%">
+            <span style="width:44.52173913043478%"></span>
+          </div>
+        </div>
+
+    </div>
+
+
+    <input type="radio" name="hm-turn" id="hm-turn-3" aria-describedby="hm-result-3">
+    <label for="hm-turn-3">12.395 s</label>
+    <div class="hm-panel" id="hm-result-3">
+      <p>The shovel is already down. Blue retries at 14.695 s, the first legal instant. Red wins.</p>
+
+
+
+
+
+
+        <div class="hm-player hm-blue">
+          <strong>Blue</strong>
+          <span>Dig at 16.175 s</span>
+          <span>Due at 18.475 s</span>
+        </div>
+        <div class="hm-clock hm-blue" aria-hidden="true">
+          <div style="margin-left:52.916666666666664%;width:38.333333333333336%">
+            <span style="width:55.47826086956522%"></span>
+          </div>
+        </div>
+
+
+
+
+        <div class="hm-player hm-red">
+          <strong>Red</strong>
+          <span>Dig at 15.151 s</span>
+          <span>Due at 17.451 s</span>
+        </div>
+        <div class="hm-clock hm-red" aria-hidden="true">
+          <div style="margin-left:35.85%;width:38.333333333333336%">
+            <span style="width:100.0%"></span>
+          </div>
+        </div>
+
+    </div>
+
+</fieldset>
+<p class="hm-note">The round stops at the first finish. Stripes show the digging time the other player still needed.</p>
+
+<p>You can change your mind while walking. Once the shovel hits sand, you’re committed for 2.3 seconds.</p>
+
+<p>The browser and server run the same TypeScript movement rules. Your browser shows a turn immediately and sends the command over a WebSocket. The server checks both finish times before advancing either player. An exact tie is a draw.</p>
+
+<hr class="article-section-divider">
+<h2 id="i-thought-the-island-was-too-small">I thought the island was too small</h2>
+
+<p>In solo practice, I kept guessing the chest from the computer’s first miss. If I knew column D and the computer dug at K6, I’d try D6.</p>
+
+<p>For v1.2.0, I expanded the island from 13 × 13 to 15 × 15. A bigger island can still leave you with only two places to dig along a narrow stretch of coast. So I raised the minimum number of possible hiding places per clue from six to ten.</p>
+
+<p>I count the candidates in each row and column, then remove candidates on any line with fewer than ten. Dropping a short row can leave a column one square short. I repeat the count until nothing changes.</p>
+
+<p>I also rewrote the practice opponent. To see which change mattered, I ran both versions of the bot on both island generators, using the same sequence of seeds.</p>
+
+<table class="hm-results">
+  <caption>
+    Correct guesses / eligible guesses by island and opponent
+  </caption>
+  <thead>
+    <tr>
+      <th scope="col">Island</th>
+      <th scope="col">v1.1 bot</th>
+      <th scope="col">v1.2 bot</th>
+    </tr>
+  </thead>
+  <tbody>
+
+
+      <tr>
+        <th scope="row">13 × 13</th>
+
+
+
+
+          <td>
+            <strong>70.9%</strong>
+            <div class="hm-meter" aria-hidden="true"><span style="width:70.9%"></span></div>
+            <span>2,363 / 3,331</span>
+          </td>
+
+
+
+
+          <td>
+            <strong>46.3%</strong>
+            <div class="hm-meter" aria-hidden="true"><span style="width:46.3%"></span></div>
+            <span>1,452 / 3,136</span>
+          </td>
+
+      </tr>
+
+      <tr>
+        <th scope="row">15 × 15</th>
+
+
+
+
+          <td>
+            <strong>70.5%</strong>
+            <div class="hm-meter" aria-hidden="true"><span style="width:70.5%"></span></div>
+            <span>2,438 / 3,457</span>
+          </td>
+
+
+
+
+          <td>
+            <strong>44.5%</strong>
+            <div class="hm-meter" aria-hidden="true"><span style="width:44.5%"></span></div>
+            <span>1,493 / 3,357</span>
+          </td>
+
+      </tr>
+
+  </tbody>
+</table>
+
+<p>I simulated <strong>16,000 openings</strong>, 4,000 per pairing. The two mixed versions ran only in my tests. I scored a guess when the bot’s first dig missed and the intersection could still hold the chest. Each trial ends at that guess, before either player races to the square.</p>
+
+<p>Changing the island generator lowered accuracy by <strong>0.4 percentage points</strong> with the old bot. Changing the bot on the larger islands lowered it by <strong>26 points</strong>.</p>
+
+<p>The giveaway was distance. My old bot only picked decoys within three squares, counting across and down and ignoring detours. On the old islands, 1,229 of its 1,271 opening walks longer than three steps ended on its real clue line. That’s <strong>96.7%</strong>.</p>
+
+<p>I now score real and false destinations the same way. I weigh travel time, tracks, pauses and the cover offered by shallow water. Wading through water erases your tracks. You leave no new ones for three seconds after you reach land. Now the bot can walk across the island to dig a decoy and come back to the same hole later.</p>
+
+<hr class="article-section-divider">
+<h2 id="a-thumb-over-d6">A thumb over D6</h2>
+
+<div class="hm-phone">
+  <a class="hm-shot" href="/assets/img/HalfMap/phone-aim.webp?ff363ee80386a18a89e26b8f8f7a3c90">
+    <img src="/assets/img/HalfMap/phone-aim.webp?ff363ee80386a18a89e26b8f8f7a3c90" width="1179" height="2556" alt="A magnifier over D6 leaves the entire island in view during solo practice on a simulated phone." loading="lazy" decoding="async" data-zoomable="">
+  </a>
+  <div>
+    <p>On a phone, my thumb could hide the square I wanted. Zooming the whole board would take my rival out of sight. I added a magnifier that follows a press and drag. Lift your finger to choose the square.</p>
+    <p>I built the interface in Preact. One canvas holds the terrain, a second draws the players and their tracks, and HTML buttons give each square a name and keyboard focus.</p>
+    <p>Half Map runs in English and Chinese. Invite a friend by link, QR code or room code. You can install the game and practice offline after the first full download. A saved 13 × 13 round still opens on its original island.</p>
+  </div>
+</div>
+
+<p>When I watch the replay now, I look at H8. Blue stands still for ten seconds. Red spends 4.6 of them digging up nothing. A few steps later, Red has a column to bet on.</p>
+
+<script defer src="/assets/js/half-map.js?ba389ef9f2fcc40d5be7927da1abe25b"></script>
+
+
+
+  </article>
+
+
+
+
+</div>
+
+
+    </main>
+
+    <!-- Footer -->
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+      © 2026
+      Tongze
+
+      Mao. All rights reserved.
+
+
+      <nav class="site-help-links" aria-label="Policies and support">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Customer Support</a>
+      </nav>
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <!-- jQuery -->
+<script defer src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+<!-- Bootsrap & MDB scripts -->
+<script defer src="/assets/js/bootstrap.bundle.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Medium Zoom JS -->
+  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script>
+  <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script>
+
+
+
+
+
+
+<!-- Load Common JS -->
+<script defer src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script>
+<script defer src="/assets/js/common.js?c15de51d4bb57887caa2c21988d97279"></script>
+<script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script>
+
+<!-- Jupyter Open External Links New Tab -->
+<script defer src="/assets/js/jupyter_new_tab.js?d9f17b6adc2311cbabd747f4538bb15f"></script>
+
+<!-- Badges -->
+
+
+
+
+
+
+  <!-- Analytics -->
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3P1MNVXV"></script>
+  <script defer data-measurement-id="G-9D3P1MNVXV" src="/assets/js/google-analytics-setup.js?8b3dda6ea47b4f8b9ab5ae577996aba5"></script>
+
+
+
+
+
+
+
+  <!-- Scrolling Progress Bar -->
+  <script defer src="/assets/js/progress-bar.js?2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script>
+
+
+
+
+
+
+
+
+
+  <!-- Search -->
+  <script type="module" src="/assets/js/search/ninja-keys.min.js?a3446f084dcaecc5f75aa1757d087dcf"></script>
+  <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys>
+  <script defer src="/assets/js/search-setup.js?6c304f7b1992d4b60f7a07956e52f04a"></script>
+  <script defer src="/assets/js/search-data.js"></script>
+  <script defer src="/assets/js/shortcut-key.js?5a7815ec38e664d1c4d028a0f17cbd5e"></script>
+
+
+
+
+  </body>
+</html>

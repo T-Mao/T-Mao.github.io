@@ -149,6 +149,18 @@
   ],
   "projects": [
     {
+      "name": "Half Map",
+      "summary": "Built a two-player treasure hunt with TypeScript, Preact, and Canvas. The bilingual PWA supports real-time duels and offline practice.",
+      "highlights": [
+        "Compared two island generators and two bot strategies in 16,000 simulations. On 15 × 15 islands, changing the bot cut correct guesses after its first miss from 70.5% to 44.5% of eligible attempts.",
+        "Designed a Node.js WebSocket server that reveals the opponent’s next step while keeping the rest of the route and the chest location private.",
+        "Tested the cutoff for canceling a dig with paired replays. A 1 ms change to one turn reversed the outcome with the opponent’s moves held fixed."
+      ],
+      "startDate": "2026-12-28",
+      "endDate": "2026-12-29",
+      "url": "/projects/HalfMap/"
+    },
+    {
       "name": "Card Table",
       "summary": "Built a bilingual PWA for 20 card and board games with TypeScript and Preact. Solo play and 145 interactive exercises work offline after the first download.",
       "highlights": [
